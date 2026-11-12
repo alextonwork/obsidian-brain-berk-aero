@@ -68,6 +68,9 @@ Order spec: 4 layers, 1.6 mm, [[JLC04161H-7628 stackup|JLC04161H-7628]], 1 oz / 
 - [[B1 UNK-001 Flighttest environment vibration, shock, temperature range]]\n- [[B1 UNK-002 Board 23 real 5 V current]]\n- [[B1 UNK-003 PCB stackup at the fab]]\n- [[B1 UNK-004 E-match all-fire current and time]]\n- [[B1 UNK-005 CRM2512-JW-4R7ELF live stock and price]]\n- [[B1 UNK-006 Capacitor voltage ratings and dielectrics]]\n- [[B1 UNK-007 Derating limits to apply]]\n- [[B1 UNK-008 Mission altitude]]\n- [[B1 UNK-009 Who is the experienced reviewer for the pyrorecovery]]\n- [[B1 UNK-010 KiCad 10 shows the scripted teardrops]]\n- [[B1 UNK-011 Inner copper weight at the fab]]\n\n### Verification (12)
 - [[B1 VER-CAN-001 check of CAN-001 CAN mid-bus, no termination]]\n- [[B1 VER-ENV-001 check of ENV-001 environment]]\n- [[B1 VER-GPS-001 check of GPS-001 GPS + active antenna]]\n- [[B1 VER-MECH-001 check of MECH-001 4x M3 holes]]\n- [[B1 VER-PWR-002 check of PWR-002 4.35 V LiHV termination]]\n- [[B1 VER-PWR-003 check of PWR-003 5V_SYS 3.13 A peak]]\n- [[B1 VER-PWR-004 check of PWR-004 port isolation]]\n- [[B1 VER-PWR-005 check of PWR-005 3V3 not on Teensy pin]]\n- [[B1 VER-PYRO-002 check of PYRO-002 fire current]]\n- [[B1 VER-PYRO-003 check of PYRO-003 50 ms fire]]\n- [[B1 VER-PYRO-004 check of PYRO-004 FET self-test levels]]\n- [[B1 VER-SENS-001 check of SENS-001 sensor set]]
 
+## Diagram
+![[Board 1 power tree.excalidraw]]
+
 ## Related
 - [[VTVL avionics system]]
 - [[Static test measurement box]]

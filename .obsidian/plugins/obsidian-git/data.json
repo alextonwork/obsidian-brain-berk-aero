@@ -1,0 +1,11 @@
+{
+  "autoPullOnBoot": true,
+  "autoPullInterval": 60,
+  "autoSaveInterval": 0,
+  "autoPushInterval": 0,
+  "pullBeforePush": true,
+  "syncMethod": "merge",
+  "disablePopups": false,
+  "commitMessage": "vault: my notes {{date}}",
+  "autoCommitMessage": "vault: my notes {{date}}"
+}

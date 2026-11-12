@@ -177,7 +177,7 @@ graph LR
 | Verification | [[MOC Verification]] |
 | Unknowns | [[MOC Unknowns]] |
 | Library rules (carrier LR) | [[MOC Extracted library rules]] |
-| Per board | [[MOC Board 1]] · [[MOC Carrier v3]] · [[MOC LC1]] · [[MOC LC paper design]] |
+| Per board | [[MOC Board 1]] · [[MOC Board 2 perception board]] · [[MOC Board 3 gimbal board]] · [[MOC Carrier v3]] · [[MOC LC1]] · [[MOC LC paper design]] |
 
 ## How to read a concept note
 1. **Definition** callout.

@@ -9,11 +9,15 @@ CV = R + '/static-test-rig/carrier_v3/evidence'
 LC = R + '/berk-launch-controller/lc1/evidence'
 LCS = R + '/berk-launch-controller/spec'
 
-BOARD = {'B1': 'Board 1', 'CV3': 'Carrier v3', 'LC1': 'LC1', 'LCP': 'LC paper design'}
+BOARD = {'B1': 'Board 1', 'CV3': 'Carrier v3', 'LC1': 'LC1', 'LCP': 'LC paper design',
+         'B2': 'Board 2 perception board', 'B3': 'Board 3 gimbal board'}
+FOLD = {'B2': 'Board 2', 'B3': 'Board 3'}   # short folder names
 GH = {'B1': 'https://github.com/alextonwork/avionics-board/blob/main/board1/evidence/',
       'CV3': 'https://github.com/alextonwork/static-test-rig/blob/main/carrier_v3/evidence/',
       'LC1': 'https://github.com/alextonwork/berk-launch-controller/blob/claude/project-thread-s399a9/lc1/evidence/',
-      'LCP': 'https://github.com/alextonwork/berk-launch-controller/blob/main/spec/'}
+      'LCP': 'https://github.com/alextonwork/berk-launch-controller/blob/main/spec/',
+      'B2': 'https://github.com/alextonwork/avionics-board/blob/claude/project-thread-287ypa/board2/evidence/',
+      'B3': 'https://github.com/alextonwork/avionics-board/blob/main/board3/evidence/'}
 
 # id -> title maps per board namespace
 IDX = {k: {} for k in BOARD}
@@ -43,7 +47,7 @@ def md_table_rows(path, first_col_re):
     return out
 
 ID_RX = re.compile(r'\b((?:SRC|DS)-\d+[ab]?|FND-\d+|DEC-\d+|CHG-\d+|UNK-\d+|DEV-\d+|LR-\d+|VER-\d+|'
-                   r'(?:SYS|PWR|PYRO|SENS|GPS|RF|CAN|MECH|ENV|THR|TMP|PRS|SYNC|IF|TEST|FAB)-\d+|LC1-\d+|DL\d+|D\d{1,2})\b')
+                   r'(?:SYS|PWR|PYRO|SENS|GPS|RF|CAN|MECH|ENV|THR|TMP|PRS|SYNC|IF|TEST|FAB)-\d+|LC1-\d+|REQ-B2-\d+|B3-\d+|DL\d+|D\d{1,2})\b')
 
 def idlink(text, ns, own=None):
     """Turn record ids in text into wikilinks within the namespace."""
@@ -203,5 +207,91 @@ def library_rules():
             [('Source / section', src), ('Rule (as written)', rule), ('Reason', reason), ('Applies here', applies),
              ('Verification', ver)], 'rule', ['rule', 'library-rule'], '01_references/LIBRARY_REVIEW.md')
 
+# ---------------------------------------------------------------- Boards 2 and 3 (read straight from git, any checkout state)
+B23_REF = {'B2': ('claude/project-thread-287ypa', 'board2'), 'B3': ('main', 'board3')}
+B23_DIR = '/tmp/vaultgen_b23'
+
+def b23_tree():
+    import subprocess, shutil
+    repo = R + '/avionics-board'
+    shutil.rmtree(B23_DIR, ignore_errors=True); os.makedirs(B23_DIR)
+    for ns, (ref, sub) in B23_REF.items():
+        # Board 2 may have been merged and its branch deleted: fall back to main
+        for r in (ref, 'main'):
+            if subprocess.run(['git', '-C', repo, 'fetch', '-q', 'origin', r]).returncode == 0:
+                a = subprocess.run(['git', '-C', repo, 'archive', 'FETCH_HEAD', sub], capture_output=True)
+                if a.returncode == 0:
+                    subprocess.run(['tar', '-x', '-C', B23_DIR], input=a.stdout, check=True)
+                    if r != ref:
+                        GH[ns] = GH[ns].replace(ref, 'main')
+                    break
+    return {ns: os.path.join(B23_DIR, sub) for ns, (ref, sub) in B23_REF.items()}
+
+def _fields(r, skip=()):
+    return [(k.strip().capitalize(), v) for k, v in r.items() if k and k not in skip]
+
+def _first(r, *keys):
+    for k in keys:
+        if r.get(k):
+            return r[k]
+    return ''
+
+def md_table_dicts(path, first_col_re):
+    head, out = None, []
+    for line in open(path, encoding='utf-8'):
+        if not line.startswith('|'):
+            continue
+        cells = [c.strip() for c in line.strip().strip('|').split('|')]
+        if cells and cells[0] == 'ID':
+            head = cells; continue
+        if head and re.match(first_col_re, cells[0]):
+            out.append(dict(zip(head, cells)))
+    return out
+
+B23_STATUS = {}   # ns -> GATE_STATUS.md text
+
+def boards23():
+    import sources
+    lib_by_file = {pdf.split('/', 1)[1]: t for t, pdf, *_ in sources.LIB}
+    for ns, root in b23_tree().items():
+        ev, F = root + '/evidence', FOLD[ns]
+        if not os.path.isdir(ev):
+            print('WARN no evidence for', ns); continue
+        # sources: library PDFs map onto the shared library notes, the rest get a record note each
+        lm = {r['src_id']: r['library_file'].split('/', 1)[1] for r in rows(ev + '/01_references/library_map.csv')}
+        for r in rows(ev + '/01_references/source_register.csv'):
+            sid = r['src_id']
+            if sid in lm and lm[sid] in lib_by_file:
+                t = lib_by_file[lm[sid]]
+                IDX[ns][sid] = t
+                if BOARD[ns] not in NOTES[t]['boards']:
+                    NOTES[t]['boards'].append(BOARD[ns])
+                continue
+            app = [k for k in r if k.startswith('applicability')]
+            rec(ns, sid, r['title'], f'70 Sources/{F}',
+                [('Identifier', r['identifier']), ('Title', r['title']), ('Organization', r['organization']),
+                 ('Revision / date', r['revision / date']), ('Location', r['location']), ('Kind', r['kind']),
+                 ('Applicability', r[app[0]] if app else '')], 'source', ['source'], '01_references/source_register.csv')
+        for r in rows(ev + '/00_requirements/requirements.csv'):
+            rec(ns, r['req_id'], r['requirement'], f'60 Requirements/{F}', _fields(r, ('req_id',)),
+                'requirement', ['requirement'], '00_requirements/requirements.csv')
+        for r in rows(ev + '/00_requirements/assumptions_and_unknowns.csv'):
+            rec(ns, r['id'], r['item'], f'65 Unknowns/{F}', _fields(r, ('id',)), 'unknown', ['unknown'],
+                '00_requirements/assumptions_and_unknowns.csv')
+        for r in rows(ev + '/04_reviews/findings_and_waivers.csv'):
+            fid = _first(r, 'finding_id', 'fnd_id')
+            rec(ns, fid, r['finding'], f'50 Findings and Failures/{F}', _fields(r, ('finding_id', 'fnd_id')),
+                'finding', ['finding'], '04_reviews/findings_and_waivers.csv')
+        for r in md_table_dicts(ev + '/02_design/design_decisions.md', r'DEC-\d+'):
+            rec(ns, r['ID'], r['Decision'], f'40 Decisions/{F}', _fields(r, ('ID',)), 'decision', ['decision'],
+                '02_design/design_decisions.md')
+        seen = {}
+        for r in rows(ev + '/05_verification/verification_matrix.csv'):
+            seen[r['req_id']] = seen.get(r['req_id'], 0) + 1
+            vid = 'VER-' + r['req_id'] + ('' if seen[r['req_id']] == 1 else f'-{seen[r["req_id"]]}')
+            rec(ns, vid, 'check of ' + r['req_id'] + ' ' + r['check'], f'62 Verification/{F}', _fields(r),
+                'verification', ['verification'], '05_verification/verification_matrix.csv')
+        B23_STATUS[ns] = open(ev + '/GATE_STATUS.md', encoding='utf-8').read()
+
 def build_all():
-    requirements(); findings(); unknowns(); decisions(); changes(); library_rules(); verification()
+    requirements(); findings(); unknowns(); decisions(); changes(); library_rules(); verification(); boards23()

@@ -147,3 +147,33 @@ cssclasses:
 - [[LCP TP7 Abort]]
 - [[LCP TP8 Power loss]]
 - [[LCP TP9 Low battery]]
+
+## Board 2 perception board
+10 records.
+
+- [[B2 REQ-B2-001 Run from Board 1 J_PWR1 5V_B2 (4.75-5.25 V) through a 11]]
+- [[B2 REQ-B2-002 Peak draw = 1.58 A (Board 1 TPS2557 limit 1.80 A min)]]
+- [[B2 REQ-B2-003 CAN-FD 1 Mbits node on Board 1 J_SIG1 pinout; Board 2]]
+- [[B2 REQ-B2-004 SYNC input high-Z (no pull-down stronger than 10k) to both]]
+- [[B2 REQ-B2-005 FAULT_N open-drain on the wired-OR bus; never clamps the]]
+- [[B2 REQ-B2-006 STM32 can cut and restore Pi 5 V (power-cycle on missed]]
+- [[B2 REQ-B2-007 Pi stays powered when the STM32 is unprogrammed or in reset]]
+- [[B2 REQ-B2-008 TF-Luna on STM32 UART at 115200 3.3 V; AMG8833 + OV5647 on]]
+- [[B2 REQ-B2-009 DRCERC clean in KiCad 10.0.8 (CI) and JLC capability]]
+- [[B2 REQ-B2-010 All BOM lines in stock and deliverable before 2026-11-30]]
+
+## Board 3 gimbal board
+12 records.
+
+- [[B3 B3-001 Drive four 2-phase steppers (GW12T-10BY, 39 ohm, 128 mA)]]
+- [[B3 B3-002 Read four remote AS5048A absolute encoders over SPI on 305]]
+- [[B3 B3-003 Join the VTVL CAN-FD bus at 1 Mbits as a bus end (120 ohm]]
+- [[B3 B3-004 Run from Board 1 J_PWR2 (5V_B3, TPS2557 limit 1.39-1.82 A)]]
+- [[B3 B3-005 Motors cannot run unless Board 1 MOTOR_EN is high AND the]]
+- [[B3 B3-006 Board 3 shall not load shared lines (FAULT_N]]
+- [[B3 B3-007 Report a Board 3 fault on the wired-OR FAULT_N line]]
+- [[B3 B3-008 Receive the SYNC pulse from Board 1 on a timer capture input]]
+- [[B3 B3-009 Keep a footprint-only option to raise motor voltage to 8 V]]
+- [[B3 B3-010 Manufacturable at JLCPCB with the same stackup and finish]]
+- [[B3 B3-011 Every BOM line in stock at an authorized distributor (bro]]
+- [[B3 B3-012 Debug and programming through SWD with a UART on the same]]

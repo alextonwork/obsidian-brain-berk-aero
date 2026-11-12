@@ -52,7 +52,7 @@ graph LR
 | Verification | [[MOC Verification]] |
 | Unknowns | [[MOC Unknowns]] |
 | Library rules (carrier LR) | [[MOC Extracted library rules]] |
-| Per board | [[MOC Board 1]] · [[MOC Carrier v3]] · [[MOC LC1]] · [[MOC LC paper design]] |
+| Per board | [[MOC Board 1]] · [[MOC Board 2 perception board]] · [[MOC Board 3 gimbal board]] · [[MOC Carrier v3]] · [[MOC LC1]] · [[MOC LC paper design]] |
 
 ## How to read a concept note
 1. **Definition** callout.
@@ -90,18 +90,27 @@ Generated 2026-11-12 from the three repos. Records keep their repo status (PROPO
 | Kind | Notes |
 |---|---|
 | concept | 223 |
-| decision | 125 |
-| requirement | 122 |
-| finding | 85 |
-| source | 79 |
-| verification | 37 |
+| decision | 161 |
+| requirement | 144 |
+| source | 111 |
+| finding | 105 |
+| verification | 58 |
+| unknown | 40 |
 | rule | 32 |
-| unknown | 28 |
-| moc | 24 |
+| part | 32 |
+| moc | 26 |
 | alternative | 20 |
-| part | 20 |
 | calculation | 13 |
 | change | 11 |
 | board | 8 |
 | deviation | 4 |
 | system | 3 |
+
+## Diagram
+![[Berk Aero hardware map.excalidraw]]
+
+## Your own notes and the plugins
+- [[Start here]]: your folder *90 My notes*, never overwritten by the nightly rebuild. New notes there get the Templater "My note" template.
+- Templates: Bench test log, Decision draft, Datasheet reading notes (Templater, `Alt+E`).
+- Diagrams (Excalidraw, every box clickable): [[Berk Aero hardware map.excalidraw|hardware map]], [[Board 1 power tree.excalidraw|Board 1 power tree]], [[LC1 fire path.excalidraw|LC1 fire path]].
+- Search everything including the PDFs: Omnisearch (`Ctrl+Shift+O` after you bind it). Related notes: Smart Connections side pane.

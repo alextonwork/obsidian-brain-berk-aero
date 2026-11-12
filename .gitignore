@@ -4,3 +4,7 @@ __pycache__/
 .obsidian/workspace*.json
 .trash/
 .vaultgen/pdftxt/
+.smart-env/
+.obsidian/plugins/*/main.js
+.obsidian/plugins/*/styles.css
+.obsidian/plugins/*/manifest.json

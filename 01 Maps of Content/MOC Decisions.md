@@ -44,7 +44,7 @@ cssclasses:
 - [[CV3 DEV-04 ECSS 70-12C 5 mm conveyor border deviation]]
 
 ## LC1
-31 records.
+32 records.
 
 - [[LC1 DEC-001 The KiCad schematic and PCB are generated from]]
 - [[LC1 DEC-002 High-side eFuse TPS259470L replaced by TPS26636PWP]]
@@ -77,6 +77,7 @@ cssclasses:
 - [[LC1 DEC-029 Three small protections R128 10k in series from CHG_STAT to]]
 - [[LC1 DEC-030 Q6 (HOT lamp) and Q7 (buzzer) are AO3400A instead of 2N7002]]
 - [[LC1 DEC-031 Berk Aero logo on F.SilkS 21 x 11.3 mm at (81.5, 85), the]]
+- [[LC1 DEC-032 J5 (KEY NO), J6 (ABORT NC) and J7 (PAD LEADS) rotated 180]]
 
 ## LC paper design
 73 records.
@@ -154,3 +155,46 @@ cssclasses:
 - [[LCP D73 Hobbyist initiator figures (A1) are the design basis as]]
 - [[LCP D8 Loop current is measured from V(FIRE-)R_R rather than]]
 - [[LCP D9 POWER, ARMED, HOT and CHG lamps are hardware-driven; seven]]
+
+## Board 2 perception board
+21 records.
+
+- [[B2 DEC-201 J1 = Molex Micro-Fit 3.0 43045-0400 2x2, pins 12 = 5V_IN]]
+- [[B2 DEC-202 J2 = JST-GH SM08B-GHS-TB 1 CAN_H, 2 CAN_L, 3 GND, 4 SYNC, 5]]
+- [[B2 DEC-203 Pi 5 V through TPS22918 (U2) with QOD to VOUT through 100]]
+- [[B2 DEC-204 AMG8833 = Adafruit 3538 breakout on a QwiicSTEMMA QT cable]]
+- [[B2 DEC-205 FDCAN1 on PA11 (RX) PA12 (TX), not PB8PB9; PB8-BOOT0 held]]
+- [[B2 DEC-206 8 MHz HSE crystal (X50328MSB2GI, CL 20 pF, 2x 30 pF C0G)]]
+- [[B2 DEC-207 TJA1051T3 (VCC 5 V, VIO 3.3 V, S = GND), split termination]]
+- [[B2 DEC-208 SYNC input 10k series to STM32 PA8 and 10k series to Pi]]
+- [[B2 DEC-209 FAULT_N driven by a 2N7002 (gate 100 Ohm from PB0, 100k]]
+- [[B2 DEC-210 Copper-to-edge rule 0.5 mm (min_copper_edge_clearance)]]
+- [[B2 DEC-211 4 layers JLC04161H-7628 In1 solid GND (no routing), In2 GND]]
+- [[B2 DEC-212 Ceramic caps rated = 16 V on 5 V nets (25 V where the size]]
+- [[B2 DEC-213 1206 MLCCs (C1C2 5V_IN bulk, C9C10 5V_PI) placed away from]]
+- [[B2 DEC-214 Stock-driven choices TPS22918DBVT instead of TPS22917DBVR]]
+- [[B2 DEC-215 Pi Zero 2 WH (pre-soldered header) mounted face-down on a]]
+- [[B2 DEC-216 TF-Luna on USART2 (PA2PA3) via 100 Ohm series, CFG pin 5]]
+- [[B2 DEC-217 U2 QOD connected to VOUT through R 100 Ohm (0603) instead]]
+- [[B2 DEC-218 Silk references placed by `gensilk.py` (1.0 mm 0.15 mm]]
+- [[B2 DEC-219 Project rule `kicadvtvl_board2.kicad_dru` on In2.Cu only]]
+- [[B2 DEC-220 Pi supply pre-routed before autorouting (`genroute.py]]
+- [[B2 DEC-221 D1 TVS SMAJ6.0A (was SMAJ5.0A); vias that Freerouting put]]
+
+## Board 3 gimbal board
+14 records.
+
+- [[B3 DEC-301 The KiCad schematic and PCB are generated from]]
+- [[B3 DEC-302 MCU STM32G431CBT6 (LQFP-48, same die as the WeAct G431]]
+- [[B3 DEC-303 Driver enable = MOTOR_EN (from Board 1, 100k pull-down]]
+- [[B3 DEC-304 Steppers run from 5 V (VMOT = 5V_IN through a fitted 0 ohm]]
+- [[B3 DEC-305 4-layer JLC04161H-7628 (same as Board 1) In1 solid GND with]]
+- [[B3 DEC-306 Encoders four remote AS5048A in 3.3 V mode (VDD3V tied to]]
+- [[B3 DEC-307 Capacitor voltage derating every ceramic runs at 60 % of]]
+- [[B3 DEC-308 CAN TJA1051T3 (same part as Board 1) with VCC from 5V_IN]]
+- [[B3 DEC-309 Board 1 link connector J2 = JST-GH SM08B-GHS-TB with Board]]
+- [[B3 DEC-310 TMC2300 configuration STEPPER = 1, MODE = 0]]
+- [[B3 DEC-311 Motor connectors Molex PicoBlade 53261-0471 (1.25 mm, right]]
+- [[B3 DEC-312 Layout 90 x 56 mm, M3 holes in the corners. Power and the]]
+- [[B3 DEC-313 Driver support parts are placed from a fixed template]]
+- [[B3 DEC-314 Motor supply path sized for current (review finding B3-01)]]

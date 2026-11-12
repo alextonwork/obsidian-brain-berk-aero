@@ -1,0 +1,8 @@
+{
+  "ignoreDiacritics": true,
+  "showExcerpt": true,
+  "renderLineReturnInExcerpts": true,
+  "PDFIndexing": true,
+  "imagesIndexing": false,
+  "unsupportedFilesIndexing": "no"
+}

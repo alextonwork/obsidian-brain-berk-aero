@@ -49,3 +49,23 @@ cssclasses:
 - [[LC1 UNK-004 Static test box firmware for UDP thrust broadcast]]
 - [[LC1 UNK-005 Enclosure and front panel layout]]
 - [[LC1 UNK-006 Firmware for LC1]]
+
+## Board 2 perception board
+7 records.
+
+- [[B2 UNK-201 Pi Zero 2 W peak current with camera + 4 cores loaded]]
+- [[B2 UNK-202 Board 2 mounting location and outline in the airframe]]
+- [[B2 UNK-203 Pi micro-USB plugged while on Board 2 back-feeds 5V_PI]]
+- [[B2 UNK-204 Header row orientation of the face-down KiCad Pi footprint]]
+- [[B2 UNK-205 Socket + standoff height clears the Pi's mini-HDMI USB]]
+- [[B2 UNK-206 JST-GH 8p and 6p cables are pin1-to-pin1]]
+- [[B2 UNK-207 TF-Luna stock cable end]]
+
+## Board 3 gimbal board
+5 records.
+
+- [[B3 UNK-301 Remote encoder boards (which AS5048A board and its]]
+- [[B3 UNK-302 Motor lead housing pin order]]
+- [[B3 UNK-303 Gimbal load torque vs motor pull-out torque]]
+- [[B3 UNK-304 Board 3 mounting position and outline in the airframe]]
+- [[B3 UNK-305 Board 1 to Board 3 harness length]]

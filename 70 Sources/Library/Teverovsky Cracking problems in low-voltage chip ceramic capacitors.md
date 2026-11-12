@@ -13,6 +13,8 @@ boards:
   - "[[Board 1]]"
   - "[[LC1]]"
   - "[[Carrier v3]]"
+  - "[[Board 2 perception board]]"
+  - "[[Board 3 gimbal board]]"
 ---
 
 # Teverovsky Cracking problems in low-voltage chip ceramic capacitors

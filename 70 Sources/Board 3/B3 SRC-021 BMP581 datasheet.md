@@ -1,0 +1,27 @@
+---
+aliases:
+  - "B3 SRC-021"
+tags:
+  - source
+  - b3
+type: source
+cssclasses:
+  - bk-source
+boards:
+  - "[[Board 3 gimbal board]]"
+---
+
+# B3 SRC-021 BMP581 datasheet
+
+**Board:** [[Board 3 gimbal board]]  
+**Record:** `SRC-021` in [01_references/source_register.csv](https://github.com/alextonwork/avionics-board/blob/main/board3/evidence/01_references/source_register.csv)
+
+| Field | Value |
+|---|---|
+| Identifier | BST-BMP581-DS004-13 |
+| Title | [[Barometer\|BMP581]] datasheet |
+| Organization | Bosch Sensortec |
+| Revision / date | rev 1.3 |
+| Location | uploaded by bro 2026-11-08 |
+| Kind | manufacturer datasheet |
+| Applicability | Not applicable |

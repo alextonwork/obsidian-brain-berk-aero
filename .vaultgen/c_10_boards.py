@@ -78,7 +78,7 @@ flowchart TB
 
 ## Boards
 - [[Board 1]]: designed, routed, r36 ready for bro's order decision.
-- [[Board 2 perception board]] and [[Board 3 gimbal board]]: not designed yet (phase C, once an airframe exists).
+- [[Board 2 perception board]] and [[Board 3 gimbal board]]: designed and cleared for fabrication on 2026-11-12 (gates 1-5 closed by the review thread under bro's delegation); waiting for bro to order.
 
 ## Why one flight computer powers and commands the others
 - **Why centralise power on Board 1?** One battery, one charger, one boost: fewer packs to manage on test day.
@@ -88,19 +88,83 @@ flowchart TB
 ''', tags=['system'], aliases=['VTVL', 'VTVL testbed', 'VTVL avionics'], kind='system',
   links=['Board 1', 'CAN bus', 'Pyro channel'])
 
-N('Board 2 perception board', '10 Systems and Boards', r'''
-> [!info] Context node (not designed yet)
-> Raspberry Pi Zero 2 W plus an STM32G431 supervisor. TF-Luna lidar on the STM32 UART; AMG8833 thermal camera and OV5647 camera on the Pi. Powered from [[Board 1]] port J_PWR1 (estimated 0.82 A typical, 1.58 A peak).
+import records as _rec
 
-Why it matters to Board 1: its estimated peak current set the port current limit R21 = 53.6k ([[B1 DEC-003|DEC-003]]) and is still an unknown ([[B1 UNK-002|UNK-002]]). It must terminate the CAN bus with 120 Ω because Board 1 sits mid-bus, and its SYNC input must be high-Z with no pull-down stronger than 10k.
-''', tags=['system'], aliases=['Board 2', 'Boards 2/3', 'Boards 2 and 3'], kind='board', links=['VTVL avionics system', 'CAN bus termination'])
+def _gates(ns):
+    t = _rec.B23_STATUS.get(ns, '')
+    rows = [l for l in t.split('\n') if l.startswith('|')]
+    t = '\n'.join(rows).replace('STM32 ', '[[STM32G431|STM32]] ')
+    return _rec.idlink(t, ns) if rows else '_Gate table not found in the repo._'
+
+N('Board 2 perception board', '10 Systems and Boards', r'''
+> [!abstract] What it is
+> VTVL "Board 2", perception. A Raspberry Pi Zero 2 WH (face-down on a 2x20 socket) runs the OV5647 camera and the AMG8833 thermal camera; an STM32G431 supervisor reads the TF-Luna lidar, talks CAN-FD to [[Board 1]], takes SYNC, drives FAULT_N and can power-cycle the Pi. 110 x 52 mm, 4 layers, same fab spec as Board 1 (JLC04161H-7628, ENIG).
+
+> [!success] Status (2026-11-12)
+> Cleared for fabrication: gates 1-5 closed by the review thread under bro's delegation. Order once avionics-board PR #6 is merged, from the Gerbers of CI run 43193280153. Bro places the order. Bench bring-up (gate 6) and integration with Board 1 (gate 7) have not started.
+
+![[board2_top_render.png]]
+
+## How it connects
+| Conn | Part | Pins | Mates with |
+|---|---|---|---|
+| J1 | Micro-Fit 3.0 2x2 | 1,2 = 5V_IN; 3,4 = GND | Board 1 J_PWR1 (5V_B2), 1:1 cable |
+| J2 | JST-GH 8p | 1 CAN_H, 2 CAN_L, 3 GND, 4 SYNC, 5 FAULT_N | Board 1 J_SIG1 |
+| J3 | 2x20 socket | Pi header | [[Raspberry Pi Zero 2 W]] |
+| J4 | JST-SH 4p (Qwiic) | GND, 3V3 (Pi), SDA, SCL | [[AMG8833]] |
+| J5 | JST-GH 6p | +5V, RXD, TXD, GND, -, MUX | [[TF-Luna]] lidar |
+| J6 | 1x7 2.54 mm | SWD + debug UART | ST-Link |
+
+## Why it is built this way
+- **Why a separate STM32 supervisor next to the Pi?** The Pi boots in tens of seconds and can hang; the [[STM32G431]] is up in milliseconds, owns CAN to Board 1 and can cut the Pi's power through [[TPS22918]] ([[B2 DEC-203|DEC-203]]).
+  - **Why is the Pi ON by default?** The switch's ON pin is pulled up, so a blank or crashed supervisor never blocks the Pi.
+    - **Why does that matter?** Bring-up can start with the Pi alone, and a supervisor bug cannot blind the vehicle.
+- **Why does Board 2 terminate the CAN bus?** Board 1 sits mid-bus, so the two ends (Boards 2 and 3) carry the 120 Ohm, split as 2 x 60.4 Ohm with 4.7 nF ([[B2 DEC-207|DEC-207]], [[CAN bus termination]]).
+- **Why an 8 MHz crystal?** FDCAN needs an accurate clock; the internal RC is not good enough ([[B2 DEC-206|DEC-206]]).
+- **Why FDCAN on PA11/PA12, not PB8/PB9 like the bench boards?** PB8 is BOOT0; firmware must change the pin mux ([[B2 DEC-205|DEC-205]]).
+
+## Effect on Board 1
+Its estimated peak current set the J_PWR1 limit R21 = 53.6k on Board 1 ([[B1 DEC-003|DEC-003]]); the budget is 1.48 A against a 1.58 A design peak ([[B2 VER-REQ-B2-002|power budget check]]).
+
+## Gates
+''' + _gates('B2') + r'''
+
+Records: [[MOC Board 2 perception board]].
+''', tags=['system'], aliases=['Board 2', 'Boards 2/3', 'Boards 2 and 3', 'Board 2 perception'], kind='board',
+  links=['VTVL avionics system', 'CAN bus termination', 'Board 3 gimbal board'])
 
 N('Board 3 gimbal board', '10 Systems and Boards', r'''
-> [!info] Context node (not designed yet)
-> STM32G431 driving 4 TMC2300 stepper drivers (STEP/DIR, UART config) for 4 GW12T-10BY steppers at 5 V, with 4 remote AS5048A encoders. Powered from Board 1 port J_PWR2 (estimated 0.59 A typical, 1.19 A peak). Only Board 3's port carries MOTOR_EN.
+> [!abstract] What it is
+> VTVL "Board 3", gimbal. An [[STM32G431]] drives four [[TMC2300]] stepper drivers (STEP/DIR, UART config) for four [[GW12T-10BY stepper]] motors that move the vanes, and reads four remote [[AS5048A]] magnetic encoders over SPI. CAN-FD and MOTOR_EN come from [[Board 1]]. 90 x 56 mm, 4 layers (In1 GND, In2 VMOT), 123 placed parts.
 
-Its estimate set R23 = 68.1k on Board 1 (1.39–1.82 A limit).
-''', tags=['system'], aliases=['Board 3'], kind='board', links=['VTVL avionics system', 'Load switch'])
+> [!success] Status (2026-11-12)
+> Cleared for fabrication: gates 1-5 closed by the review thread under bro's delegation (board content c18dcc5). Order once avionics-board PR #10 is merged; bro places the order and picks the finish (HASL or ENIG). Open at order time: the TPD4E05U06 source (FND-307). Bench bring-up has not started.
+
+## How it connects
+| Conn | Pins | Mates with |
+|---|---|---|
+| J1 Micro-Fit 2x2 | 1,2 = 5V; 3,4 = GND | Board 1 J_PWR2 |
+| J2 JST-GH 8p | 1 CAN_H, 2 CAN_L, 3 GND, 4 SYNC, 5 FAULT_N, 6 MOTOR_EN | Board 1 J_SIG2 |
+| J4-J7 PicoBlade 4p | 1 B2, 2 B1, 3 A1, 4 A2 | Motors 1-4 |
+| J8-J11 JST-GH 6p | 1 3V3_ENC, 2 SCK, 3 GND, 4 MISO, 5 MOSI, 6 CSn | Encoders 1-4 |
+| J3 2x5 1.27 mm | SWD | ST-Link |
+
+## Why it is built this way
+- **Why does Board 1 keep a hardware veto over the motors?** The driver enable is MOTOR_EN from Board 1 AND the MCU's own enable, in one 74LVC1G08 ([[B3 DEC-303|DEC-303]]).
+  - **Why AND both?** A Board 3 crash or reset also drops the enable, and Board 1 can stop the motors without trusting Board 3 firmware.
+    - **Why is it safe to float the outputs?** The worm gear self-locks, so the vanes hold position with the drivers off.
+- **Why 5 V motors with a DNP boost?** The steppers are rated for 5 V; the MT3608 boost (8 V) is only fitted if bench tests show skipped steps ([[B3 DEC-304|DEC-304]]). Never fit R1 and R2 together.
+- **Why a separate 3.3 V regulator for the encoders?** A shorted encoder lead then cannot brown out the MCU ([[B3 DEC-306|DEC-306]]).
+- **Why one step timer per motor?** Each motor gets its own hardware timer channel, so step pulses never jitter from software ([[B3 DEC-302|DEC-302]]).
+
+## Effect on Board 1
+Board 1 allows 1.19 A for Board 3 (limit R23 = 68.1k, 1.39 A min). Worst-case Board 3 draw is 1.29 A, accepted with a firmware current cap ([[B3 FND-301|FND-301]]).
+
+## Gates
+''' + _gates('B3') + r'''
+
+Records: [[MOC Board 3 gimbal board]].
+''', tags=['system'], aliases=['Board 3', 'Board 3 gimbal'], kind='board', links=['VTVL avionics system', 'Load switch', 'Board 2 perception board'])
 
 N('Board 1', '10 Systems and Boards', r'''
 > [!abstract] What it is

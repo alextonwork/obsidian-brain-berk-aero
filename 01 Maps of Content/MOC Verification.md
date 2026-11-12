@@ -58,3 +58,32 @@ cssclasses:
 - [[LC1 VER-LC1-014 check of LC1-014 DRCERC KiCad 10.0.8]]
 - [[LC1 VER-LC1-014-2 check of LC1-014 JLC capability precheck]]
 - [[LC1 VER-LC1-020 check of LC1-020 Netlist parity]]
+
+## Board 2 perception board
+13 records.
+
+- [[B2 VER-REQ-B2-001 check of REQ-B2-001 J1 pin map vs Board 1 J_PWR1 (board1.py]]
+- [[B2 VER-REQ-B2-002 check of REQ-B2-002 Power budget Pi 1.2 A (UNK-201) +]]
+- [[B2 VER-REQ-B2-003 check of REQ-B2-003 J2 pin map vs Board 1 J_SIG1]]
+- [[B2 VER-REQ-B2-003-2 check of REQ-B2-003 CAN-FD frames with Board 1 at 1 Mbits]]
+- [[B2 VER-REQ-B2-004 check of REQ-B2-004 SYNC network 10k series + 100k pull-down]]
+- [[B2 VER-REQ-B2-005 check of REQ-B2-005 FAULT_N via 2N7002 Q1]]
+- [[B2 VER-REQ-B2-005-2 check of REQ-B2-005 Unpowered Board 2 on the bus FAULT_N]]
+- [[B2 VER-REQ-B2-006 check of REQ-B2-006 PI_EN low cuts 5V_PI to 0.5 V within 10]]
+- [[B2 VER-REQ-B2-007 check of REQ-B2-007 STM32 blank Pi boots]]
+- [[B2 VER-REQ-B2-009 check of REQ-B2-009 Schematic netlist (kicad-cli export) vs]]
+- [[B2 VER-REQ-B2-009-2 check of REQ-B2-009 KiCad 7 DRC (local)]]
+- [[B2 VER-REQ-B2-009-3 check of REQ-B2-009 KiCad 10.0.8 DRCERCparity (CI)]]
+- [[B2 VER-REQ-B2-010 check of REQ-B2-010 Stock snapshot of every ICconnector line]]
+
+## Board 3 gimbal board
+8 records.
+
+- [[B3 VER-B3-001 check of B3-001 Netlist parity]]
+- [[B3 VER-B3-002 check of B3-002 Encoder link]]
+- [[B3 VER-B3-003 check of B3-003 CAN]]
+- [[B3 VER-B3-004 check of B3-004 5V_IN current]]
+- [[B3 VER-B3-005 check of B3-005 Motor veto]]
+- [[B3 VER-B3-006 check of B3-006 Unpowered board]]
+- [[B3 VER-B3-010 check of B3-010 DRCERC KiCad 10.0.8]]
+- [[B3 VER-B3-010-2 check of B3-010 JLC capability precheck]]

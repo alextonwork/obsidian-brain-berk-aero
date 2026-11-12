@@ -19,3 +19,12 @@ Each library source note gets a "Key passages from the PDF" section: the exact t
 with its page number, a link that opens the PDF at that page (`[[file.pdf#page=N]]`), and how it ties to our boards. Concept and record
 notes that rely on a passage embed it under "From the library" (`![[Source#Heading]]`). PDFs are read from
 /mnt/project-files/berk-aero-vault/pdfs; extracted text is cached in `pdftxt/` (git-ignored).
+
+## Obsidian plugins (plugins.py)
+bro uses Excalidraw, Templater, Git, Iconize, Omnisearch and Smart Connections. Each build writes the Excalidraw diagrams
+(`05 Diagrams`, regenerated) and Templater templates (`99 Templates`, regenerated). Plugin settings (`.obsidian/plugins/*/data.json`,
+`.obsidian/app.json`) and `90 My notes/Start here.md` are only seeded: sync_repo.py copies them if the repo does not have them,
+so bro's own settings and notes are never overwritten. `90 My notes` is never replaced.
+
+## Boards 2 and 3 (records.boards23)
+Read with `git archive` from avionics-board: Board 3 from main, Board 2 from claude/project-thread-287ypa (falls back to main once merged).

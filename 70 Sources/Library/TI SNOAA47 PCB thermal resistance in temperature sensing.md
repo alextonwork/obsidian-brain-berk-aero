@@ -13,6 +13,8 @@ boards:
   - "[[Board 1]]"
   - "[[LC1]]"
   - "[[Carrier v3]]"
+  - "[[Board 2 perception board]]"
+  - "[[Board 3 gimbal board]]"
 ---
 
 # TI SNOAA47 PCB thermal resistance in temperature sensing

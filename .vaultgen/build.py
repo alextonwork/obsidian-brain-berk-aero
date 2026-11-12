@@ -11,6 +11,9 @@ for m in MODULES:
     importlib.import_module(m)
 records.finish()
 # content modules may register EXTRA after finish? no: they register at import time.
+import plugins
+plugins.add_embeds(core.NOTES, core.add_section)
+core.add_section('00 Home', '''## Your own notes and the plugins\n- [[Start here]]: your folder *90 My notes*, never overwritten by the nightly rebuild. New notes there get the Templater "My note" template.\n- Templates: Bench test log, Decision draft, Datasheet reading notes (Templater, `Alt+E`).\n- Diagrams (Excalidraw, every box clickable): [[Berk Aero hardware map.excalidraw|hardware map]], [[Board 1 power tree.excalidraw|Board 1 power tree]], [[LC1 fire path.excalidraw|LC1 fire path]].\n- Search everything including the PDFs: Omnisearch (`Ctrl+Shift+O` after you bind it). Related notes: Smart Connections side pane.''')
 core.resolve_aliases()
 core.autolink_all()
 core.write_all(OUT)
@@ -30,6 +33,7 @@ for title, pdf, *_ in sources.LIB:
     elif not os.path.exists(dst):
         open(dst, 'wb').close()
 
+plugins.write(OUT, core.NOTES)
 broken, _, inbound, outbound = core.check_links(OUT)
 orph = [t for t in core.NOTES if inbound[t] == 0]
 print('notes', len(core.NOTES), 'broken', len(broken), 'orphans', len(orph))

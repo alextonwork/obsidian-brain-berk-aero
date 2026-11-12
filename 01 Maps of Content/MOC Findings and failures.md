@@ -46,7 +46,7 @@ cssclasses:
 - [[B1 FND-031 JLC DFM report on r36 (bro upload 2026-11-10 1239) Danger]]
 
 ## Carrier v3
-15 records.
+16 records.
 
 - [[CV3 FND-01 Load-cell signals LC_SIG+- run 106 102 mm from J8 to the]]
 - [[CV3 FND-02 Excitationreference AVDD_SEL is 109 mm long, 69 mm of it on]]
@@ -63,6 +63,7 @@ cssclasses:
 - [[CV3 FND-13 found by KiCad DRC on v3) 7 starved thermal reliefs on]]
 - [[CV3 FND-14 found by KiCad DRC on v3) 14 silk overlaps, 6 silk over]]
 - [[CV3 FND-15 JLC DFM on r1 gerbers, run by bro 2026-11-08) 0]]
+- [[CV3 FND-16 found on v1 bring-up 2026-11-10) J4, J12, J13 are 3-pin]]
 
 ## LC1
 39 records.
@@ -106,3 +107,30 @@ cssclasses:
 - [[LC1 FND-037 R-13 fire copper is 0.8 mm; Q4 source leg runs on In2 (0.5]]
 - [[LC1 FND-038 R-14 PA8, PB15, PD0, PD2 are UCPD CC pins and can show a]]
 - [[LC1 FND-039 R-15 committed board had no fill stored on the F.Cu and]]
+
+## Board 2 perception board
+12 records.
+
+- [[B2 FND-201 KiCad 7 local DRC silk_overlap 3 silk_over_copper 2]]
+- [[B2 FND-202 lib_footprint_issues (87) in KiCad 7 local DRC footprint]]
+- [[B2 FND-203 WeAct bench STM32G431 boards use PB8PB9 for CAN; Board 2]]
+- [[B2 FND-204 SMAJ5.0A and the 2x20 socket stock not verified]]
+- [[B2 FND-205 Independent review B2-01 Pi 5 V path 122 mOhm on Board 2]]
+- [[B2 FND-206 Independent review B2-02 J3 pin 2 fed from pin 4 through 10]]
+- [[B2 FND-207 Independent review B2-04 SMAJ5.0A working voltage 5.0 V]]
+- [[B2 FND-208 Independent review B2-03 3V3 routed at 0.2 mm (U1-U3.24]]
+- [[B2 FND-209 Independent review B2-05 OSC_IN crosses In2 with 2 vias]]
+- [[B2 FND-210 Independent review B2-06 FAULT_N fails silent]]
+- [[B2 FND-211 Independent review B2-07 Pi face-down SoC faces Board 2]]
+- [[B2 FND-212 Independent review B2-08 DEC-203 PB4PB6 have USB-PD]]
+
+## Board 3 gimbal board
+7 records.
+
+- [[B3 FND-301 Worst-tolerance peak 5V_IN load 1.29 A (all four motors]]
+- [[B3 FND-302 STM32G431 pin functions taken from the KiCad symbol (ST]]
+- [[B3 FND-303 TMC2300 datasheet read only as search-engine text extracts]]
+- [[B3 FND-304 AP2112 output capacitor requirement taken from the typical]]
+- [[B3 FND-305 DNP boost parts (MT3608, SRN4018-220M, SS34) not checked]]
+- [[B3 FND-306 Encoder SPI over 305 mm cable AS5048A MISO is rated for 50]]
+- [[B3 FND-307 TPD4E05U06DQAR (TI) shows stock only at Arrow (3k MOQ) and]]

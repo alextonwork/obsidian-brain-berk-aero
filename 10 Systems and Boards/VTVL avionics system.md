@@ -30,13 +30,16 @@ flowchart TB
 
 ## Boards
 - [[Board 1]]: designed, routed, r36 ready for bro's order decision.
-- [[Board 2 perception board]] and [[Board 3 gimbal board]]: not designed yet (phase C, once an airframe exists).
+- [[Board 2 perception board]] and [[Board 3 gimbal board]]: designed and cleared for fabrication on 2026-11-12 (gates 1-5 closed by the review thread under bro's delegation); waiting for bro to order.
 
 ## Why one flight computer powers and commands the others
 - **Why centralise power on Board 1?** One battery, one charger, one boost: fewer packs to manage on test day.
   - **Why the [[Load switch|load switches]] then?** If Board 2 or 3 shorts, its port current-limits and Board 1 stays up ([[B1 PWR-004 Each J_PWR port sits behind a current-limited load switch|PWR-004]]).
     - **Why does Board 1 staying up matter?** It owns the radio and the [[Pyro channel|pyro channels]], so it is the board that must survive to report and to stay safe.
 - **Why can pyro never be commanded over CAN?** So a bug or a babbling node on the bus cannot fire a charge ([[B1 SYS-002 Pyro control stays on Board 1 and is never reachable over|SYS-002]]).
+
+## Diagram
+![[Berk Aero hardware map.excalidraw]]
 
 ## Related
 - [[Board 1]]
