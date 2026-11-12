@@ -9,6 +9,8 @@ tags:
   - component
   - concept
 type: concept
+cssclasses:
+  - bk-concept
 boards:
   - "[[Board 1]]"
   - "[[Carrier v3]]"

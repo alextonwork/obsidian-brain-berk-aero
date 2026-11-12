@@ -6,6 +6,8 @@ tags:
   - decision
   - cv3
 type: deviation
+cssclasses:
+  - bk-deviation
 boards:
   - "[[Carrier v3]]"
 ---

@@ -8,6 +8,8 @@ tags:
   - calibration
   - concept
 type: concept
+cssclasses:
+  - bk-concept
 boards:
   - "[[Carrier v3]]"
 ---

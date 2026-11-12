@@ -5,6 +5,8 @@ tags:
   - unknown
   - cv3
 type: unknown
+cssclasses:
+  - bk-unknown
 boards:
   - "[[Carrier v3]]"
 ---

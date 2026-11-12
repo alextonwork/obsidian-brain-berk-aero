@@ -3,6 +3,8 @@ tags:
   - calculation
   - math
 type: calculation
+cssclasses:
+  - bk-calculation
 boards:
   - "[[LC1]]"
   - "[[Board 1]]"

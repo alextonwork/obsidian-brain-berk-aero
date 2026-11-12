@@ -5,6 +5,8 @@ tags:
   - finding
   - b1
 type: finding
+cssclasses:
+  - bk-finding
 boards:
   - "[[Board 1]]"
 ---

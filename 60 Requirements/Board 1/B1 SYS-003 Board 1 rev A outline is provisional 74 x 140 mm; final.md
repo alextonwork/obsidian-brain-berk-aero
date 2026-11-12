@@ -5,6 +5,8 @@ tags:
   - requirement
   - b1
 type: requirement
+cssclasses:
+  - bk-requirement
 boards:
   - "[[Board 1]]"
 ---

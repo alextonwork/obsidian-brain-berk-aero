@@ -5,6 +5,8 @@ tags:
   - finding
   - cv3
 type: finding
+cssclasses:
+  - bk-finding
 boards:
   - "[[Carrier v3]]"
 ---

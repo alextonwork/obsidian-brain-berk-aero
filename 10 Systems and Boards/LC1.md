@@ -6,6 +6,8 @@ aliases:
 tags:
   - board
 type: board
+cssclasses:
+  - bk-board
 ---
 
 # LC1

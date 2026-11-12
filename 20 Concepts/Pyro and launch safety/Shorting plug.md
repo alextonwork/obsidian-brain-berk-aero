@@ -6,6 +6,8 @@ tags:
   - pyro
   - concept
 type: concept
+cssclasses:
+  - bk-concept
 boards:
   - "[[LC1]]"
   - "[[Board 1]]"

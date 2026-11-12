@@ -5,6 +5,8 @@ tags:
   - requirement
   - lc1
 type: requirement
+cssclasses:
+  - bk-requirement
 boards:
   - "[[LC1]]"
 ---

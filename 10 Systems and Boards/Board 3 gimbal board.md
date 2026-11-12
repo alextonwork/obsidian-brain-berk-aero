@@ -5,6 +5,8 @@ tags:
   - system
   - board
 type: board
+cssclasses:
+  - bk-board
 ---
 
 # Board 3 gimbal board

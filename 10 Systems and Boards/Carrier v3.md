@@ -7,6 +7,8 @@ aliases:
 tags:
   - board
 type: board
+cssclasses:
+  - bk-board
 ---
 
 # Carrier v3

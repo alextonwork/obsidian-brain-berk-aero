@@ -5,6 +5,8 @@ tags:
   - unknown
   - b1
 type: unknown
+cssclasses:
+  - bk-unknown
 boards:
   - "[[Board 1]]"
 ---

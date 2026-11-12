@@ -5,6 +5,8 @@ tags:
   - fab
   - concept
 type: concept
+cssclasses:
+  - bk-concept
 boards:
   - "[[Board 1]]"
 ---

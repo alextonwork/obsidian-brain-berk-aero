@@ -7,6 +7,8 @@ tags:
   - system
   - board
 type: board
+cssclasses:
+  - bk-board
 ---
 
 # Board 2 perception board

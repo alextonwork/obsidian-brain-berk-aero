@@ -6,6 +6,8 @@ tags:
   - thermal
   - concept
 type: concept
+cssclasses:
+  - bk-concept
 boards:
   - "[[LC1]]"
 ---

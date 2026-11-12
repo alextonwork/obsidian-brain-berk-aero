@@ -5,6 +5,8 @@ tags:
   - verification
   - lc1
 type: verification
+cssclasses:
+  - bk-verification
 boards:
   - "[[LC1]]"
 ---

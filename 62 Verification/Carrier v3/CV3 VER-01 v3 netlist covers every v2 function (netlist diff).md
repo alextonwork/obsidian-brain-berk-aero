@@ -5,6 +5,8 @@ tags:
   - verification
   - cv3
 type: verification
+cssclasses:
+  - bk-verification
 boards:
   - "[[Carrier v3]]"
 ---

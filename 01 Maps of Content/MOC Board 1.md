@@ -2,6 +2,8 @@
 tags:
   - moc
 type: moc
+cssclasses:
+  - bk-moc
 boards:
   - "[[Board 1]]"
 ---

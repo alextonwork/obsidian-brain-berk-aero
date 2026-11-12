@@ -7,6 +7,8 @@ tags:
   - bus
   - concept
 type: concept
+cssclasses:
+  - bk-concept
 boards:
   - "[[Carrier v3]]"
   - "[[Board 1]]"

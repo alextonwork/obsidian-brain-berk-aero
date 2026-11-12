@@ -7,6 +7,8 @@ tags:
   - magnetics
   - concept
 type: concept
+cssclasses:
+  - bk-concept
 boards:
   - "[[Board 1]]"
   - "[[LC1]]"

@@ -6,6 +6,8 @@ tags:
   - board1
   - concept
 type: concept
+cssclasses:
+  - bk-concept
 boards:
   - "[[Board 1]]"
 ---

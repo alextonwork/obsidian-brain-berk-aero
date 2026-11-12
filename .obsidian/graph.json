@@ -11,7 +11,7 @@
       "query": "tag:#moc",
       "color": {
         "a": 1,
-        "rgb": 16777215
+        "rgb": 15263976
       }
     },
     {
@@ -46,7 +46,7 @@
       "query": "tag:#finding",
       "color": {
         "a": 1,
-        "rgb": 12597547
+        "rgb": 15158332
       }
     },
     {
@@ -60,7 +60,7 @@
       "query": "tag:#change",
       "color": {
         "a": 1,
-        "rgb": 1482885
+        "rgb": 1752220
       }
     },
     {
@@ -88,7 +88,7 @@
       "query": "tag:#source OR tag:#rule",
       "color": {
         "a": 1,
-        "rgb": 10181046
+        "rgb": 11566296
       }
     },
     {

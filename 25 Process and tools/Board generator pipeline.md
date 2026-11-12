@@ -9,6 +9,8 @@ tags:
   - tooling
   - concept
 type: concept
+cssclasses:
+  - bk-concept
 boards:
   - "[[LC1]]"
 ---

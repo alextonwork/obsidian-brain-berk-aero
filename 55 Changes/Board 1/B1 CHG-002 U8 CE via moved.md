@@ -5,6 +5,8 @@ tags:
   - change
   - b1
 type: change
+cssclasses:
+  - bk-change
 boards:
   - "[[Board 1]]"
 ---

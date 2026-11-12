@@ -5,6 +5,8 @@ tags:
   - verification
   - b1
 type: verification
+cssclasses:
+  - bk-verification
 boards:
   - "[[Board 1]]"
 ---

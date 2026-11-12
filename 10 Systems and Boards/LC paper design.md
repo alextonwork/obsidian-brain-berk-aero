@@ -7,6 +7,8 @@ tags:
   - board
   - design
 type: board
+cssclasses:
+  - bk-board
 ---
 
 # LC paper design

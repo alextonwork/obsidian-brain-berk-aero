@@ -7,6 +7,8 @@ tags:
   - source
   - library
 type: source
+cssclasses:
+  - bk-source
 boards:
   - "[[Board 1]]"
   - "[[LC1]]"

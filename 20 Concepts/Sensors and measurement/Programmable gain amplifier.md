@@ -6,6 +6,8 @@ tags:
   - analog
   - concept
 type: concept
+cssclasses:
+  - bk-concept
 boards:
   - "[[Carrier v3]]"
 ---

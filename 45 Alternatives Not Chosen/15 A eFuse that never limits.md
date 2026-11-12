@@ -2,6 +2,8 @@
 tags:
   - alternative
 type: alternative
+cssclasses:
+  - bk-alternative
 boards:
   - "[[LC paper design]]"
   - "[[LC1]]"

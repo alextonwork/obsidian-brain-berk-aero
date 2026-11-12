@@ -4,6 +4,8 @@ aliases:
 tags:
   - alternative
 type: alternative
+cssclasses:
+  - bk-alternative
 boards:
   - "[[Board 1]]"
 ---

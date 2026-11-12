@@ -7,6 +7,8 @@ tags:
   - system
   - integration
 type: system
+cssclasses:
+  - bk-system
 ---
 
 # Pelican case integration

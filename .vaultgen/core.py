@@ -133,6 +133,7 @@ def frontmatter(n):
     for t in tags:
         fm.append('  - ' + t.replace(' ', '-').lower())
     fm.append('type: ' + n['kind'])
+    fm.append('cssclasses:\n  - bk-' + n['kind'])
     if n['boards']:
         fm.append('boards:')
         for b in n['boards']:

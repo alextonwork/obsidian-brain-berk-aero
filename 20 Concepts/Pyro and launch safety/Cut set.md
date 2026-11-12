@@ -10,6 +10,8 @@ tags:
   - math
   - concept
 type: concept
+cssclasses:
+  - bk-concept
 boards:
   - "[[LC paper design]]"
   - "[[LC1]]"

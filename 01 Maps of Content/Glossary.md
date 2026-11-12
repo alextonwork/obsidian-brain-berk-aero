@@ -3,6 +3,8 @@ tags:
   - moc
   - glossary
 type: moc
+cssclasses:
+  - bk-moc
 ---
 
 # Glossary

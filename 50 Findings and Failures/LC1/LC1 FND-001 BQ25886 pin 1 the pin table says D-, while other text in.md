@@ -5,6 +5,8 @@ tags:
   - finding
   - lc1
 type: finding
+cssclasses:
+  - bk-finding
 boards:
   - "[[LC1]]"
 ---

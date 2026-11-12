@@ -5,6 +5,8 @@ tags:
   - decision
   - cv3
 type: decision
+cssclasses:
+  - bk-decision
 boards:
   - "[[Carrier v3]]"
 ---

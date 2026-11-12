@@ -5,6 +5,8 @@ tags:
   - decision
   - b1
 type: decision
+cssclasses:
+  - bk-decision
 boards:
   - "[[Board 1]]"
 ---

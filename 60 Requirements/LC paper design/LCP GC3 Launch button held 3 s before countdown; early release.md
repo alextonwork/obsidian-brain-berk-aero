@@ -5,6 +5,8 @@ tags:
   - requirement
   - lcp
 type: requirement
+cssclasses:
+  - bk-requirement
 boards:
   - "[[LC paper design]]"
 ---

@@ -4,6 +4,8 @@ aliases:
 tags:
   - source
 type: source
+cssclasses:
+  - bk-source
 boards:
   - "[[Board 1]]"
 ---

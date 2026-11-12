@@ -6,6 +6,8 @@ tags:
   - library-rule
   - cv3
 type: rule
+cssclasses:
+  - bk-rule
 boards:
   - "[[Carrier v3]]"
 ---

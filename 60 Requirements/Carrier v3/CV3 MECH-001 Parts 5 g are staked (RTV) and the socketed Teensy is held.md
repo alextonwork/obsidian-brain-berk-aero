@@ -5,6 +5,8 @@ tags:
   - requirement
   - cv3
 type: requirement
+cssclasses:
+  - bk-requirement
 boards:
   - "[[Carrier v3]]"
 ---

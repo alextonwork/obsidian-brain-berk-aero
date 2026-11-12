@@ -13,6 +13,8 @@ tags:
   - history
   - concept
 type: concept
+cssclasses:
+  - bk-concept
 boards:
   - "[[Carrier v3]]"
 ---

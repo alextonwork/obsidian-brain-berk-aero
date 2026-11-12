@@ -5,6 +5,8 @@ tags:
   - decision
   - lc1
 type: decision
+cssclasses:
+  - bk-decision
 boards:
   - "[[LC1]]"
 ---

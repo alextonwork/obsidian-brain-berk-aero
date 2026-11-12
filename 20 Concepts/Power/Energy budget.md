@@ -7,6 +7,8 @@ tags:
   - analysis
   - concept
 type: concept
+cssclasses:
+  - bk-concept
 boards:
   - "[[LC1]]"
   - "[[LC paper design]]"

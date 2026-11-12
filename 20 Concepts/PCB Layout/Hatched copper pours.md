@@ -7,6 +7,8 @@ tags:
   - fab
   - alternative
 type: alternative
+cssclasses:
+  - bk-alternative
 boards:
   - "[[Carrier v3]]"
 ---

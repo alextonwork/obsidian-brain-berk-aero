@@ -5,6 +5,8 @@ tags:
   - unknown
   - lc1
 type: unknown
+cssclasses:
+  - bk-unknown
 boards:
   - "[[LC1]]"
 ---

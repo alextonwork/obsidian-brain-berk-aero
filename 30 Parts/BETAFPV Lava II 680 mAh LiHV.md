@@ -6,6 +6,8 @@ aliases:
 tags:
   - part
 type: part
+cssclasses:
+  - bk-part
 boards:
   - "[[Board 1]]"
 ---

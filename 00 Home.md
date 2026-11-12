@@ -3,6 +3,8 @@ tags:
   - moc
   - home
 type: moc
+cssclasses:
+  - bk-moc
 ---
 
 # 00 Home
@@ -61,7 +63,26 @@ graph LR
 6. **Sources**: library and datasheet notes, which link out to the PDF in *70 Sources/Library PDFs* and the web.
 
 ## Graph colours
-Groups are set by tag in the graph view: boards, concepts, parts, calculations, alternatives, findings, decisions, requirements, sources and maps each have their own colour.
+Every note type has one colour, used in the graph, the folder list, the note title bar and the tag pills.
+
+| Colour | Note type | Folder |
+|---|---|---|
+| <span style="color:#e8e8e8;font-size:1.4em">&#9632;</span> `#e8e8e8` | Maps of content | 01 |
+| <span style="color:#ffd400;font-size:1.4em">&#9632;</span> `#ffd400` | Boards and systems | 10 |
+| <span style="color:#00d0ff;font-size:1.4em">&#9632;</span> `#00d0ff` | Concepts | 20 |
+| <span style="color:#a3e635;font-size:1.4em">&#9632;</span> `#a3e635` | Process and tools | 25 |
+| <span style="color:#ff9a1f;font-size:1.4em">&#9632;</span> `#ff9a1f` | Parts | 30 |
+| <span style="color:#ff4fd8;font-size:1.4em">&#9632;</span> `#ff4fd8` | Calculations | 35 |
+| <span style="color:#2ecc71;font-size:1.4em">&#9632;</span> `#2ecc71` | Decisions and deviations | 40 |
+| <span style="color:#ff3b3b;font-size:1.4em">&#9632;</span> `#ff3b3b` | Alternatives not chosen | 45 |
+| <span style="color:#e74c3c;font-size:1.4em">&#9632;</span> `#e74c3c` | Findings and failures | 50 |
+| <span style="color:#1abc9c;font-size:1.4em">&#9632;</span> `#1abc9c` | Changes | 55 |
+| <span style="color:#3498db;font-size:1.4em">&#9632;</span> `#3498db` | Requirements | 60 |
+| <span style="color:#5dade2;font-size:1.4em">&#9632;</span> `#5dade2` | Verification | 62 |
+| <span style="color:#95a5a6;font-size:1.4em">&#9632;</span> `#95a5a6` | Unknowns | 65 |
+| <span style="color:#b07cd8;font-size:1.4em">&#9632;</span> `#b07cd8` | Sources and rules | 70 |
+
+If colours are missing: Settings (`Ctrl+,`) > Appearance > CSS snippets > turn on **berk-aero-colors**. Graph colours live in Graph view > Groups.
 
 ## Status
 Generated 2026-11-12 from the three repos. Records keep their repo status (PROPOSED, OPEN, APPROVED by bro). Nothing here approves anything: gates and approvals are bro's call.

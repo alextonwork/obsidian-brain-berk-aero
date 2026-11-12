@@ -8,6 +8,8 @@ tags:
   - interface
   - concept
 type: concept
+cssclasses:
+  - bk-concept
 boards:
   - "[[Carrier v3]]"
   - "[[LC1]]"

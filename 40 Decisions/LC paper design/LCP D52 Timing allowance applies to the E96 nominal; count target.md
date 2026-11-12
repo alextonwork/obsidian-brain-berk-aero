@@ -5,6 +5,8 @@ tags:
   - decision
   - lcp
 type: decision
+cssclasses:
+  - bk-decision
 boards:
   - "[[LC paper design]]"
 ---

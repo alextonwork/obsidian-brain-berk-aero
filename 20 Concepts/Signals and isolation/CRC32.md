@@ -7,6 +7,8 @@ tags:
   - math
   - concept
 type: concept
+cssclasses:
+  - bk-concept
 boards:
   - "[[LC1]]"
   - "[[Carrier v3]]"

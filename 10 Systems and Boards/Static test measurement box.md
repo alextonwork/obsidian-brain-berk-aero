@@ -6,6 +6,8 @@ aliases:
 tags:
   - system
 type: system
+cssclasses:
+  - bk-system
 ---
 
 # Static test measurement box
