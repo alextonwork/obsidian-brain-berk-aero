@@ -1,7 +1,7 @@
 """Find passages in the library PDFs (text extracted with pdftotext -layout) and return page + cleaned snippet."""
 import os, re, subprocess, functools
 PDFS = '/mnt/project-files/berk-aero-vault/pdfs'
-CACHE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'pdftxt')
+CACHE = '/mnt/project-files/berk-aero-vault/pdftxt'  # persists between nightly runs; not in git (copyright)
 
 RAW = ('High Voltage', 'DC-DC', 'Building Reliable', 'PCB Quality', 'The Art')  # multi-column / slide docs read better unformatted
 
