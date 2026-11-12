@@ -1,0 +1,40 @@
+---
+aliases:
+  - "hold-up cap"
+  - "2200 uF"
+tags:
+  - power
+  - concept
+type: concept
+boards:
+  - "[[Carrier v3]]"
+---
+
+# Hold-up capacitor
+
+> [!abstract] Definition
+> A large capacitor meant to keep a system alive briefly through a supply drop (e.g. while writing a file before shutdown).
+
+## How it works (3 layers of "how?")
+
+- **How?** It stores $E = \\tfrac12 CV^2$.
+
+  - **And how does that work?** When the input drops, the load drains it.
+
+    - **And how does that work?** Runtime $t \\approx C\\,\\Delta V / I$.
+
+## Why it matters (3 layers of "why?")
+
+- **Why?** The main design wanted 2200 µF low-ESR to finish SD writes on power loss.
+
+  - **But why?** On [[Carrier v3|the carrier]] it sits on the USB-tied VIN, so fitting it would hurt the laptop port.
+
+    - **But why?** So C1 is a footprint only (DNP) until the VIN pad is cut and J3 is the only supply.
+
+## The math
+$t = \frac{C\Delta V}{I} = \frac{2200\,\mu F\times 1\,V}{0.3\,A}\approx 7$ ms of hold-up for a 1 V droop at 0.3 A.
+
+## Related
+- [[Inrush current]]
+- [[Bulk capacitance]]
+- [[CV3 DEC-08 C1 (2200 uF) footprint kept, part not fitted (DNP)]]

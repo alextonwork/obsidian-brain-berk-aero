@@ -1,0 +1,38 @@
+---
+aliases:
+  - "copper to edge"
+  - "track-to-edge"
+tags:
+  - layout
+  - fab
+  - concept
+type: concept
+boards:
+  - "[[Carrier v3]]"
+  - "[[Board 1]]"
+---
+
+# Edge clearance
+
+> [!abstract] Definition
+> Distance from copper to the board edge.
+
+## How it works (3 layers of "how?")
+
+- **How?** Routing and depanelling tolerances need margin.
+
+  - **And how does that work?** ECSS: track to edge ≥ 0.7 mm, conductive pattern ≥ 0.25 mm; JLC: 0.2 mm.
+
+    - **And how does that work?** [[Carrier v2]] AVDD_SEL was 0.47 mm from the edge ([[CV3 FND-02 Excitationreference AVDD_SEL is 109 mm long, 69 mm of it on|CV3 FND-02]]).
+
+## Why it matters (3 layers of "why?")
+
+- **Why?** Copper at the edge can be exposed or shorted by the case.
+
+  - **But why?** Edge damage in handling can cut tracks.
+
+    - **But why?** [[Geometry checks script|checks.py]] R1 enforces it on [[Carrier v3|the carrier]].
+
+## Related
+- [[Board outline]]
+- [[Mounting holes]]

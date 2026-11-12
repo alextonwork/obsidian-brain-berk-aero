@@ -1,0 +1,46 @@
+---
+aliases:
+  - "BMP581"
+  - "baro"
+tags:
+  - sensor
+  - part
+type: part
+boards:
+  - "[[Board 1]]"
+---
+
+# Barometer
+
+> [!abstract] Definition
+> [[Board 1]]'s Bosch BMP581 [[Pressure transducer|pressure sensor]], used for altitude. Address 0x46 on [[I2C]]; SPI_CS tied to VDDIO; INT tied to GND so `int_en` must stay off.
+
+## How it works (3 layers of "how?")
+
+- **How?** A MEMS membrane over a sealed cavity bends with air pressure; piezoresistors measure the bend.
+
+  - **And how does that work?** Temperature is measured on-chip for [[Compensation network|compensation]].
+
+    - **And how does that work?** Altitude follows from the barometric formula.
+
+## Why it matters (3 layers of "why?")
+
+- **Why?** Altitude is a key [[VTVL avionics system|VTVL]] state.
+
+  - **But why?** Its own temperature compensation fails if nearby parts heat it unevenly ([[Sensor self-heating]]).
+
+    - **But why?** So it sits 57 mm from the boost, 42 mm from the charger, 33 mm from the pyro resistors after rework.
+
+## The math
+Near sea level $\Delta h \approx -\Delta P / (\rho g) \approx -8.3$ m/hPa. Barometric formula: $h = 44330\left(1 - (P/P_0)^{1/5.255}\right)$ m.
+
+## How we used it
+U4; pyro resistor moved from 7.0 mm to 32.7 mm away ([[B1 FND-005 Pyro limiter 7 mm from baro, 10.6 mm from mag|FND-005]]); F.Cu [[Keepout rule area|keepout]] ([[B1 FND-026 BMP581 (U4) had a GND track, pour and solder mask under the|FND-026]]).
+
+## Sources
+- [[Bosch BMP581 datasheet]]
+
+## Related
+- [[MEMS package stress]]
+- [[Sensor self-heating]]
+- [[I2C]]

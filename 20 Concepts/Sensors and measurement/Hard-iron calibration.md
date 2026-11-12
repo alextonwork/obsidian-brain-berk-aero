@@ -1,0 +1,35 @@
+---
+aliases:
+  - "hard iron"
+  - "soft-iron calibration"
+tags:
+  - calibration
+  - concept
+type: concept
+boards:
+  - "[[Board 1]]"
+---
+
+# Hard-iron calibration
+
+> [!abstract] Definition
+> Removing a constant magnetic offset (from magnets, steel or steady currents on the board) from a magnetometer by rotating it through all orientations and finding the centre of the measured sphere.
+
+## How it works (3 layers of "how?")
+
+- **How?** Rotate the installed board through many orientations.
+
+  - **And how does that work?** Readings trace a sphere (or ellipsoid, with soft-iron) offset from the origin.
+
+    - **And how does that work?** Fit the sphere; subtract its centre.
+
+## Why it matters (3 layers of "why?")
+
+- **Why?** The buzzer magnet and steady 5 V currents add fixed offsets.
+
+  - **But why?** A field that *changes* with load (pyro, ports) is not fixed by hard-iron calibration, which is why FND-027 is a limitation.
+
+    - **But why?** So calibrate with the board installed and loads running.
+
+## Related
+- [[Magnetometer]]

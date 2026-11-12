@@ -1,0 +1,38 @@
+---
+aliases:
+  - "wavelength"
+tags:
+  - rf
+  - concept
+type: concept
+boards:
+  - "[[Board 1]]"
+---
+
+# Electrical length
+
+> [!abstract] Definition
+> A trace's length measured in wavelengths at the signal frequency. Rule of thumb: above about λ/10 a trace must be treated as a transmission line.
+
+## How it works (3 layers of "how?")
+
+- **How?** Wavelength on the board $\\lambda = c/(f\\sqrt{\\varepsilon_{eff}})$.
+
+  - **And how does that work?** Electrical length $= \\ell/\\lambda$.
+
+    - **And how does that work?** Short lines (< λ/20) barely transform the impedance.
+
+## Why it matters (3 layers of "why?")
+
+- **Why?** GPS 1.575 GHz: λ ≈ 105 mm, so 18 mm ≈ 0.17 λ (matters) and 6.1 mm ≈ 0.06 λ (minor).
+
+  - **But why?** CAN at 1 Mbit/s: edges of tens of ns, line lengths of cm on the board are electrically short.
+
+    - **But why?** [[SPI]] at a few MHz over 50-70 mm: fine.
+
+## The math
+$$\frac{\ell}{\lambda} = \frac{18\,\text{mm}}{105\,\text{mm}} \approx 0.17$$
+
+## Related
+- [[Microstrip impedance]]
+- [[Dielectric constant]]

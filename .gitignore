@@ -1,0 +1,5 @@
+70 Sources/Library PDFs/
+.vaultgen/check.json
+__pycache__/
+.obsidian/workspace*.json
+.trash/

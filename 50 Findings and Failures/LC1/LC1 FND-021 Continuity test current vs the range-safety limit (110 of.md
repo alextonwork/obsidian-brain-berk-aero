@@ -1,0 +1,25 @@
+---
+aliases:
+  - "LC1 FND-021"
+tags:
+  - finding
+  - lc1
+type: finding
+boards:
+  - "[[LC1]]"
+---
+
+# LC1 FND-021 Continuity test current vs the range-safety limit (110 of
+
+**Board:** [[LC1]]  
+**Record:** `FND-021` in [04_reviews/findings_and_waivers.csv](https://github.com/alextonwork/berk-launch-controller/blob/claude/project-thread-s399a9/lc1/evidence/04_reviews/findings_and_waivers.csv)
+
+| Field | Value |
+|---|---|
+| Kind | check |
+| Finding | [[Continuity sense\|Continuity test]] current vs the range-safety limit (1/10 of [[All-fire and no-fire current\|no-fire]] or 50 mA, whichever is less) |
+| Source | [[AFSPCMAN 91-710 Vol 3 range safety\|SRC-128]] para 13.3.6.6; analysis/ledger.json i_test_max_ma, fault_worst_frac_nofire_pct; [[Berk launch controller paper design\|SRC-101]] [[LCP D16 Initiator assumed 0.65 to 2.0 ohm, all-fire budget 2.0 A\|D16]] |
+| Requirements | [[LC1 LC1-007 Continuity sense current stays below the 0.10 A no-fire\|LC1-007]] |
+| Current implementation | continuity sense |
+| Action to close | Normal test current 1.6 mA max = 1.6 % of the 0.10 A no-fire basis; worst single fault 8.7 mA = 8.7 %. Both under the 10 mA limit. MJG Firewire allows 40 mA ([[MJG Firewire initiator ratings\|SRC-130]]) |
+| Status | PROPOSED CLOSE (bro) |

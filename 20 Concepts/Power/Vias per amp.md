@@ -1,0 +1,39 @@
+---
+aliases:
+  - "one via per amp"
+tags:
+  - layout
+  - power
+  - concept
+type: concept
+boards:
+  - "[[Board 1]]"
+---
+
+# Vias per amp
+
+> [!abstract] Definition
+> A rule of thumb (TI SLVA773): use about one standard via per amp when a high current changes layers.
+
+## How it works (3 layers of "how?")
+
+- **How?** A 0.3 mm [[Via|plated via]] has a few mΩ and limited current capacity.
+
+  - **And how does that work?** Several in parallel share current and lower inductance.
+
+    - **And how does that work?** [[Board 1]]: 5V_SYS 49 vias at 3.1 A peak, VSYS 10.
+
+## Why it matters (3 layers of "why?")
+
+- **Why?** A single via at 5 A would heat and could fuse.
+
+  - **But why?** [[Via inductance]] adds to [[Hot loop|hot loops]].
+
+    - **But why?** Cheap to add.
+
+## Sources
+- [[TI SLVA773 Five steps to a good boost layout]]
+
+## Related
+- [[Via]]
+- [[Power pours]]

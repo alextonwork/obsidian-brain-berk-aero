@@ -1,0 +1,45 @@
+---
+aliases:
+  - "thermal reliefs"
+  - "thermal spokes"
+tags:
+  - layout
+  - assembly
+  - concept
+type: concept
+boards:
+  - "[[Board 1]]"
+  - "[[Carrier v3]]"
+---
+
+# Thermal relief
+
+> [!abstract] Definition
+> Connecting a pad to a [[Copper pour|copper pour]] through a few thin spokes instead of solid copper.
+
+## How it works (3 layers of "how?")
+
+- **How?** Usually 2-4 spokes of fixed width.
+
+  - **And how does that work?** The spokes slow heat flowing from the pad into the plane.
+
+    - **And how does that work?** So a [[Hand soldering|soldering iron]] can bring the pad up to temperature.
+
+## Why it matters (3 layers of "why?")
+
+- **Why?** A through-hole pad solid to a big plane is very hard to hand-solder (cold joints).
+
+  - **But why?** SMD [[Pad size|pads]] are reflowed, so solid connection gives better ground and heat ([[CV3 DEC-11 Zone fill thermal relief on through-hole pads only, solid|CV3 DEC-11]]).
+
+    - **But why?** ECSS 70-12C 14.3.3j asks for thermal relief on [[NPTH and PTH|PTH]] to planes.
+
+## How we used it
+[[Board 1]] and carrier: SMD solid, THT thermal relief.
+
+## Alternatives we did not choose
+- [[Thermal relief everywhere]]
+
+## Related
+- [[Starved thermal relief]]
+- [[Copper pour]]
+- [[Hand soldering]]

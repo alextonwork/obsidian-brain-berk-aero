@@ -1,0 +1,45 @@
+---
+aliases:
+  - "RTV staking"
+  - "strain relief"
+  - "stake"
+tags:
+  - assembly
+  - reliability
+  - concept
+type: concept
+boards:
+  - "[[Board 1]]"
+---
+
+# Staking
+
+> [!abstract] Definition
+> Bonding heavy or tall parts and wires to the board with RTV or epoxy so vibration loads go through the adhesive, not the solder joints.
+
+## How it works (3 layers of "how?")
+
+- **How?** Apply adhesive between the part body and the board, or around a wire at the board edge.
+
+  - **And how does that work?** It stiffens the mass-spring system and raises its resonance.
+
+    - **And how does that work?** Strain relief keeps cable pull off the [[Pad size|pads]].
+
+## Why it matters (3 layers of "why?")
+
+- **Why?** ECSS-Q-ST-70-61 calls for staking parts above a mass threshold.
+
+  - **But why?** The NASA SpaceCube analysis shows solder-joint fatigue is driven by board flex near heavy parts.
+
+    - **But why?** A [[VTVL avionics system|VTVL]] vehicle and a static fire stand both vibrate hard; [[Board 1]]'s [[Teensy 4.1|Teensy]] and radio sit in friction sockets that would walk out (FND-015).
+
+## How we used it
+Board 1: stake [[Arming plug|XT30]] pigtails, screw terminals, L1/L_BOOST1; plan a socket hold-down for the Teensy and radio.
+
+## Sources
+- [[ECSS-Q-ST-70-61C High reliability assembly]]
+- [[NASA SpaceCube life cycle analysis (physics of failure)]]
+
+## Related
+- [[Solder joint fatigue]]
+- [[Hand soldering]]

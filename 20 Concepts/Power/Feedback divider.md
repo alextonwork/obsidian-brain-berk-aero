@@ -1,0 +1,39 @@
+---
+aliases:
+  - "FB divider"
+  - "feedback resistors"
+tags:
+  - power
+  - concept
+type: concept
+boards:
+  - "[[Board 1]]"
+---
+
+# Feedback divider
+
+> [!abstract] Definition
+> Two resistors that scale a regulator's output down to its internal reference voltage; their ratio sets the output voltage.
+
+## How it works (3 layers of "how?")
+
+- **How?** The regulator servos its FB pin to $V_{ref}$.
+
+  - **And how does that work?** With $R_{top}$ from output to FB and $R_{bot}$ from FB to ground, $V_{out}=V_{ref}(1+R_{top}/R_{bot})$.
+
+    - **And how does that work?** The FB node is high impedance, so it picks up noise if it is long or runs next to SW.
+
+## Why it matters (3 layers of "why?")
+
+- **Why?** It defines the rail.
+
+  - **But why?** Its resistor tolerance sets the output tolerance.
+
+    - **But why?** Its trace is sensitive, so SLVA773 step 4 says keep it short and away from SW ([[B1 FND-014 Boost FB divider 8 mm from FB pin (10.5 mm trace), 2.7 mm|B1 FND-014]]).
+
+## The math
+$$V_{out} = V_{ref}\left(1+\frac{R_{top}}{R_{bot}}\right)$$ [[TPS61088]] ($V_{ref}$ = 1.212 V class): $178\text{k}/56.2\text{k}$ → $1.212\times(1+3.167)\approx 5.05$ V; the README quotes 5.02 V with the datasheet reference.
+
+## Related
+- [[Boost converter]]
+- [[Switch node]]

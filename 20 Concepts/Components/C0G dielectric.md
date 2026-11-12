@@ -1,0 +1,42 @@
+---
+aliases:
+  - "C0G"
+  - "NP0"
+  - "Class 1 dielectric"
+tags:
+  - component
+  - capacitor
+  - concept
+type: concept
+boards:
+  - "[[LC1]]"
+---
+
+# C0G dielectric
+
+> [!abstract] Definition
+> Class 1 ceramic (also NP0): capacitance changes less than ±30 ppm/°C, has no DC-bias loss and no ageing. Low [[Dielectric constant|permittivity]], so small values only.
+
+## How it works (3 layers of "how?")
+
+- **How?** Paraelectric (not ferroelectric) ceramic, so no domains to align.
+
+  - **And how does that work?** Capacitance is nearly independent of voltage, temperature and time.
+
+    - **And how does that work?** Available up to about 100 nF-1 µF in larger packages.
+
+## Why it matters (3 layers of "why?")
+
+- **Why?** Timing circuits need a capacitor that is the same value at every temperature and voltage.
+
+  - **But why?** [[LC1]] replaced a ±20 % 1 µF film cap with 220 nF C0G 5 % for the [[Fire window one-shot|fire window]] ([[LC1 DEC-018 Fire window RC C28 1 uF film replaced by 220 nF C0G 5 %|DEC-018]]).
+
+    - **But why?** An [[X7R and X5R dielectrics|X7R]] there would drift with voltage as it charges, making the window time depend on itself.
+
+## Sources
+- [[KEMET C0G MLCC catalog]]
+
+## Related
+- [[MLCC]]
+- [[Fire window one-shot]]
+- [[X7R and X5R dielectrics]]

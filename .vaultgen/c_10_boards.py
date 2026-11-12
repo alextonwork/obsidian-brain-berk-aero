@@ -1,0 +1,298 @@
+"""System and board notes."""
+from core import N, C
+from records import IDX
+
+def reclist(ns, prefix):
+    items = sorted((k, v) for k, v in IDX[ns].items() if k.startswith(prefix))
+    return r'\n'.join(f'- [[{v}]]' for k, v in items)
+
+def recsec(ns):
+    out = []
+    for head, pre in (('Requirements', ('SYS', 'PWR', 'PYRO', 'SENS', 'GPS', 'RF', 'CAN', 'MECH', 'ENV', 'THR', 'TMP', 'PRS', 'SYNC', 'IF', 'TEST', 'FAB', 'LC1-', 'DL', 'Q-', 'FM')),
+                      ('Design decisions', ('DEC', 'DEV', 'D')), ('Findings and failures', ('FND',)),
+                      ('Changes', ('CHG', 'REV')), ('Unknowns', ('UNK',)), ('Verification', ('VER',))):
+        items = sorted((k, v) for k, v in IDX[ns].items() if k.startswith(pre) and not k.startswith('DS') and v.startswith(ns + ' '))
+        if head == 'Design decisions' and ns != 'LCP':
+            items = [x for x in items if x[0].startswith(('DEC', 'DEV'))]
+        if items:
+            out.append(f'### {head} ({len(items)})\n' + r'\n'.join(f'- [[{v}]]' for k, v in items))
+    return r'\n\n'.join(out)
+
+N('Static test measurement box', '10 Systems and Boards', r'''
+> [!abstract] What it is
+> A Pelican-case data logger that measures a rocket motor on a static test stand: **thrust** (load cell), **chamber pressure** (transducer), **temperatures** (4 thermocouples). It logs to SD at 1 kHz and mirrors live data to a laptop over Ethernet. It never fires anything.
+
+```mermaid
+flowchart LR
+  LC[Load cell QLMH-P 100 kg] --> ADC1[ADS1220 #1 24-bit]
+  PT[Pressure transducer 0.5-4.5 V] --> DIV[7.5k/15k divider] --> A0[Teensy A0]
+  PT -.future.-> ADC2[ADS1220 #2]
+  TC[4x Type K thermocouples] --> MAX[4x MAX31856]
+  ADC1 -->|SPI1| T[Teensy 4.1]
+  ADC2 -->|SPI1| T
+  MAX -->|SPI0| T
+  A0 --> T
+  T --> SD[microSD log 1 kHz]
+  T -->|Ethernet UDP 9000| LAP[Laptop 192.168.50.1]
+  B1[Board 1 SYNC] -->|PC817 opto| T
+  T -->|UDP broadcast| LC1[LC1 launch controller]
+```
+
+## The boards that make it
+- [[Carrier v1]]: first PCB, received 2026-11-10, being assembled.
+- [[Carrier v2]]: added the SYNC opto input. Not ordered.
+- [[Carrier v3]]: analog re-layout. Not ordered, waiting on bro's gates.
+
+## Why it is built this way
+- **Why a box at all?** A motor test only happens once per motor, so the data must be captured reliably: the SD card is the primary record and the Ethernet stream is a convenience.
+  - **Why SD first?** Ethernet can drop packets; a local file at 1 kHz cannot be "lost in transit". P1 proved it: 1,797,685 rows in 30 min, 0 missing.
+    - **Why does that matter?** Thrust curves need every sample for total impulse $I = \int F\,dt$; a gap biases the integral.
+- **Why never fire from the box?** Keeping measurement and ignition in separate boxes means a measurement bug can never cause an ignition. See [[Separation of measurement and firing]].
+
+## Prototype stages
+P1 SD logging (done) → P2 thrust (working, kettlebell sign-off pending) → P3 temperatures (done) → P4 pressure (working) → P5 Ethernet (kit not ordered) → P6 in the case → P7 outdoor dry run. See [[Static test box prototype stages]].
+
+## Key numbers
+- Load cell slope about 20,800 counts/kg at 3.3 V excitation (see [[Load cell counts per kg derivation]]).
+- Pressure transducer reads about 0.44 V at 0 psi (zeroed in software).
+- Static IPs: box 192.168.50.2, laptop .1, LC1 .30.
+''', tags=['system'], aliases=['static test box', 'test box', 'the box'], kind='system',
+  links=['Carrier v1', 'Carrier v2', 'Carrier v3', 'Teensy 4.1', 'Pelican case integration', 'LC1 UDP link'])
+
+N('VTVL avionics system', '10 Systems and Boards', r'''
+> [!abstract] What it is
+> The avionics for a civilian vertical-takeoff, vertical-landing (VTVL) rocket testbed: three boards on one CAN-FD bus and one 5 V power bus, all fed from [[Board 1]].
+
+```mermaid
+flowchart TB
+  B1[Board 1 flight computer<br>Teensy 4.1, IMU, baro, mag, GPS, radio, pyro, power]
+  B2[Board 2 perception<br>Pi Zero 2 W + STM32G431]
+  B3[Board 3 gimbal<br>STM32G431 + 4x TMC2300]
+  B1 == CAN-FD 1 Mbit/s + SYNC + FAULT_N ==> B2
+  B1 == CAN-FD + MOTOR_EN ==> B3
+  B1 -- 5V_SYS via load switch J_PWR1 --> B2
+  B1 -- 5V_SYS via load switch J_PWR2 --> B3
+  B1 -. 433 MHz FSK .-> GS[Ground station LilyGO LoRa32]
+  B1 -- SYNC opto J_BOX1 --> BOX[Static test box]
+```
+
+## Boards
+- [[Board 1]]: designed, routed, r36 ready for bro's order decision.
+- [[Board 2 perception board]] and [[Board 3 gimbal board]]: not designed yet (phase C, once an airframe exists).
+
+## Why one flight computer powers and commands the others
+- **Why centralise power on Board 1?** One battery, one charger, one boost: fewer packs to manage on test day.
+  - **Why the load switches then?** If Board 2 or 3 shorts, its port current-limits and Board 1 stays up ([[B1 PWR-004|PWR-004]]).
+    - **Why does Board 1 staying up matter?** It owns the radio and the pyro channels, so it is the board that must survive to report and to stay safe.
+- **Why can pyro never be commanded over CAN?** So a bug or a babbling node on the bus cannot fire a charge ([[B1 SYS-002|SYS-002]]).
+''', tags=['system'], aliases=['VTVL', 'VTVL testbed', 'VTVL avionics'], kind='system',
+  links=['Board 1', 'CAN bus', 'Pyro channel'])
+
+N('Board 2 perception board', '10 Systems and Boards', r'''
+> [!info] Context node (not designed yet)
+> Raspberry Pi Zero 2 W plus an STM32G431 supervisor. TF-Luna lidar on the STM32 UART; AMG8833 thermal camera and OV5647 camera on the Pi. Powered from [[Board 1]] port J_PWR1 (estimated 0.82 A typical, 1.58 A peak).
+
+Why it matters to Board 1: its estimated peak current set the port current limit R21 = 53.6k ([[B1 DEC-003|DEC-003]]) and is still an unknown ([[B1 UNK-002|UNK-002]]). It must terminate the CAN bus with 120 Ω because Board 1 sits mid-bus, and its SYNC input must be high-Z with no pull-down stronger than 10k.
+''', tags=['system'], aliases=['Board 2', 'Boards 2/3', 'Boards 2 and 3'], kind='board', links=['VTVL avionics system', 'CAN bus termination'])
+
+N('Board 3 gimbal board', '10 Systems and Boards', r'''
+> [!info] Context node (not designed yet)
+> STM32G431 driving 4 TMC2300 stepper drivers (STEP/DIR, UART config) for 4 GW12T-10BY steppers at 5 V, with 4 remote AS5048A encoders. Powered from Board 1 port J_PWR2 (estimated 0.59 A typical, 1.19 A peak). Only Board 3's port carries MOTOR_EN.
+
+Its estimate set R23 = 68.1k on Board 1 (1.39–1.82 A limit).
+''', tags=['system'], aliases=['Board 3'], kind='board', links=['VTVL avionics system', 'Load switch'])
+
+N('Board 1', '10 Systems and Boards', r'''
+> [!abstract] What it is
+> The VTVL flight computer, "Board 1". 74 × 140 mm, 4 layers, about 195 parts, revision **r36** (REV-B). Teensy 4.1 in sockets; BMI088 IMU, ADXL375 high-g accel, BMP581 baro, MMC5983MA magnetometer, MAX-M10S GPS, RFM96W 433 MHz radio, two pyro channels, BQ25622 charger, TPS61088 5 V boost, TLV62569 3.3 V buck, two TPS2557 load switches, TJA1051T/3 CAN.
+
+![[board1_r36_top.png]]
+![[board1_r36_bottom.png]]
+
+## Block diagram
+```mermaid
+flowchart LR
+  USB[USB-C charge only] --> CHG[BQ25622 charger]
+  BAT[1S LiHV 680 mAh] <--> CHG
+  CHG -->|VSYS 3.3-4.35 V| BOOST[TPS61088 boost 5.0 V 3.1 A]
+  CHG --> BUCK[TLV62569 3.3 V buck]
+  BOOST -->|5V_SYS| LSW1[TPS2557 port B2] --> JP1[J_PWR1]
+  BOOST --> LSW2[TPS2557 port B3] --> JP2[J_PWR2]
+  BOOST --> TEENSY[Teensy 4.1 VIN]
+  BUCK -->|3V3_D| GPS[MAX-M10S] & RAD[RFM96W]
+  BUCK -->|ferrite 3V3_A| SENS[BMI088, ADXL375, BMP581, MMC5983MA]
+  TEENSY -->|SPI| SENS
+  TEENSY -->|CAN3| CAN[TJA1051T/3] --> JSIG[J_SIG1/2]
+  P3S[3S pyro pack XT30] --> ARM[Arm plug] --> PY[2 pyro channels AO3400A x2 + 2x CRM2512 4.7R]
+  TEENSY -->|pin 3 SYNC| JBOX[J_BOX1 to box opto]
+```
+
+## Layout, top to bottom
+Top edge: CAN/power ports and load switches → left edge J_BOX1 → radio → sensors in the quiet middle → GPS at the right edge → pyro block middle-right → power converters at the bottom → Teensy lower-left. See [[Board 1 layout walkthrough]] and [[Placement by noise and function]].
+
+![[board1_in1_gnd_plane.png]]
+*In1: one unbroken GND plane, nothing routed on it ([[Solid ground plane]]).*
+
+## How the board evolved
+```mermaid
+timeline
+  2026-11-04 : rev A routed (Freerouting + scripts), DRC clean
+  2026-11-07 : audit finds 6 must-fix items : REV-B power, pyro, GPS rework
+  2026-11-08 : CHG-001 teardrops : CHG-003 cap ratings : CHG-004 PMID loop : CHG-005..007 KiCad 10 fixes and DFM cleanup (r35)
+  2026-11-10 : r36 CHG-008 off-board holes + sensor no-go areas : CHG-009 silk labels
+```
+- **Why was there a rework at all?** The autorouter treated power nets like signals ([[Autorouter blind spots]]). DRC passed, but the boost hot loop was 9 mm long and 5 A ran on 0.5 mm traces ([[B1 FND-001|FND-001]]).
+  - **Why did DRC not catch it?** DRC checks legality (clearances, connections), not quality. See [[DRC passes is not the same as good]].
+    - **Why does that matter for every board?** Every board since was checked against its datasheet layout section, not just DRC.
+
+## Status (as of 2026-11-10)
+r36 is manufacturable as far as automated checks go (KiCad 10.0.8 DRC 0/0, parity 0, ERC 0). **r35 must not be ordered** (holes outside the outline, [[B1 FND-024|FND-024]]). Pyro stays on 1 Ω dummy loads until an independent reviewer checks the failure behaviour ([[B1 FND-016|FND-016]]).
+
+Order spec: 4 layers, 1.6 mm, JLC04161H-7628, 1 oz / 1 oz, ENIG, tented vias, stencil.
+
+## Every record for this board
+''' + recsec('B1'), tags=['board'], aliases=['VTVL Board 1', 'flight computer', 'Board 1 r36'], kind='board',
+  links=['VTVL avionics system', 'Static test measurement box', 'Pelican case integration'])
+
+N('Carrier v1', '10 Systems and Boards', r'''
+> [!abstract] What it is
+> The first static-test-box carrier PCB (routed 2026-11-02 with Freerouting, logo 2026-11-03). 2-layer, Teensy 4.1 plus breakout modules in sockets. **Boards arrived 2026-11-10** and bro is assembling v1.
+
+![[carrier_v1_placement_map.png]]
+![[carrier_v1_silk_logo.png]]
+
+## What it carries
+Teensy 4.1 (2 × 24 sockets), Olimex BB-ADS1220 (thrust), 4 × Adafruit MAX31856, 7.5k/15k pressure dividers with 10 nF caps on A0/A1, screw terminals (5 mm pitch: load cell 2+3 dovetailed, pressure, power), optional second ADS1220 socket, LP2985 5 V analog LDO footprint, AVDD select jumper, LEDs on pins 28-30.
+
+## Bring-up so far (2026-11-10, minimal fit)
+Teensy, ADS #1, 4 MAX, R1-R4, C6/C7, USB power, J4/J12/J13 bridged 1-2: ADS registers read back correctly at about 980 SPS, pressure and 5 V rail OK, T1 OK; T2-T4 show fault 0x02 until probes are fitted (expected: open thermocouple).
+
+## Why v1 has no SYNC input
+SYNC was agreed after v1 was ordered. The fix for v1 is a bodge wire from J1 pad 9 (Teensy pin 7) to a small opto perfboard ([[Box and Board 1 integration review|integration review]]). [[Carrier v2]] put it on the board.
+''', tags=['board'], aliases=['carrier v1', 'v1 carrier'], kind='board', links=['Static test measurement box', 'Carrier v2', 'Carrier v3'])
+
+N('Carrier v2', '10 Systems and Boards', r'''
+> [!abstract] What it is
+> Carrier v1 plus the Board 1 SYNC input: J19 JST-GH SM02B-GHS-TB → PC817C (U2) → Teensy pin 7 with a 10k pull-up and 10 nF (C9), an ISO netclass keeping B1_GND at least 0.8 mm from box copper. Built 2026-11-04, never ordered. Backed up 2026-11-08 (SHA256SUMS).
+
+![[carrier_v2_top.png]]
+
+## Why it was replaced by v3
+The geometry check ([[Carrier v3]] `checks.py` on v2) found the load-cell pair ran 106/102 mm across both layers with vias, and both layers carried about 1.5 m of track each, so neither GND pour was a real plane ([[CV3 FND-01|FND-01]], [[CV3 FND-03|FND-03]]).
+- **Why does a 100 mm analog trace matter?** The load cell gives 6.6 mV full scale; every mm of trace is antenna and every via a discontinuity ([[Critical analog track]]).
+  - **Why does a cut-up ground hurt?** Return current has to detour around cuts, widening the loop that picks up noise ([[Return current path]]).
+    - **Why is that worse for a 24-bit ADC?** At gain 128, 1 count is about $3.3/2^{23}/128 \approx 3$ nV referred to input, so microvolts of pickup are thousands of counts.
+''', tags=['board'], aliases=['carrier v2', 'v2'], kind='board', links=['Carrier v1', 'Carrier v3', 'Optocoupler'])
+
+N('Carrier v3', '10 Systems and Boards', r'''
+> [!abstract] What it is
+> The analog re-layout of the static test box carrier (2026-11-08). 150 × 100 mm, **2 layers** (bro's pick), B.Cu kept as a near-solid ground plane, ADS1220 #1 moved next to the load-cell terminal. Draft Gerbers r2 in `release_UNAPPROVED/`. **No gate closed, not ordered.**
+
+![[carrier_v3_top.png]]
+![[carrier_v3_bottom.png]]
+![[carrier_v3_routing_plot.png]]
+
+## Zones (left to right)
+| Zone | Contents |
+|---|---|
+| Digital x 50-118 | Teensy, LEDs, LED header, SYNC opto block |
+| Dividers x 117-135 | R1-R4, C6, C7 at the Teensy A0/A1 end |
+| Power x 140-195 | J3 5 V in, D1, C1 (DNP), J5 battery, U1 LP2985 |
+| Analog 1 x 160-200 | ADS1220 #1, C8, J8 load cell, J4 AVDD select, J20 shield jumper |
+| Analog 2 x 120-146 | ADS1220 #2, D2 clamp, R5 |
+| Thermocouple row y 127 | 4 MAX31856 |
+
+## v2 → v3 in numbers
+| Metric | v2 | v3 |
+|---|---|---|
+| Load-cell pair length | 106 / 102 mm, both layers, vias | **9.5 / 9.5 mm, F.Cu only, 0 vias** |
+| Excitation AVDD_SEL | 109 mm, 0.47 mm from edge | 37.7 mm |
+| B.Cu track (plane cuts) | 1569 mm | 214 mm |
+| GND fill F / B | 0.81 / 0.76 | 0.53 / **0.89** |
+
+## Why 2 layers and not 4
+See [[CV3 DEC-01|DEC-01]] and [[4-layer carrier board]]. Nothing on the carrier is fast; the hard part is one low-level analog pair, and that is solved by placement (9.5 mm), not by layer count.
+
+## Every record for this board
+''' + recsec('CV3'), tags=['board'], aliases=['carrier v3', 'v3 carrier', 'the carrier', 'carrier board'], kind='board',
+  links=['Static test measurement box', 'Carrier v2', 'Analog and digital zoning'])
+
+N('LC1', '10 Systems and Boards', r'''
+> [!abstract] What it is
+> The launch controller PCB, LC1 (2026-11-12): the [[LC paper design]] turned into a real 4-layer 130 × 100 mm board, generated from a netlist written as code (`lc1/gen/design.py`). STM32G071RBT6, TPS26636 eFuse, 2 × AO3400A low side, BQ25886 2S charger, S-8252 pack protection, hardware sequencer (74HC4060 timer, 74LVC1G74 USED flip-flop, TLV7031 window comparator, two SN74LV21A AND gates), TPS3430 window watchdog, INA333 continuity amplifier, cabled Sharp display and WIZ850io Ethernet, a countdown dial and a view knob.
+
+![[lcp_fig_block.svg]]
+
+## The fire path in one line
+```mermaid
+flowchart LR
+  BAT[2S pack 6.0-8.4 V] --> F1[8 A fuse] --> KEY[Key NO contact] --> AB[ABORT NC contact] --> VINT((VINT))
+  VINT --> EF[TPS26636 eFuse ~4.8 A limit<br>EN = HS_EN] --> FP[FIRE+] --> IGN[[igniter]] --> FN[FIRE-] --> LS[2x AO3400A<br>gate = LS_GATE] --> SH[10 mOhm shunt] --> GND
+  VINT --> LDO[ARM LDO 3.3 V] --> SEQ[Hardware sequencer]
+  SEQ --> EF
+  SEQ --> LS
+```
+
+## What bro added to the paper design
+- **Countdown dial**: 12-way selector, positions 10/15/20/30/45/60 s, anything else refuses to arm ([[LC1 DEC-008|DEC-008]]).
+- **View knob**: encoder paging thrust, pressure, loop resistance, battery ([[LC1 DEC-009|DEC-009]]).
+- **Live thrust** from the static test box over UDP ([[LC1 UDP link]]).
+
+## Status
+Gate 5 in progress; **do not order** until bro closes it. Dummy loads only until an independent reviewer checks the fire path ([[LC1 FND-016|FND-016]]).
+
+## Every record for this board
+''' + recsec('LC1'), tags=['board'], aliases=['launch controller', 'LC1 board', 'LC1 PCB'], kind='board',
+  links=['LC paper design', 'Dead bus fire path', 'Hardware sequencer', 'Static test measurement box'])
+
+N('LC paper design', '10 Systems and Boards', r'''
+> [!abstract] What it is
+> bro's frozen submission for the Berk Aerospace Systems electrical-engineer exercise: a rechargeable rocket launch controller, delivered as a PDF built from a single number ledger, with a Monte Carlo of the timers, an exhaustive formal model of the sequencer, ngspice decks and simulated reviewer rounds. **Thesis: hardware owns energy and time; firmware owns information.**
+
+![[lcp_fig_states.svg]]
+![[lcp_fig_sequencer.svg]]
+![[lcp_fig_timing.svg]]
+![[lcp_fig_panel.svg]]
+![[lcp_fig_schematic.svg]]
+![[lcp_fig_mc.svg]]
+
+## The thesis, three whys deep
+- **Why should hardware own energy and time?** Because firmware can hang, reset or be wrong, and the one failure that matters (an unintended launch) must not depend on code being right.
+  - **Why time as well as energy?** A switch that is "on" for too long dumps energy into a shorted loop; bounding the window in hardware (1.2-1.8 s) bounds the energy (see [[Fire window one-shot]]).
+    - **Why then let firmware do anything?** Firmware is great at information: classifying continuity, showing state, logging. It is allowed to *deny* a fire, never to *cause* one alone ([[Cut set]]).
+
+## How it was checked
+- [[Number ledger]]: every printed number comes from `analysis/ledger.json`; a release gate fails if the PDF prints a number not in the ledger.
+- [[Monte Carlo tolerance analysis]]: 10,000 runs of the timers.
+- [[Formal model checking]]: exhaustive model of the sequencer and state machine with fault injection.
+- [[Simulated design review]]: reviewer rounds 1-3 that produced D35-D72.
+
+## Every record
+''' + recsec('LCP'), tags=['board', 'design'], aliases=['paper design', 'Berk submission', 'launch controller paper design'],
+  kind='board', links=['LC1', 'Launch controller state machine', 'Hardware sequencer'])
+
+N('Pelican case integration', '10 Systems and Boards', r'''
+> [!abstract] What it is
+> Both [[Board 1]] and the static-test-box carrier live in **one Pelican case** on test day. Interior measured about 425 × 327 mm (16¾ × 12⅞ in); Board 1 is 74 × 140 mm, carrier 150 × 100 mm, so both fit with room.
+
+## Rules that come from sharing a case
+1. **Grounds never tie.** The only link is SYNC through an optocoupler ([[Galvanic isolation]]).
+2. **Board 1 left of the carrier, rotated 180°**, so J_BOX1 faces carrier J19 and the GH lead is 80-100 mm.
+3. **No USB to either Teensy on test day.** Two USB cables to one laptop would tie the grounds through the laptop ([[Ground loop]]). Box talks over Ethernet (transformer-isolated), Board 1 over radio.
+4. **Radio antenna on an RP-SMA bulkhead**, about +10 dBm, so 433 MHz does not rectify into the ADS1220 front end.
+5. **Pyro leads twisted, in their own gland**, away from load-cell and thermocouple cables.
+6. About 25 mm height above Board 1 on M3 standoffs.
+
+## Combined bench tests before the first live fire
+1. No SYNC edges while Board 1 is unpowered, booting, reset.
+2. One fire-command dry run gives exactly one sync in the box CSV.
+3. No continuity between box GND and Board 1 GND or pyro negative.
+4. Radio transmitting continuously: zero shift below about ±1 g.
+5. Pyro dry fire into a dummy load: no spike on load cell or thermocouples.
+6. 30 min closed case in the sun: no resets, files complete.
+7. SYNC at J_SIG above 2.3 V when high with the box connected.
+8. Board 1 bench current check.
+
+Template to cut the tray: `/mnt/project-files/vtvl-avionics/case_layout_template.pdf` (print at 100 %, check the 100 mm bar).
+''', tags=['system', 'integration'], aliases=['one Pelican case', 'case integration', 'Pelican case'], kind='system',
+  links=['SYNC link Board 1 to box', 'Board 1', 'Carrier v3'])

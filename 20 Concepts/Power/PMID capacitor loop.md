@@ -1,0 +1,49 @@
+---
+aliases:
+  - "PMID loop"
+  - "PMID"
+tags:
+  - power
+  - layout
+  - concept
+type: concept
+boards:
+  - "[[Board 1]]"
+---
+
+# PMID capacitor loop
+
+> [!abstract] Definition
+> In the [[BQ25622]], PMID is the node between the input blocking FET and the high-side switch. The PMID capacitor and the IC's GND pin form the charger's highest-di/dt loop.
+
+![[board1_charger_after.png]]
+
+## How it works (3 layers of "how?")
+
+- **How?** TI §11.1 step 1: put the PMID caps closest, with their ground "close to the GND pin using the shortest copper trace or [[Solid ground plane|GND plane]] on the same layer as the IC".
+
+  - **And how does that work?** On r32 the SW [[Copper pour|pour]] on F.Cu blocked that top-layer path, so the loop went through In1 (two layer changes).
+
+    - **And how does that work?** CHG-004 moved SW to In2 and joined the 100 nF C5 GND pad to pin 15 on F.Cu: C5 PMID 1.63 mm and GND 1.91 mm from the pins, 0 layer changes.
+
+## Why it matters (3 layers of "why?")
+
+- **Why?** Layer changes add [[Via inductance|via inductance]] into the fastest loop.
+
+  - **But why?** The 100 nF part sits closest because it handles the highest-frequency current; the 10 µF behind it handles the bulk.
+
+    - **But why?** This was a must-fix found only when the TI and Bhargava documents were read closely ([[B1 FND-012 Charger PMID cap GND reaches pin 15 through In1 (2 layer|B1 FND-012]]).
+
+## Sources
+- [[TI BQ25622 datasheet]]
+- [[Bhargava 2011 Buck converter EMI reduction by layout]]
+- [[TI BQ25620 BQ25622 EVM user guide]]
+
+## Figures
+![[board1_charger_before.png]]
+
+## Related
+- [[Hot loop]]
+- [[Power path charger]]
+- [[B1 DEC-006 Charger switch node moves to In2, so the PMID cap GND can]]
+- [[Via inductance]]

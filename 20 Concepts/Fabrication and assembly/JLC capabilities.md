@@ -1,0 +1,43 @@
+---
+aliases:
+  - "JLC limits"
+  - "JLCPCB capabilities"
+  - "JLC standard capability"
+tags:
+  - fab
+  - concept
+type: concept
+boards:
+  - "[[Board 1]]"
+  - "[[Carrier v3]]"
+  - "[[LC1]]"
+---
+
+# JLC capabilities
+
+> [!abstract] Definition
+> JLCPCB's published manufacturing limits for standard orders: minimum track/space, drill, [[Annular ring|annular ring]], via-to-via, copper-to-edge, silkscreen size and slot widths.
+
+## How it works (3 layers of "how?")
+
+- **How?** Published as a capabilities table on their website.
+
+  - **And how does that work?** `tools/jlc_precheck` encodes the limits that matter and checks every push in CI.
+
+    - **And how does that work?** Board rules ([[LC1 DEC-012 Net classes FIRE 0.8 mm 0.2 mm clearance 1.0-0.5 mm vias|LC1 DEC-012]]): 0.15 mm minimum clearance and track, 0.3 mm minimum hole.
+
+## Why it matters (3 layers of "why?")
+
+- **Why?** JLC has no public [[JLC DFM|DFM]] API, so a local check catches capability hits before the one web upload per [[Release package|release candidate]].
+
+  - **But why?** Designing at the limit invites yield problems; designing comfortably inside it is free on these boards.
+
+    - **But why?** Some flags are expected (stock [[Footprint|footprints]], same-net features) and get explained, not fixed.
+
+## How we used it
+All three boards (CI [[Continuous integration|jlc_precheck]]).
+
+## Related
+- [[JLC DFM]]
+- [[Custom design rules]]
+- [[Continuous integration]]

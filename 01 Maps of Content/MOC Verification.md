@@ -1,0 +1,58 @@
+---
+tags:
+  - moc
+type: moc
+---
+
+# MOC Verification
+
+> [!tip] Every verification record, generated from the evidence files in the three repos.
+
+## Board 1
+12 records.
+
+- [[B1 VER-CAN-001 check of CAN-001 CAN mid-bus, no termination]]
+- [[B1 VER-ENV-001 check of ENV-001 environment]]
+- [[B1 VER-GPS-001 check of GPS-001 GPS + active antenna]]
+- [[B1 VER-MECH-001 check of MECH-001 4x M3 holes]]
+- [[B1 VER-PWR-002 check of PWR-002 4.35 V LiHV termination]]
+- [[B1 VER-PWR-003 check of PWR-003 5V_SYS 3.13 A peak]]
+- [[B1 VER-PWR-004 check of PWR-004 port isolation]]
+- [[B1 VER-PWR-005 check of PWR-005 3V3 not on Teensy pin]]
+- [[B1 VER-PYRO-002 check of PYRO-002 fire current]]
+- [[B1 VER-PYRO-003 check of PYRO-003 50 ms fire]]
+- [[B1 VER-PYRO-004 check of PYRO-004 FET self-test levels]]
+- [[B1 VER-SENS-001 check of SENS-001 sensor set]]
+
+## Carrier v3
+14 records.
+
+- [[CV3 VER-01 v3 netlist covers every v2 function (netlist diff)]]
+- [[CV3 VER-02 Outline 150 x 100, 4 corner holes, keepouts LR-03LR-04]]
+- [[CV3 VER-03 LC_SIG+- length, layers, vias, over-plane fraction]]
+- [[CV3 VER-04 KiCad DRC with schematic parity, ISO netclass rule]]
+- [[CV3 VER-05 KiCad ERC]]
+- [[CV3 VER-06 Derating table]]
+- [[CV3 VER-07 Bench AVDD_SEL = 3.30 V (J4 1-2) and 5.0 V (J4 2-3) at TP8]]
+- [[CV3 VER-08 Bench zero-load noise 10 s at 1 kSPS vs breadboard baseline]]
+- [[CV3 VER-09 Bench 4 TC read with 0 faults; 4 cold-junction temps within]]
+- [[CV3 VER-10 Bench A0 voltage at 03060 psi vs gauge; A1 = 5 V rail 3]]
+- [[CV3 VER-11 Integration tests 1-8 (box-vtvl-integration.md), incl]]
+- [[CV3 VER-12 Every test point probes the right rail (meter, power on)]]
+- [[CV3 VER-13 Continuity J8.5 to J20.2; J20.3 to H3 barrel; J20.1 to GND]]
+- [[CV3 VER-14 Fit check in the case with the printed layout; staking]]
+
+## LC1
+11 records.
+
+- [[LC1 VER-LC1-003 check of LC1-003 Count timer floor]]
+- [[LC1 VER-LC1-004 check of LC1-004 Fire window]]
+- [[LC1 VER-LC1-005 check of LC1-005 Watchdog gating]]
+- [[LC1 VER-LC1-006 check of LC1-006 Fire current]]
+- [[LC1 VER-LC1-008 check of LC1-008 Charger interlock]]
+- [[LC1 VER-LC1-009 check of LC1-009 Dial positions]]
+- [[LC1 VER-LC1-010 check of LC1-010 View knob pages]]
+- [[LC1 VER-LC1-011 check of LC1-011 UDP receive]]
+- [[LC1 VER-LC1-014 check of LC1-014 DRCERC KiCad 10.0.8]]
+- [[LC1 VER-LC1-014-2 check of LC1-014 JLC capability precheck]]
+- [[LC1 VER-LC1-020 check of LC1-020 Netlist parity]]

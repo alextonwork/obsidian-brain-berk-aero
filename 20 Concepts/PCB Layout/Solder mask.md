@@ -1,0 +1,39 @@
+---
+aliases:
+  - "soldermask"
+  - "mask"
+tags:
+  - fab
+  - concept
+type: concept
+boards:
+  - "[[Board 1]]"
+  - "[[Carrier v3]]"
+  - "[[LC1]]"
+---
+
+# Solder mask
+
+> [!abstract] Definition
+> The coloured polymer layer over the copper, with openings only where parts are soldered.
+
+## How it works (3 layers of "how?")
+
+- **How?** Applied as liquid photo-imageable ink, exposed and developed.
+
+  - **And how does that work?** Openings are slightly larger than [[Pad size|pads]] (expansion).
+
+    - **And how does that work?** Minimum web between openings about 0.1 mm (ECSS 7.8.2.2: ≥ 100 µm).
+
+## Why it matters (3 layers of "why?")
+
+- **Why?** Stops solder bridging and protects copper.
+
+  - **But why?** Under the [[Barometer|BMP581]], mask creates a step that stresses the MEMS — Bosch says no mask under the sensor ([[B1 FND-026 BMP581 (U4) had a GND track, pour and solder mask under the|B1 FND-026]]).
+
+    - **But why?** Mask openings exposing traces are [[JLC DFM|DFM]] dangers ([[B1 FND-031 JLC DFM report on r36 (bro upload 2026-11-10 1239) Danger|B1 FND-031]]).
+
+## Related
+- [[Solder mask dam]]
+- [[Tented via]]
+- [[Silkscreen]]

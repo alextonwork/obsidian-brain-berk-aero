@@ -1,0 +1,46 @@
+---
+aliases:
+  - "return path"
+  - "return current"
+  - "return paths"
+tags:
+  - layout
+  - grounding
+  - concept
+type: concept
+boards:
+  - "[[Board 1]]"
+  - "[[Carrier v3]]"
+  - "[[LC1]]"
+---
+
+# Return current path
+
+> [!abstract] Definition
+> The path the current takes back to its source. Every signal and power current flows in a loop; the "ground" half of the loop is the return path.
+
+## How it works (3 layers of "how?")
+
+- **How?** At DC, return current spreads out and takes the lowest-resistance path.
+
+  - **And how does that work?** Above roughly a few kHz it takes the lowest-inductance path: directly under the outgoing trace.
+
+    - **And how does that work?** So the shape of the ground copper under a trace decides where the return flows.
+
+## Why it matters (3 layers of "why?")
+
+- **Why?** The [[Loop inductance|loop area]] between outgoing and return current sets inductance, radiation and pickup.
+
+  - **But why?** Return currents of noisy circuits flowing under quiet ones cause shared-impedance noise.
+
+    - **But why?** Placement therefore keeps the pyro return under the [[Pyro channel|pyro block]] and far from the sensors ([[Placement by noise and function]]).
+
+## Sources
+- [[TI SCAA082A High speed layout guidelines]]
+- [[NASA-HDBK-4001A Electrical grounding architecture]]
+
+## Related
+- [[Solid ground plane]]
+- [[Plane splits]]
+- [[Ground loop]]
+- [[Common impedance coupling]]

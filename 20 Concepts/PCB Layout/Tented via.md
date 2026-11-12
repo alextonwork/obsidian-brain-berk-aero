@@ -1,0 +1,41 @@
+---
+aliases:
+  - "tented vias"
+  - "tenting"
+tags:
+  - fab
+  - concept
+type: concept
+boards:
+  - "[[Board 1]]"
+  - "[[Carrier v3]]"
+---
+
+# Tented via
+
+> [!abstract] Definition
+> A via covered by [[Solder mask|solder mask]] instead of left with exposed copper.
+
+## How it works (3 layers of "how?")
+
+- **How?** The mask layer simply has no opening over the via.
+
+  - **And how does that work?** JLC tents [[Via|vias]] by default when asked.
+
+    - **And how does that work?** Holes may still be partly open from below.
+
+## Why it matters (3 layers of "why?")
+
+- **Why?** Prevents solder bridging to nearby [[Pad size|pads]] during [[Hand soldering|hand assembly]].
+
+  - **But why?** Protects the plane from scratches.
+
+    - **But why?** ECSS says no tented vias in space (trapped contaminants and outgassing), so [[Carrier v3|the carrier]] records it as a deviation ([[CV3 DEV-01 ECSS 70-12C vias not tented unless agreed deviation|CV3 DEV-01]]).
+
+## Alternatives we did not choose
+- [[Untented vias per ECSS]]
+
+## Related
+- [[Via]]
+- [[Solder mask]]
+- [[Via in pad]]

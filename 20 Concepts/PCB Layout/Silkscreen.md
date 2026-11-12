@@ -1,0 +1,42 @@
+---
+aliases:
+  - "silk"
+  - "silkscreen labels"
+  - "silk labels"
+tags:
+  - fab
+  - concept
+type: concept
+boards:
+  - "[[Board 1]]"
+  - "[[Carrier v3]]"
+  - "[[LC1]]"
+---
+
+# Silkscreen
+
+> [!abstract] Definition
+> The printed ink layer with [[Reference designator|reference designators]], polarity marks, labels and logos.
+
+## How it works (3 layers of "how?")
+
+- **How?** Printed after the [[Solder mask|mask]].
+
+  - **And how does that work?** Minimum text height and line width at the fab (JLC: 1.0 mm high, 0.15 mm line).
+
+    - **And how does that work?** Ink is clipped where it would land on [[Pad size|pads]] or holes.
+
+## Why it matters (3 layers of "why?")
+
+- **Why?** Labels prevent assembly and wiring mistakes (polarity!).
+
+  - **But why?** ECSS 6.4 req 1200015: mark the board with part number and revision ([[B1 FND-029 Board had no board-level silkscreen text no battery or pyro|B1 FND-029]]).
+
+    - **But why?** Silk on pads stops solder wetting, so [[JLC DFM|DFM]] flags silk-to-pad.
+
+## How we used it
+[[Board 1|Board 1 r36]]: + / - on both batteries both sides, [[Arming plug|ARM PLUG]], CH1/CH2, [[SYNC link Board 1 to box|SYNC]]>BOX, VTVL BOARD 1, REV B r36, "PYRO: [[Dummy load|DUMMY LOAD]] ONLY UNTIL REVIEWED". Carrier: "SYNC" / "B1 GND" so nobody ties it to box GND; 18 labels widened 0.12 → 0.15 mm ([[CV3 FND-15 JLC DFM on r1 gerbers, run by bro 2026-11-08) 0|CV3 FND-15]]).
+
+## Related
+- [[Reference designator]]
+- [[JLC DFM]]

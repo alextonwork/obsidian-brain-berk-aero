@@ -1,0 +1,48 @@
+---
+aliases:
+  - "zoning"
+  - "analog/digital zoning"
+tags:
+  - layout
+  - analog
+  - concept
+type: concept
+boards:
+  - "[[Carrier v3]]"
+  - "[[Board 1]]"
+---
+
+# Analog and digital zoning
+
+> [!abstract] Definition
+> Separating analog and digital circuits by **[[Placement by noise and function|placement]]** on the board (different regions) while keeping one shared, unsplit ground.
+
+![[carrier_v3_routing_plot.png]]
+
+## How it works (3 layers of "how?")
+
+- **How?** Put analog parts and their connectors in one [[Copper pour|zone]], digital in another.
+
+  - **And how does that work?** Route digital signals only in the digital zone, so their return currents stay there.
+
+    - **And how does that work?** The shared plane joins the zones but the currents do not mix because each return stays under its own trace.
+
+## Why it matters (3 layers of "why?")
+
+- **Why?** ECSS 70-12C 13.14 asks for separate analog and digital zones.
+
+  - **But why?** SCAA082A says do not split the plane to do it.
+
+    - **But why?** On [[Carrier v3|the carrier]] the [[ADS1220]] modules have one GND pin each, so a split ground would force digital [[Return current path|return current]] across the gap ([[Split AGND and DGND planes]]).
+
+## How we used it
+Carrier v3: [[Teensy 4.1|Teensy]] and digital left (x 50-118), analog right (x 120-200), [[Thermocouple|thermocouples]] bottom row ([[CV3 DEC-03 One GND net, not split. Analog and digital are separated by|CV3 DEC-03]]). [[Board 1]]: noisy converters bottom, sensors in the middle.
+
+## Sources
+- [[ECSS-Q-ST-70-12C Design rules for PCBs]]
+- [[TI SCAA082A High speed layout guidelines]]
+
+## Related
+- [[Solid ground plane]]
+- [[Placement by noise and function]]
+- [[CV3 LR-22 Separate analog and digital zones; digital signals should]]
