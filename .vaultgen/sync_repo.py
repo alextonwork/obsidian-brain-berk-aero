@@ -13,6 +13,9 @@ for d in GEN:
 shutil.copy(os.path.join(SRC, '00 Home.md'), os.path.join(DST, '00 Home.md'))
 os.makedirs(os.path.join(DST, '.obsidian'), exist_ok=True)
 shutil.copy(os.path.join(SRC, '.obsidian', 'graph.json'), os.path.join(DST, '.obsidian', 'graph.json'))
+shutil.copy(os.path.join(SRC, '.obsidian', 'appearance.json'), os.path.join(DST, '.obsidian', 'appearance.json'))
+os.makedirs(os.path.join(DST, '.obsidian', 'snippets'), exist_ok=True)
+shutil.copy(os.path.join(SRC, '.obsidian', 'snippets', 'berk-aero-colors.css'), os.path.join(DST, '.obsidian', 'snippets', 'berk-aero-colors.css'))
 g = os.path.join(DST, '.vaultgen')
 if os.path.exists(g):
     shutil.rmtree(g)
