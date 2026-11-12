@@ -24,4 +24,4 @@ boards:
 | Requirements | [[LC1 LC1-001 Fire path is a dead bus high-side current-limited eFuse and\|LC1-001]]..008 |
 | Current implementation | - |
 | Action to close | Reviewer (same rule as [[Board 1]] pyro) |
-| Status | OPEN |
+| Status | OPEN: safety boundary, needs an experienced human reviewer; dummy loads only until then |

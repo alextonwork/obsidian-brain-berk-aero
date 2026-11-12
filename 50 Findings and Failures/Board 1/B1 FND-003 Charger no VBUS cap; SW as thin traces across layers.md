@@ -26,4 +26,4 @@ boards:
 | Change made | REV-B: C_VBUS1 2.1 mm from VBUS; SW [[Copper pour\|pour]] |
 | Evidence | same |
 | Evidence status | analysis-supported |
-| Human acceptance | PENDING bro |
+| Human acceptance | fix accepted (2026-11-12, review thread under bro's delegation) |

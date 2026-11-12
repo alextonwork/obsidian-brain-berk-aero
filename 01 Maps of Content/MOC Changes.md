@@ -11,7 +11,7 @@ cssclasses:
 > [!tip] Every changes record, generated from the evidence files in the three repos.
 
 ## Board 1
-10 records.
+11 records.
 
 - [[B1 CHG-001 Teardrops]]
 - [[B1 CHG-002 U8 CE via moved]]
@@ -22,4 +22,5 @@ cssclasses:
 - [[B1 CHG-007 KiCad 10 schematic-parity sync]]
 - [[B1 CHG-008 Off-board holes and sensor no-go areas]]
 - [[B1 CHG-009 Silkscreen labels]]
+- [[B1 CHG-010 Berk Aero logo on silkscreen]]
 - [[B1 REV-B]]

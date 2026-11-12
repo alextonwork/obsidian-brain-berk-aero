@@ -25,4 +25,4 @@ boards:
 | v3 change | All v3 vias 0.9 / 0.3 |
 | Evidence | v2_checks.json R2 |
 | Evidence status | analysis |
-| Human acceptance | PENDING bro |
+| Human acceptance | accepted (2026-11-12, review thread, delegated by bro) |

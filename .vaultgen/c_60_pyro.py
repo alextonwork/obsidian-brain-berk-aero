@@ -192,6 +192,7 @@ why=[r'''Mechanical contacts are independent of every electronic failure.''',
 math=r'''Contact rating 10 A vs 5.3 A max limited current: $10/5.3 = 1.9\times$ margin.''',
 used='LC1 J5 KEY NO, J6 ABORT NC (screw terminals), J10 KEY NC / ABORT NO (sense).',
 sources=['Berk launch controller paper design', 'NAR safety codes'],
+fails=r'''The 2026-11-12 independent review found that all fire current ran through 9.6 mm of 0.2 mm KEY_SENSE track between the key and ABORT terminals ([[LC1 FND-025]], R-01). DRC could not see it because a netclass width is only a preference. Fix [[LC1 DEC-025]]: J5.2 to J6.1 is one 1.5 mm track (about 3.6 mOhm), and a custom DRC rule now enforces 0.6 mm minimum on fire nets. Other review fixes in the same round: a Schottky from FIRE_P to GND ([[LC1 DEC-026]]), Kelvin shunt sense ([[LC1 DEC-027]]) and the window resistor moved next to U8 ([[LC1 DEC-028]]). Still open: the eFuse limits for 129-202 ms then latches, which may not light a slow igniter ([[LC1 FND-030]], decided with UNK-001).''',
 see=['Dead bus fire path', 'Arming plug', 'Charger interlock', 'Launch controller state machine', 'Cut set'], tags=['safety'], aliases=['key switch', 'ABORT', 'ABORT button', 'key', 'VINT', 'ZB5AS844'], boards=[LC, LP])
 
 C('Charger interlock', F, r'''On LC1 the ARM rail cannot exist while USB charging power (VBUS) is present: a 2N7002 pulls the ARM LDO's EN low when VBUS is detected (D48).''',
@@ -273,3 +274,9 @@ why=['LC1\'s 60 s lockout and 10 s minimum countdown come from these codes (with
 math=r'''LC1 vs NAR: countdown ≥ 10 s (NAR 5 s); lockout 60 s (NAR wait 60 s).''',
 sources=['NAR safety codes', 'NFPA 1127 Code for High Power Rocketry', 'AFSPCMAN 91-710 Vol 3 range safety'],
 see=['Launch controller state machine', 'Key switch and ABORT', 'Countdown dial'], tags=['safety', 'standards'], aliases=['NAR', 'NFPA 1127', 'range safety'], boards=[LC, LP])
+
+
+from records import EXTRA as _EX
+_EX[('LC1','FND-025')] = "The fire path is only as strong as its thinnest copper. A generated board can pass DRC with a 0.2 mm neck in a 5 A path, so the review solved the net as a resistor network between its real terminals. See [[Key switch and ABORT]]."
+_EX[('LC1','FND-030')] = "Bridgewire e-matches fire in a few ms, well inside the eFuse's current-limit time. A slow, low-resistance igniter may not, so this stays open until the igniter model (UNK-001) is chosen and tested on a 0.7 Ohm dummy load."
+_EX[('LC1','FND-036')] = "The hardware counter floor (8.3 s) is below the 10 s dial minimum. It only works because firmware adds the 3 s LAUNCH hold first, so that hold is now a written firmware requirement (FW-02). See [[Dead-man LAUNCH button]]."

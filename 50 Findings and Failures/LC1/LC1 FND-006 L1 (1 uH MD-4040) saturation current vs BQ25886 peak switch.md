@@ -24,4 +24,4 @@ boards:
 | Requirements | [[LC1 LC1-017 2S Li-ion pack protected (S-8252) and charged from 5 V\|LC1-017]] |
 | Current implementation | L1 1 uH |
 | Action to close | Datasheet asks Isat >= 4 A for 1 uH; MDMK4040T1R0MM is rated 5.0 A max saturation / 36 mOhm max DCR ([[Taiyo Yuden MDMK4040T1R0MM\|SRC-122]]) |
-| Status | PROPOSED CLOSE (bro) |
+| Status | CLOSED (review thread, delegated by bro, 2026-11-12) |

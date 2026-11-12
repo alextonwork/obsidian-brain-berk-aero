@@ -22,4 +22,4 @@ boards:
 | Source | UNKNOWN baseline ([[CV3 UNK-002 Breadboard zero-load noise baseline for THR-003\|UNK-002]]) |
 | Acceptance | Noise (counts rms, 10 s at 1 kSPS) <= breadboard value TBD |
 | Verification method | Test |
-| Status | PROPOSED - criterion TBD |
+| Status | BASELINE (2026-11-12, review thread, delegated by bro); criterion stays TBD until [[CV3 UNK-002 Breadboard zero-load noise baseline for THR-003\|UNK-002]] is measured |

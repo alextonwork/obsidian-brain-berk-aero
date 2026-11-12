@@ -22,4 +22,4 @@ boards:
 | Source | spec [[LCP D11 5 V USB-C only, standalone 2S boost charger, no USB PD\|D11]]/[[LCP D24 2S, not 3S\|D24]]/[[LCP D25 Charger TS network 9.09 kohm 174 kohm with a 10 kohm B=3435\|D25]] ([[Berk launch controller paper design\|SRC-101]]) |
 | Acceptance | Charge 0-45 C window; protection trips |
 | Verification method | Test |
-| Status | PROPOSED |
+| Status | BASELINE (review thread, delegated by bro, 2026-11-12) |

@@ -22,4 +22,4 @@ boards:
 | Source | [[Carrier KiCad handoff (kicad-carrier-handoff.md)\|SRC-001]] kicad-carrier-handoff.md (2026-10-30) s8, s9 |
 | Acceptance | Mechanical review |
 | Verification method | Inspection |
-| Status | PROPOSED |
+| Status | BASELINE (2026-11-12, review thread, delegated by bro) |

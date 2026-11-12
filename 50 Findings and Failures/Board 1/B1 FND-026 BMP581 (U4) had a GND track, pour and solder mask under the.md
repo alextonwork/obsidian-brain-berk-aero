@@ -26,7 +26,7 @@ boards:
 | Change made | [[B1 CHG-008 Off-board holes and sensor no-go areas\|CHG-008]] (r36): GND link and pour removed, [[Analog and digital supply split\|3V3_A]] re-routed north, mask opening and F.Cu [[Keepout rule area\|keepout]] keep_U4_BMP581 added |
 | Evidence | rework/scripts/chg008b_sensor_nogo.py; CI run 42859662525 |
 | Evidence status | executed: [[DRC]] 0 errors, 0 unconnected |
-| Human acceptance | PENDING bro |
+| Human acceptance | fix accepted (2026-11-12, review thread under bro's delegation) |
 
 ## From the library
 The exact text this note relies on, quoted from the PDF (click the page link to open it there).

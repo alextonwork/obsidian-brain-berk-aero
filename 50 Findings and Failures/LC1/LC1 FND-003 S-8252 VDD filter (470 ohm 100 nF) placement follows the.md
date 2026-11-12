@@ -24,4 +24,4 @@ boards:
 | Requirements | [[LC1 LC1-017 2S Li-ion pack protected (S-8252) and charged from 5 V\|LC1-017]] |
 | Current implementation | R/C on VDD and VC |
 | Action to close | Re-read ABLIC application circuit figure |
-| Status | OPEN |
+| Status | OPEN, not blocking fabrication (review thread, delegated by bro, 2026-11-12) |

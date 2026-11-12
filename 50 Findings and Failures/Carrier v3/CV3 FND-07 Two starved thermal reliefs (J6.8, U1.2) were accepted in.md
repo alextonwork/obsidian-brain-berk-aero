@@ -25,4 +25,4 @@ boards:
 | v3 change | Re-placed; DRC starved_thermal = 0 |
 | Evidence | drc.rpt (v2) |
 | Evidence status | DRC |
-| Human acceptance | PENDING bro |
+| Human acceptance | accepted (2026-11-12, review thread, delegated by bro) |

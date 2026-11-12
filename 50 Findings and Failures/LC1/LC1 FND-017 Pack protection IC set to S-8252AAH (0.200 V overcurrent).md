@@ -24,4 +24,4 @@ boards:
 | Requirements | [[LC1 LC1-017 2S Li-ion pack protected (S-8252) and charged from 5 V\|LC1-017]] |
 | Current implementation | U1 S-8252AAH-M6T1U |
 | Action to close | S-8252AAH-M6T1U in stock (Mouser 3,596, 2026-11-12). Trip about 0.200 V / (2 x 6.4 mOhm) = 15.6 A using the headline RDS(on); recheck at the actual gate drive |
-| Status | OPEN |
+| Status | ACCEPTED (review thread, delegated by bro, 2026-11-12) |

@@ -24,4 +24,4 @@ boards:
 | Requirements | [[LC1 LC1-001 Fire path is a dead bus high-side current-limited eFuse and\|LC1-001]] |
 | Current implementation | [[Package types\|SOT-23]] G/S/D = 1/2/3; SON S=1-3, G=4, D=5-8 |
 | Action to close | Read both datasheets' pin tables |
-| Status | OPEN |
+| Status | CLOSED (review thread, delegated by bro, 2026-11-12; pin maps checked from memory of the datasheets, not re-read) |

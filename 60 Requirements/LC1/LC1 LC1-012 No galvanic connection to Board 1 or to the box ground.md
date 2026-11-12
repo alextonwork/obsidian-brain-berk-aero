@@ -22,4 +22,4 @@ boards:
 | Source | [[VTVL avionics system\|VTVL]] thread interface (PYRO-006), [[NASA-HDBK-4001A Electrical grounding architecture\|SRC-008]] |
 | Acceptance | No shared conductor besides RJ45 magnetics |
 | Verification method | Inspection |
-| Status | PROPOSED |
+| Status | BASELINE (review thread, delegated by bro, 2026-11-12) |

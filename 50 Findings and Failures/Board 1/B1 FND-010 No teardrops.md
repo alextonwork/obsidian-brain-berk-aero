@@ -26,4 +26,4 @@ boards:
 | Change made | [[B1 CHG-001 Teardrops\|CHG-001]] (done): 473 teardrop [[Copper pour\|zones]]; regenerated after [[B1 CHG-004 Charger PMID loop\|CHG-004]]: 472 |
 | Evidence | audit/REWORK doc; rework/scripts/teardrops.py; [[DRC]] 0 |
 | Evidence status | DRC executed; [[KiCad 7 versus KiCad 10\|KiCad 10]] load not seen ([[B1 UNK-010 KiCad 10 shows the scripted teardrops\|UNK-010]]) |
-| Human acceptance | PENDING bro |
+| Human acceptance | fix accepted (2026-11-12, review thread under bro's delegation) |

@@ -22,4 +22,4 @@ boards:
 | Source | carrier thread interface, [[LC1 UDP packet spec\|SRC-119]] |
 | Acceptance | Packets decoded and [[CRC32\|CRC]]-checked; stale > 0.5 s shows NO DATA |
 | Verification method | Integration test |
-| Status | PROPOSED |
+| Status | BASELINE (review thread, delegated by bro, 2026-11-12) |

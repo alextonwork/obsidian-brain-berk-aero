@@ -24,4 +24,4 @@ boards:
 | Requirements | [[LC1 LC1-016 POWER, ARMED, HOT and CHG lamps are hardware-driven\|LC1-016]] |
 | Current implementation | Generic 12 mm active buzzer footprint |
 | Action to close | Pick the exact part before ordering |
-| Status | OPEN |
+| Status | OPEN, not blocking fabrication; pick the buzzer before the [[Parts order\|parts order]] (review thread, delegated by bro, 2026-11-12) |

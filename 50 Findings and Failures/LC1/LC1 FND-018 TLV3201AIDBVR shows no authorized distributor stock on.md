@@ -24,4 +24,4 @@ boards:
 | Requirements | [[LC1 LC1-004 Fire window is a once-per-arming one-shot, 1.2 to 1.8 s\|LC1-004]] |
 | Current implementation | U8 TLV3201AIDBVR ([[Package types\|SOT-23]]-5) |
 | Action to close | Perplexity 2026-11-12: TLV3201AIDBVR is ACTIVE but Mouser has 0 stock, next date 2027-02-18; LCSC lists it (C105188). Drop-in alternative TLV7031DBVR has the same DBV pinout (OUT 1, V- 2, IN+ 3, IN- 4, V+ 5, [[TI TLV7031 datasheet\|SRC-121]]), push-pull, pA input bias, in stock (Mouser 4,841, LCSC 86,935). Implemented 2026-11-12 per bro (prioritize in-stock parts): U8 is now TLV7031DBVR, see [[LC1 DEC-017 U8 TLV3201AIDBVR replaced by TLV7031DBVR (SOT-23-5, same\|DEC-017]] |
-| Status | PROPOSED CLOSE (bro) |
+| Status | CLOSED (review thread, delegated by bro, 2026-11-12) |

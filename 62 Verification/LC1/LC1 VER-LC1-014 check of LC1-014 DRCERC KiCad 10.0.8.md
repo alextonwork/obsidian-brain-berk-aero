@@ -23,5 +23,5 @@ boards:
 | acceptance | 0 errors |
 | implementation | CI [[Continuous integration\|kicad-check.yml]] |
 | method | CI |
-| evidence | see 05_verification/ci_runs.md |
-| status | PENDING |
+| evidence | run #18 (f91bf0b, after review fixes): DRC 0 errors / 0 unconnected, ERC 0 errors, parity 0; gate PASS (ci_runs.md) |
+| status | PASS (CI, executed) |

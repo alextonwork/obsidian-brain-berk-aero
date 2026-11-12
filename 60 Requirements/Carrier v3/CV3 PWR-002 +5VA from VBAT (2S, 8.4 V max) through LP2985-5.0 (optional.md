@@ -22,4 +22,4 @@ boards:
 | Source | [[Carrier schematic plan and review\|SRC-005]] |
 | Acceptance | [[LDO]] junction stays within derating limit ([[CV3 UNK-007 Derating limits\|UNK-007]]) at max load |
 | Verification method | Analysis |
-| Status | PROPOSED |
+| Status | BASELINE (2026-11-12, review thread, delegated by bro) |

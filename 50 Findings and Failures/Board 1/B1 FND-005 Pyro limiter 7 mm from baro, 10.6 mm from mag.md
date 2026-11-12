@@ -26,4 +26,4 @@ boards:
 | Change made | REV-B: >=28.6 mm; field at mag ~14.5 uT calc |
 | Evidence | REWORK doc; rework/scripts/bfield.py |
 | Evidence status | analysis-supported (model: straight-line In1 return) |
-| Human acceptance | PENDING bro |
+| Human acceptance | fix accepted (2026-11-12, review thread under bro's delegation) |

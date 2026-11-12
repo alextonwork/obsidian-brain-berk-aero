@@ -25,4 +25,4 @@ boards:
 | v3 change | Kept DNP; silkscreen note; flag in [[Bring-up procedure\|bring-up]] |
 | Evidence | - |
 | Evidence status | note |
-| Human acceptance | PENDING bro |
+| Human acceptance | accepted (2026-11-12, review thread, delegated by bro) |

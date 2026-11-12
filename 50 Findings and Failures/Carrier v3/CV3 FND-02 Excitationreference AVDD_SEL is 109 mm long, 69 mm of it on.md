@@ -25,4 +25,4 @@ boards:
 | v3 change | Shortened with the [[ADS1220\|ADS1220 #1]] move; [[Edge clearance\|edge clearance]] enforced |
 | Evidence | v2_checks.json R1, M1 |
 | Evidence status | analysis |
-| Human acceptance | PENDING bro |
+| Human acceptance | accepted (2026-11-12, review thread, delegated by bro) |

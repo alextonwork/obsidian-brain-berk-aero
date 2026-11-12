@@ -22,4 +22,4 @@ boards:
 | Source | [[Carrier schematic plan and review\|SRC-005]] footprint review; [[CV3 LR-41 Manual soldering heat shock and board flex crack chip MLCCs\|LR-41]] |
 | Acceptance | [[BOM]] lists only these 3 SMD parts |
 | Verification method | Inspection |
-| Status | PROPOSED |
+| Status | BASELINE (2026-11-12, review thread, delegated by bro) |

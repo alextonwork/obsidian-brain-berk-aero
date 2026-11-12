@@ -24,4 +24,4 @@ boards:
 | Requirements | [[LC1 LC1-006 Fire current limited to about 4.8 A; all-fire budget 2.0 A\|LC1-006]] |
 | Current implementation | [[LC1 DEC-002 High-side eFuse TPS259470L replaced by TPS26636PWP\|DEC-002]]/003 |
 | Action to close | Recompute worst corner in analysis/ with the new RON |
-| Status | OPEN |
+| Status | OPEN, not blocking fabrication (review thread, delegated by bro, 2026-11-12) |

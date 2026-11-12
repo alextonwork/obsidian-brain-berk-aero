@@ -22,4 +22,4 @@ boards:
 | Source | [[Carrier KiCad handoff (kicad-carrier-handoff.md)\|SRC-001]] s12.2 |
 | Acceptance | Pin map check |
 | Verification method | Inspection |
-| Status | PROPOSED |
+| Status | BASELINE (2026-11-12, review thread, delegated by bro) |

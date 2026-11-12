@@ -25,7 +25,7 @@ boards:
 | v3 change | New SHIELD net: J8.5 -> J20 (shunt 1-2 = SHIELD-GND, the v2/tested config; 2-3 = CHASSIS = plated M3 hole H3 for the tray bond) |
 | Evidence | schematic |
 | Evidence status | design change |
-| Human acceptance | PENDING bro ([[CV3 DEC-04 Load-cell shield gets its own net (SHIELD) on J8.5. Jumper\|DEC-04]]) |
+| Human acceptance | accepted (2026-11-12, review thread, delegated by bro) |
 
 ## From the library
 The exact text this note relies on, quoted from the PDF (click the page link to open it there).

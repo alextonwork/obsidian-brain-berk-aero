@@ -26,4 +26,4 @@ boards:
 | Change made | REV-B: R21 53.6k, R23 68.1k; firmware [[Load shedding\|load-shed]] <3.5 V (open) |
 | Evidence | audit/BOARD1_AUDIT_REPORT.md A4 |
 | Evidence status | analysis-supported; firmware part OPEN |
-| Human acceptance | PENDING bro |
+| Human acceptance | hardware fix accepted (2026-11-12, review thread under bro's delegation); firmware load-shed stays OPEN as a firmware item |

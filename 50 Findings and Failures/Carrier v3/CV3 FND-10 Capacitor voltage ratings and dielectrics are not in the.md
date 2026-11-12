@@ -25,4 +25,4 @@ boards:
 | v3 change | Ratings added to every capacitor value |
 | Evidence | 03_analysis/derating.md |
 | Evidence status | analysis |
-| Human acceptance | PENDING bro |
+| Human acceptance | accepted (2026-11-12, review thread, delegated by bro) |

@@ -24,4 +24,4 @@ boards:
 | Requirements | [[LC1 LC1-006 Fire current limited to about 4.8 A; all-fire budget 2.0 A\|LC1-006]], [[LC1 LC1-018 Fire output terminals have a bidirectional TVS and a\|LC1-018]] |
 | Current implementation | FB1 FB2 |
 | Action to close | Replaced by BLM31SN500SN1L, 12 A at 85 C, 1.6 mOhm ([[LC1 DEC-019 FB1FB2 (fire leads) changed from BLM31KN601SN1L to\|DEC-019]]) |
-| Status | PROPOSED CLOSE (bro) |
+| Status | CLOSED (review thread, delegated by bro, 2026-11-12) |

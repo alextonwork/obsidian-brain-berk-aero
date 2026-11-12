@@ -23,5 +23,5 @@ boards:
 | acceptance | no hard-limit hits |
 | implementation | tools/jlc_precheck |
 | method | CI |
-| evidence | see ci_runs.md |
-| status | PENDING |
+| evidence | run #18: silkscreen-only hits, explained in ci_runs.md; [[JLC DFM\|JLCDFM]] web upload still for bro |
+| status | PASS (CI, executed) |

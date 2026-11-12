@@ -22,4 +22,4 @@ boards:
 | Source | [[Carrier schematic plan and review\|SRC-005]] review note |
 | Acceptance | [[Silkscreen]] warning; procedure |
 | Verification method | Inspection |
-| Status | PROPOSED |
+| Status | BASELINE (2026-11-12, review thread, delegated by bro) |

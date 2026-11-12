@@ -22,4 +22,4 @@ boards:
 | Source | [[CV3 LR-42 Pure Sn finishes grow whiskers; Pb in Sn mitigates (doesn't\|LR-42]]; [[CV3 DEV-01 ECSS 70-12C vias not tented unless agreed deviation\|DEV-01]]..03 |
 | Acceptance | Order settings |
 | Verification method | Inspection |
-| Status | PROPOSED |
+| Status | BASELINE (2026-11-12, review thread, delegated by bro) |

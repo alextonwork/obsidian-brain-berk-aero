@@ -25,4 +25,4 @@ boards:
 | v3 change | Pads raised to 1.8 mm (gap to the next pad stays 0.74 mm) |
 | Evidence | v2_checks.json R3 |
 | Evidence status | analysis |
-| Human acceptance | PENDING bro |
+| Human acceptance | accepted (2026-11-12, review thread, delegated by bro) |

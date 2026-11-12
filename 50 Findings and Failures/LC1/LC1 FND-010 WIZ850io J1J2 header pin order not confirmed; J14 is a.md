@@ -24,4 +24,4 @@ boards:
 | Requirements | [[LC1 LC1-011 Live thrust and pressure arrive from the static test box\|LC1-011]] |
 | Current implementation | J14 8-pin XH: V3V3 GND [[SPI\|SCK]] MOSI MISO CS INT RST |
 | Action to close | Confirm from WIZnet drawing when wiring the harness |
-| Status | OPEN |
+| Status | ACCEPTED (review thread, delegated by bro, 2026-11-12) |

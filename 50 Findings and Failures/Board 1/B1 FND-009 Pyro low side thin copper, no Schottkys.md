@@ -26,4 +26,4 @@ boards:
 | Change made | REV-B: pours, D3/D4 |
 | Evidence | REWORK doc |
 | Evidence status | inspection-supported |
-| Human acceptance | PENDING bro |
+| Human acceptance | fix accepted (2026-11-12, review thread under bro's delegation) |

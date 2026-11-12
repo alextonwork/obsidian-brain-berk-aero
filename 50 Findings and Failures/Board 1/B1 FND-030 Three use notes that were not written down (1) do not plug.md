@@ -26,4 +26,4 @@ boards:
 | Change made | added to README bring-up notes (r36) |
 | Evidence | README.md |
 | Evidence status | not executed (process) |
-| Human acceptance | PENDING bro |
+| Human acceptance | accepted (2026-11-12, review thread under bro's delegation) |

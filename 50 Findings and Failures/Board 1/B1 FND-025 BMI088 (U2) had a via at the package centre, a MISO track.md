@@ -26,7 +26,7 @@ boards:
 | Change made | [[B1 CHG-008 Off-board holes and sensor no-go areas\|CHG-008]] (r36): GYR_CS via and MISO link moved out, GND [[Via\|vias]] moved to the pad row, F.Cu [[Keepout rule area\|keepout]] keep_U2_BMI088 added. Residual: SCK via (35.14,53.70) and MISO via (35.03,55.28) sit at the east body edge, outside the keepout |
 | Evidence | rework/scripts/chg008b_sensor_nogo.py; CI run 42859662525 |
 | Evidence status | executed: [[DRC]] 0 errors, 0 unconnected |
-| Human acceptance | PENDING bro (accept 2 residual edge vias) |
+| Human acceptance | accepted incl. the 2 residual edge vias (2026-11-12, review thread under bro's delegation); check gyro/accel offset at [[Bring-up procedure\|bring-up]] |
 
 ## From the library
 The exact text this note relies on, quoted from the PDF (click the page link to open it there).

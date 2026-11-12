@@ -22,4 +22,4 @@ boards:
 | Source | [[VTVL avionics system\|VTVL]] thread interface |
 | Acceptance | No RF parts in [[BOM]]; field procedure item |
 | Verification method | Inspection |
-| Status | PROPOSED |
+| Status | BASELINE (review thread, delegated by bro, 2026-11-12) |

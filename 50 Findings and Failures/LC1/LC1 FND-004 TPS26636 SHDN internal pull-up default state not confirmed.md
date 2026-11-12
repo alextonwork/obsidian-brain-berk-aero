@@ -24,4 +24,4 @@ boards:
 | Requirements | [[LC1 LC1-001 Fire path is a dead bus high-side current-limited eFuse and\|LC1-001]] |
 | Current implementation | R pull-down on HS_EN |
 | Action to close | Datasheet 8.3.13: SHDN has an internal pull-up (open-circuit 2.48-3.3 V); low < 0.8 V, high > 2 V; pulldown must sink >= 10 uA. The 10k pull-down holds the eFuse OFF when HS_EN floats (10k x 10 uA = 0.1 V). [[Under-voltage lockout\|UVLO]] must not float: LC1 uses a 360k/100k divider |
-| Status | PROPOSED CLOSE (bro) |
+| Status | CLOSED (review thread, delegated by bro, 2026-11-12) |

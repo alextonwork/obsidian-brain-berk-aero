@@ -22,4 +22,4 @@ boards:
 | Source | [[Carrier KiCad handoff (kicad-carrier-handoff.md)\|SRC-001]] kicad-carrier-handoff.md (2026-10-30) s9 |
 | Acceptance | 4 x 3.2 mm holes; [[CV3 LR-03 Via pad to mechanical hole ge 1.0 mm; track to screw ge 0.5\|LR-03]]/[[CV3 LR-04 Screw hole edge to PCB edge ge 1.0 mm (1.5 mm recommended)\|LR-04]] keepouts met |
 | Verification method | Inspection + [[Geometry checks script\|checks.py]] R4/R5 |
-| Status | PROPOSED |
+| Status | BASELINE (2026-11-12, review thread, delegated by bro) |

@@ -22,4 +22,4 @@ boards:
 | Source | spec [[LCP D9 POWER, ARMED, HOT and CHG lamps are hardware-driven; seven\|D9]]/[[LCP D57 The hardware ARMED lamp means ARM rail live in any firmware\|D57]]/[[LCP D65 HOT lamp is switched by a 2N7002 on HS_EN, LED and 330 ohm\|D65]] ([[Berk launch controller paper design\|SRC-101]]) |
 | Acceptance | Lamps follow rails with MCU held in reset |
 | Verification method | Test |
-| Status | PROPOSED |
+| Status | BASELINE (review thread, delegated by bro, 2026-11-12) |

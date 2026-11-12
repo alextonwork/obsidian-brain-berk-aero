@@ -44,6 +44,9 @@ Contact rating 10 A vs 5.3 A max limited current: $10/5.3 = 1.9\times$ margin.
 ## How we used it
 [[LC1]] J5 KEY NO, J6 ABORT NC (screw terminals), J10 KEY NC / ABORT NO (sense).
 
+## How it fails if done wrong
+The 2026-11-12 independent review found that all fire current ran through 9.6 mm of 0.2 mm KEY_SENSE track between the key and ABORT terminals ([[LC1 FND-025 R-01 all fire current ran through 9.6 mm of 0.2 mm track on|LC1 FND-025]], R-01). [[DRC]] could not see it because a netclass width is only a preference. Fix [[LC1 DEC-025 KEY_SENSE (key NO to abort NC, carries all fire current) is|LC1 DEC-025]]: J5.2 to J6.1 is one 1.5 mm track (about 3.6 mOhm), and a custom DRC rule now enforces 0.6 mm minimum on fire nets. Other review fixes in the same round: a [[Schottky diode|Schottky]] from FIRE_P to GND ([[LC1 DEC-026 D22 PMEG4030ER (Nexperia, 40 V 3 A Schottky, SOD-123W) from|LC1 DEC-026]]), Kelvin shunt sense ([[LC1 DEC-027 Shunt sense is Kelvin R34 now connects to R33 pad 1 by a|LC1 DEC-027]]) and the window resistor moved next to U8 ([[LC1 DEC-028 R59 (9.76 MOhm window resistor) moved from (113.5, 53) to|LC1 DEC-028]]). Still open: the eFuse limits for 129-202 ms then latches, which may not light a slow [[igniter]] ([[LC1 FND-030 R-06 with MODE open, TPS26636 limits for 129-202 ms then|LC1 FND-030]], decided with UNK-001).
+
 ## Sources
 - [[Berk launch controller paper design]]
 - [[NAR safety codes]]

@@ -26,7 +26,7 @@ boards:
 | Change made | assembly rules for [[Bring-up procedure\|bring-up]]: preheat with the board, cool naturally (no fan, <=2-3 C/s), iron <=30 W on the pad not the cap, no board flex (standoffs, no prying), clean flux with IPA after soldering |
 | Evidence | - |
 | Evidence status | not executed (process) |
-| Human acceptance | PENDING bro (adopt in build notes) |
+| Human acceptance | adopted as assembly rules (2026-11-12, review thread under bro's delegation) |
 
 ## From the library
 The exact text this note relies on, quoted from the PDF (click the page link to open it there).

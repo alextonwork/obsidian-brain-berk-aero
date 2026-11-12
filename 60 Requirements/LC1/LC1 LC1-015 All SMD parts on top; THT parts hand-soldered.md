@@ -22,4 +22,4 @@ boards:
 | Source | assembly plan (stencil + hot plate) |
 | Acceptance | No bottom-side SMD |
 | Verification method | Inspection |
-| Status | PROPOSED |
+| Status | BASELINE (review thread, delegated by bro, 2026-11-12) |

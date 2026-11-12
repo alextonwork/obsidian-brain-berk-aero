@@ -22,4 +22,4 @@ boards:
 | Source | spec [[LCP D48 Charger in any armed state is ABORTED; arming in SAFE is\|D48]] ([[Berk launch controller paper design\|SRC-101]]) |
 | Acceptance | VBUS high holds ARM_EN low |
 | Verification method | Test |
-| Status | PROPOSED |
+| Status | BASELINE (review thread, delegated by bro, 2026-11-12) |

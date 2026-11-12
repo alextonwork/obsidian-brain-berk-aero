@@ -25,4 +25,4 @@ boards:
 | v3 change | Move ADS1220 #1 next to J8 so the pair is <= 25 mm, one layer, no vias |
 | Evidence | v2_checks.json ([[Geometry checks script\|checks.py]] on v2) |
 | Evidence status | analysis (geometry measured) |
-| Human acceptance | PENDING bro |
+| Human acceptance | accepted (2026-11-12, review thread, delegated by bro) |

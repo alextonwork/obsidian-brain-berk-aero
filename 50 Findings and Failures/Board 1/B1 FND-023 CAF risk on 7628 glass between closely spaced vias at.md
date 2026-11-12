@@ -26,7 +26,7 @@ boards:
 | Change made | board max ~13 V on pyro nets, hole [[Clearance\|spacing]] >= [[DRC]]; accepted as low risk |
 | Evidence | - |
 | Evidence status | analysis only |
-| Human acceptance | PENDING bro |
+| Human acceptance | accepted as low risk (2026-11-12, review thread under bro's delegation) |
 
 ## From the library
 The exact text this note relies on, quoted from the PDF (click the page link to open it there).

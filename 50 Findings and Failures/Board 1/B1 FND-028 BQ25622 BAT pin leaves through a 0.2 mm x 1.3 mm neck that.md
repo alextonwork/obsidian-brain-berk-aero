@@ -26,4 +26,4 @@ boards:
 | Change made | none: pin pitch 0.4 mm does not allow a wider exit. Bench: thermal check at 3 A |
 | Evidence | analysis only |
 | Evidence status | analysis only |
-| Human acceptance | PENDING bro |
+| Human acceptance | accepted (2026-11-12, review thread under bro's delegation); bench thermal check at 3 A stays on the [[Bring-up procedure\|bring-up]] list |

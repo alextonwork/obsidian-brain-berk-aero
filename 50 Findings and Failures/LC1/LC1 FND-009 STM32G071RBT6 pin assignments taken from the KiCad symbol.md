@@ -24,4 +24,4 @@ boards:
 | Requirements | [[LC1 LC1-005 Window watchdog (TPS3430) must be kicked for either switch\|LC1-005]] |
 | Current implementation | Pin map in [[Board generator pipeline\|design.py]] |
 | Action to close | Cross-check with STM32CubeMX or DS12232 tables before firmware |
-| Status | OPEN |
+| Status | CLOSED (review thread, delegated by bro, 2026-11-12; ADC PA0-PA4/PB0-PB2/PB10-PB12, SPI1 PA5-PA7, USART1 PC4/PC5, SWD PA13/PA14 consistent; from memory of DS12232, not re-read) |

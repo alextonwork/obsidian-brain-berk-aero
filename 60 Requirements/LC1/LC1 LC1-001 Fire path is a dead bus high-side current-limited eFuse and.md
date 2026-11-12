@@ -22,4 +22,4 @@ boards:
 | Source | spec [[LCP D1 Keep the dead-bus architecture two series switches\|D1]] ([[Berk launch controller paper design\|SRC-101]]) |
 | Acceptance | Two switches on schematic, separate enable logic packages |
 | Verification method | Inspection + test |
-| Status | PROPOSED |
+| Status | BASELINE (review thread, delegated by bro, 2026-11-12) |

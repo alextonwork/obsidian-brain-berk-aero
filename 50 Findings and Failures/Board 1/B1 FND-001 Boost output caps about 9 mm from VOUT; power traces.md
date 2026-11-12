@@ -26,7 +26,7 @@ boards:
 | Change made | REV-B: caps 1.8/4.1/6.4 mm on one VOUT bar |
 | Evidence | audit/REWORK_2026-11-07.md, rework/scripts/measure.py |
 | Evidence status | analysis-supported (geometry measured) |
-| Human acceptance | PENDING bro |
+| Human acceptance | fix accepted (2026-11-12, review thread under bro's delegation) |
 
 ## From the library
 The exact text this note relies on, quoted from the PDF (click the page link to open it there).

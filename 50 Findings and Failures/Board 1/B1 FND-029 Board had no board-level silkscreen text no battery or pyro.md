@@ -26,7 +26,7 @@ boards:
 | Change made | [[B1 CHG-009 Silkscreen labels\|CHG-009]] (r36): +/- at both batteries on both sides, [[Arming plug\|ARM PLUG]], CH1/CH2, [[NTC temperature window\|NTC]], [[SYNC link Board 1 to box\|SYNC]]>BOX, board ID and rev, pyro dummy-load warning |
 | Evidence | rework/scripts/chg009_silk_labels.py; CI run 42860537477 |
 | Evidence status | executed: [[DRC]] |
-| Human acceptance | PENDING bro |
+| Human acceptance | fix accepted (2026-11-12, review thread under bro's delegation) |
 
 ## From the library
 The exact text this note relies on, quoted from the PDF (click the page link to open it there).

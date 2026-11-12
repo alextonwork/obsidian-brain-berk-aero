@@ -65,7 +65,7 @@ cssclasses:
 - [[CV3 FND-15 JLC DFM on r1 gerbers, run by bro 2026-11-08) 0]]
 
 ## LC1
-24 records.
+39 records.
 
 - [[LC1 FND-001 BQ25886 pin 1 the pin table says D-, while other text in]]
 - [[LC1 FND-002 BQ25886 exposed pad assumed 2.6 x 2.6 mm (KiCad QFN-24 4x4]]
@@ -91,3 +91,18 @@ cssclasses:
 - [[LC1 FND-022 NASA firing-circuit guidance asks for shielded firing leads]]
 - [[LC1 FND-023 MLCC flexthermal cracking risk for large chips near edges]]
 - [[LC1 FND-024 Continuity monitor open-circuit voltage at the pad]]
+- [[LC1 FND-025 R-01 all fire current ran through 9.6 mm of 0.2 mm track on]]
+- [[LC1 FND-026 R-02 no Schottky from eFuse OUT (FIRE_P) to GND; TPS2663]]
+- [[LC1 FND-027 R-03 shunt sense not Kelvin; R34 tapped SHUNT_P at Q5]]
+- [[LC1 FND-028 R-04 9.76 MOhm window node CW was 38 mm long because R59]]
+- [[LC1 FND-029 R-05 CHG_STAT went straight into U13 pin 41; REGN]]
+- [[LC1 FND-030 R-06 with MODE open, TPS26636 limits for 129-202 ms then]]
+- [[LC1 FND-031 R-07 HOT lamp, buzzer driver used 2N7002 (Vgs(th) up to 2.5]]
+- [[LC1 FND-032 R-08 POWER switch harness (J4) unfused; only the pack]]
+- [[LC1 FND-033 R-09 eFuse SHDN has an internal pull-up; one 10k was the]]
+- [[LC1 FND-034 R-10 counter reset CNT_MR was RELEASED minus a 1N4148 drop]]
+- [[LC1 FND-035 R-11 one 10 Ohm gate resistor shared by Q4 and Q5 (DEC-003]]
+- [[LC1 FND-036 R-12 hardware count 8.3-12.5 s against the 10 s dial]]
+- [[LC1 FND-037 R-13 fire copper is 0.8 mm; Q4 source leg runs on In2 (0.5]]
+- [[LC1 FND-038 R-14 PA8, PB15, PD0, PD2 are UCPD CC pins and can show a]]
+- [[LC1 FND-039 R-15 committed board had no fill stored on the F.Cu and]]

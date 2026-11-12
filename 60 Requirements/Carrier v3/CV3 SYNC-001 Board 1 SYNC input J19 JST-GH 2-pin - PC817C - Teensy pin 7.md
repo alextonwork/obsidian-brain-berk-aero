@@ -22,4 +22,4 @@ boards:
 | Source | [[Box and Board 1 integration review\|SRC-004]] rounds 3-5 |
 | Acceptance | [[DRC]] with ISO netclass; [[Continuity sense\|continuity test]] 3 |
 | Verification method | Inspection + test |
-| Status | AGREED WITH BOARD 1 THREAD (not bro-approved) |
+| Status | BASELINE (2026-11-12, review thread, delegated by bro); agreed with the Board 1 thread |

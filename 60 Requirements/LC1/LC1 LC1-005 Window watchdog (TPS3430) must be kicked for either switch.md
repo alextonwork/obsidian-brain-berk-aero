@@ -22,4 +22,4 @@ boards:
 | Source | spec [[LCP D21 Window watchdog TPS3430 with CWD 330 pF, ratio 18; kick\|D21]]/[[LCP D69 Watchdog TPS3430, SET 18, CWD 330 pF, CRST open; open\|D69]] ([[Berk launch controller paper design\|SRC-101]]) |
 | Acceptance | Stopping the kick drops [[Hardware sequencer\|HS_EN]] and LS_GATE within 100 ms |
 | Verification method | Test |
-| Status | PROPOSED |
+| Status | BASELINE (review thread, delegated by bro, 2026-11-12) |

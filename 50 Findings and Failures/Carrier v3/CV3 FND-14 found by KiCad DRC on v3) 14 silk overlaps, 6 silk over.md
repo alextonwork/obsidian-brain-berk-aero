@@ -25,4 +25,4 @@ boards:
 | v3 change | Labels and reference text moved; silk warnings = 0 |
 | Evidence | 05_verification/drc_v3.rpt |
 | Evidence status | DRC |
-| Human acceptance | PENDING bro |
+| Human acceptance | accepted (2026-11-12, review thread, delegated by bro) |

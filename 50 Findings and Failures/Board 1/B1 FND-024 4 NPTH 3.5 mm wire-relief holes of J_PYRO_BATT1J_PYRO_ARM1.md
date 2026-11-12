@@ -26,4 +26,4 @@ boards:
 | Change made | [[B1 CHG-008 Off-board holes and sensor no-go areas\|CHG-008]] (r36): holes and their [[Silkscreen\|silk]]/courtyard removed from both [[Footprint\|footprints]]; wire [[Staking\|strain relief]] = RTV + strap as already agreed |
 | Evidence | CI run 42859662525 ([[KiCad 7 versus KiCad 10\|KiCad 10.0.8]]): [[DRC]] 0 errors |
 | Evidence status | executed: DRC (KiCad 7 + KiCad 10 CI) |
-| Human acceptance | PENDING bro |
+| Human acceptance | fix accepted (2026-11-12, review thread under bro's delegation) |

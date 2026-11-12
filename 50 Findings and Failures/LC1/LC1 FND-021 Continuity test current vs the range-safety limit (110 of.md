@@ -24,4 +24,4 @@ boards:
 | Requirements | [[LC1 LC1-007 Continuity sense current stays below the 0.10 A no-fire\|LC1-007]] |
 | Current implementation | continuity sense |
 | Action to close | Normal test current 1.6 mA max = 1.6 % of the 0.10 A no-fire basis; worst single fault 8.7 mA = 8.7 %. Both under the 10 mA limit. MJG Firewire allows 40 mA ([[MJG Firewire initiator ratings\|SRC-130]]) |
-| Status | PROPOSED CLOSE (bro) |
+| Status | CLOSED (review thread, delegated by bro, 2026-11-12) |

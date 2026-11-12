@@ -25,4 +25,4 @@ boards:
 | v3 change | Spoke angle set per pad (D3, D4, J20, J1 at 45 deg, J7 at 0 deg); two 0.5 mm GND stubs on J14.3 and J7.8; C5.2 solid connection. DRC starved_thermal = 0 |
 | Evidence | 05_verification/drc_v3.rpt |
 | Evidence status | DRC |
-| Human acceptance | PENDING bro |
+| Human acceptance | accepted (2026-11-12, review thread, delegated by bro) |

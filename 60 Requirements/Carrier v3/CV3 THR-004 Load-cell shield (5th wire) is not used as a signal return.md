@@ -22,4 +22,4 @@ boards:
 | Source | [[CV3 LR-25 Signal returns should be isolated from harness shields by\|LR-25]], [[CV3 LR-26 Shields aren't circuit returns; pigtail shield terminations\|LR-26]] |
 | Acceptance | SHIELD is its own net; jumper J20 selects; [[Continuity sense\|continuity test]] |
 | Verification method | Inspection + test |
-| Status | PROPOSED |
+| Status | BASELINE (2026-11-12, review thread, delegated by bro) |

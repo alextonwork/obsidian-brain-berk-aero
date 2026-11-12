@@ -24,4 +24,4 @@ boards:
 | Requirements | [[LC1 LC1-003 Hardware count timer high side cannot enable earlier than\|LC1-003]]; [[LC1 LC1-009 Countdown dial sets the launch countdown; no position gives\|LC1-009]] |
 | Current implementation | Unchanged from [[LC paper design\|paper design]] |
 | Action to close | bro to accept or ask for a longer hardware timer (Rt change) |
-| Status | OPEN |
+| Status | ACCEPTED with FW-02 (review thread, delegated by bro, 2026-11-12) |

@@ -26,7 +26,7 @@ boards:
 | Change made | zip-tie slots tried 2026-11-08 and dropped: no spot with 0.5 mm [[Edge clearance\|edge clearance]] (dense In2/B routing, rework/scripts/ziptie_freemap.py). Plan: RTV at socket ends + strap around whole board; no PCB change |
 | Evidence | DOCS_REVIEW |
 | Evidence status | OPEN (blocked by [[B1 UNK-001 Flighttest environment vibration, shock, temperature range\|UNK-001]]) |
-| Human acceptance | PENDING bro |
+| Human acceptance | plan accepted (2026-11-12, review thread under bro's delegation): RTV at socket ends + board strap at assembly; stays OPEN until done on the built board |
 
 ## From the library
 The exact text this note relies on, quoted from the PDF (click the page link to open it there).

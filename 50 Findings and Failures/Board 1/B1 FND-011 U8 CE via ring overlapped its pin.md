@@ -26,4 +26,4 @@ boards:
 | Change made | [[B1 CHG-002 U8 CE via moved\|CHG-002]] (done): via to (34.82,104.72) |
 | Evidence | vtvl_board1/drc_report.txt |
 | Evidence status | [[DRC]] executed |
-| Human acceptance | PENDING bro |
+| Human acceptance | fix accepted (2026-11-12, review thread under bro's delegation) |

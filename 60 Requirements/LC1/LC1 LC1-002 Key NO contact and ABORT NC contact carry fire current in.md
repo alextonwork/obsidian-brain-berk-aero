@@ -22,4 +22,4 @@ boards:
 | Source | spec [[LCP D5 Key NO contact and ABORT NC contact sit in series in the\|D5]] ([[Berk launch controller paper design\|SRC-101]]) |
 | Acceptance | J5/J6 terminals in series FUSED->KEY_SENSE->VINT |
 | Verification method | Inspection + test |
-| Status | PROPOSED |
+| Status | BASELINE (review thread, delegated by bro, 2026-11-12) |

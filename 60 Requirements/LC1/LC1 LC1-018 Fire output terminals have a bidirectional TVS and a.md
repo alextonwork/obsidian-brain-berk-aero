@@ -22,4 +22,4 @@ boards:
 | Source | spec [[LCP D53 POWER switch is not in the fire path; Fig. 1 corrected. One\|D53]] ([[Berk launch controller paper design\|SRC-101]]) |
 | Acceptance | [[LCP D1 Keep the dead-bus architecture two series switches\|D1]], [[Ferrite bead\|FB1]]/FB2, 10 nF present |
 | Verification method | Inspection |
-| Status | PROPOSED |
+| Status | BASELINE (review thread, delegated by bro, 2026-11-12) |

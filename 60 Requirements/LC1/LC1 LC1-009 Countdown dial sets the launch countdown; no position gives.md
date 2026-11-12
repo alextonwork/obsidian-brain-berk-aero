@@ -22,4 +22,4 @@ boards:
 | Source | bro 2026-11-12 (decision card) |
 | Acceptance | Positions 10/15/20/30/45/60 s only; positions 7-12 and open read INVALID |
 | Verification method | Inspection + firmware test |
-| Status | PROPOSED |
+| Status | BASELINE (review thread, delegated by bro, 2026-11-12) |

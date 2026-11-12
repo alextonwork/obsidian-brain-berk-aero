@@ -229,7 +229,7 @@ C('Silkscreen', F, r'''
 The printed ink layer with reference designators, polarity marks, labels and logos.''',
 how=['Printed after the mask.', 'Minimum text height and line width at the fab (JLC: 1.0 mm high, 0.15 mm line).', 'Ink is clipped where it would land on pads or holes.'],
 why=['Labels prevent assembly and wiring mistakes (polarity!).', 'ECSS 6.4 req 1200015: mark the board with part number and revision ([[B1 FND-029]]).', 'Silk on pads stops solder wetting, so DFM flags silk-to-pad.'],
-used='Board 1 r36: + / - on both batteries both sides, ARM PLUG, CH1/CH2, SYNC>BOX, VTVL BOARD 1, REV B r36, "PYRO: DUMMY LOAD ONLY UNTIL REVIEWED". Carrier: "SYNC" / "B1 GND" so nobody ties it to box GND; 18 labels widened 0.12 → 0.15 mm ([[CV3 FND-15]]).',
+used='Board 1 r36: + / - on both batteries both sides, ARM PLUG, CH1/CH2, SYNC>BOX, VTVL BOARD 1, REV B r36, "PYRO: DUMMY LOAD ONLY UNTIL REVIEWED". Carrier: "SYNC" / "B1 GND" so nobody ties it to box GND; 18 labels widened 0.12 → 0.15 mm ([[CV3 FND-15]]). Berk Aero logo (2026-11-12): Board 1 r37 top silk ([[B1 CHG-010]]) and LC1 front silk ([[LC1 DEC-031]], proposed); the finest logo strokes are about 0.2 mm, close to the 0.15 mm minimum, so they may print soft.',
 see=['Reference designator', 'JLC DFM'], tags=['fab'], aliases=['silk', 'silkscreen labels', 'silk labels'], boards=[B1, CV, LC])
 
 C('Reference designator', F, r'''

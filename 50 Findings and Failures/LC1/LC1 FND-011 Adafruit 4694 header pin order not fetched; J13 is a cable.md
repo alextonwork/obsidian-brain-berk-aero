@@ -24,4 +24,4 @@ boards:
 | Requirements | [[LC1 LC1-010 View knob (rotary encoder) pages the display between live\|LC1-010]] |
 | Current implementation | J13 7-pin XH: V3V3 GND [[SPI\|SCK]] MOSI CS EN EXTCOM |
 | Action to close | Confirm from the Adafruit pinout page when wiring |
-| Status | OPEN |
+| Status | ACCEPTED (review thread, delegated by bro, 2026-11-12) |

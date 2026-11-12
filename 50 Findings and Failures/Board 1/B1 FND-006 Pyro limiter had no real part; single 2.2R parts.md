@@ -26,4 +26,4 @@ boards:
 | Change made | [[B1 DEC-001 The pyro limiter is 2x Bourns CRM2512-JW-4R7ELF in parallel\|DEC-001]]: 2x CRM2512-JW-4R7ELF parallel |
 | Evidence | audit A6 |
 | Evidence status | analysis-supported (chart read by eye) |
-| Human acceptance | PENDING bro |
+| Human acceptance | fix accepted (2026-11-12, review thread under bro's delegation) |

@@ -22,4 +22,4 @@ boards:
 | Source | bro 2026-11-12 |
 | Acceptance | Each page reachable; thrust updates >= 10 Hz from the [[Static test measurement box\|static test box]] |
 | Verification method | Firmware test |
-| Status | PROPOSED |
+| Status | BASELINE (review thread, delegated by bro, 2026-11-12) |

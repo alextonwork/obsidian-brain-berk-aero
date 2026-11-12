@@ -26,4 +26,4 @@ boards:
 | Change made | REV-B: 6.1 mm at 0.36 mm = 51.0 ohm calc |
 | Evidence | rework/scripts/z.py |
 | Evidence status | analysis-supported (needs [[B1 UNK-003 PCB stackup at the fab\|UNK-003]]) |
-| Human acceptance | PENDING bro |
+| Human acceptance | fix accepted (2026-11-12, review thread under bro's delegation) |

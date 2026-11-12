@@ -22,4 +22,4 @@ boards:
 | Source | spec [[LCP D23 Keep a 5 A-class current-limited eFuse (TPS259470L, R_ILM\|D23]]/[[LCP D27 Headline fire current is the countdown-abort corner (6.8 V\|D27]] ([[Berk launch controller paper design\|SRC-101]]), [[LC1 DEC-002 High-side eFuse TPS259470L replaced by TPS26636PWP\|DEC-002]] |
 | Acceptance | ILIM 4.81 A +/-7 %; loop current >= 2.0 A in worst corner |
 | Verification method | Analysis + test ([[Dummy load\|dummy load]]) |
-| Status | PROPOSED |
+| Status | BASELINE (review thread, delegated by bro, 2026-11-12) |

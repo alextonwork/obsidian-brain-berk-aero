@@ -26,4 +26,4 @@ boards:
 | Change made | [[B1 CHG-004 Charger PMID loop\|CHG-004]] (done, r33): PMID caps join pin 15 on F.Cu, SW on In2 |
 | Evidence | 06_releases/CHANGES.md [[B1 CHG-004 Charger PMID loop\|CHG-004]]; rework/images/CHG004_charger_*.png |
 | Evidence status | [[DRC]] + parity + geometry executed; no bench data |
-| Human acceptance | PENDING bro |
+| Human acceptance | fix accepted (2026-11-12, review thread under bro's delegation) |

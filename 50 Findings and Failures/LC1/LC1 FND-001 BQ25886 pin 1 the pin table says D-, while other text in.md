@@ -24,4 +24,4 @@ boards:
 | Requirements | [[LC1 LC1-017 2S Li-ion pack protected (S-8252) and charged from 5 V\|LC1-017]] |
 | Current implementation | Wired as D- to the USB-C D- pair (harmless if NC) |
 | Action to close | Pin 1 = D-, pin 24 = D+ confirmed from the TI pin-functions table via Perplexity search of ti.com (2026-11-12, [[TI BQ25886 datasheet\|SRC-105]]) |
-| Status | PROPOSED CLOSE (bro) |
+| Status | CLOSED (review thread, delegated by bro, 2026-11-12) |

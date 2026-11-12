@@ -22,4 +22,4 @@ boards:
 | Source | spec [[LCP D4 Fire window is a once-per-arming one-shot USED flip-flop\|D4]]/[[LCP D19 USED flip-flop cleared by a plain RC on its asynchronous\|D19]] ([[Berk launch controller paper design\|SRC-101]]) |
 | Acceptance | Window measured 1.2-1.8 s; second press cannot fire |
 | Verification method | Analysis + test |
-| Status | PROPOSED |
+| Status | BASELINE (review thread, delegated by bro, 2026-11-12) |

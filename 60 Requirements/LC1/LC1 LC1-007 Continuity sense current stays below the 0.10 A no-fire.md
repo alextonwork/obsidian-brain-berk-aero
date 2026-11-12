@@ -22,4 +22,4 @@ boards:
 | Source | spec [[LCP D15 Sense resistors R_S and R_R raised from 680 ohm to 1.0 kohm\|D15]]/[[LCP D16 Initiator assumed 0.65 to 2.0 ohm, all-fire budget 2.0 A\|D16]] ([[Berk launch controller paper design\|SRC-101]]) |
 | Acceptance | <= 12 mA worst single fault |
 | Verification method | Analysis |
-| Status | PROPOSED |
+| Status | BASELINE (review thread, delegated by bro, 2026-11-12) |

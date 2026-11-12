@@ -25,4 +25,4 @@ boards:
 | v3 change | 10 test points added |
 | Evidence | - |
 | Evidence status | design change |
-| Human acceptance | PENDING bro |
+| Human acceptance | accepted (2026-11-12, review thread, delegated by bro) |

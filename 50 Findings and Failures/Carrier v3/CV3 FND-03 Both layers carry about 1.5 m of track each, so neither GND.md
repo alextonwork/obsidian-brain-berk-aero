@@ -25,4 +25,4 @@ boards:
 | v3 change | B.Cu kept as a near-solid [[Solid ground plane\|GND plane]]; signals on F.Cu; B.Cu only for short crossings outside the analog zone |
 | Evidence | v2_checks.json M2 |
 | Evidence status | analysis |
-| Human acceptance | PENDING bro |
+| Human acceptance | accepted (2026-11-12, review thread, delegated by bro) |

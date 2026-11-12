@@ -37,7 +37,7 @@ boards:
     - **But why?** Silk on pads stops solder wetting, so [[JLC DFM|DFM]] flags silk-to-pad.
 
 ## How we used it
-[[Board 1|Board 1 r36]]: + / - on both batteries both sides, [[Arming plug|ARM PLUG]], CH1/CH2, [[SYNC link Board 1 to box|SYNC]]>BOX, VTVL BOARD 1, REV B r36, "PYRO: [[Dummy load|DUMMY LOAD]] ONLY UNTIL REVIEWED". Carrier: "SYNC" / "B1 GND" so nobody ties it to box GND; 18 labels widened 0.12 → 0.15 mm ([[CV3 FND-15 JLC DFM on r1 gerbers, run by bro 2026-11-08) 0|CV3 FND-15]]).
+[[Board 1|Board 1 r36]]: + / - on both batteries both sides, [[Arming plug|ARM PLUG]], CH1/CH2, [[SYNC link Board 1 to box|SYNC]]>BOX, VTVL BOARD 1, REV B r36, "PYRO: [[Dummy load|DUMMY LOAD]] ONLY UNTIL REVIEWED". Carrier: "SYNC" / "B1 GND" so nobody ties it to box GND; 18 labels widened 0.12 → 0.15 mm ([[CV3 FND-15 JLC DFM on r1 gerbers, run by bro 2026-11-08) 0|CV3 FND-15]]). Berk Aero logo (2026-11-12): Board 1 r37 top silk ([[B1 CHG-010 Berk Aero logo on silkscreen|B1 CHG-010]]) and [[LC1]] front silk ([[LC1 DEC-031 Berk Aero logo on F.SilkS 21 x 11.3 mm at (81.5, 85), the|LC1 DEC-031]], proposed); the finest logo strokes are about 0.2 mm, close to the 0.15 mm minimum, so they may print soft.
 
 ## From the library
 The exact text this note relies on, quoted from the PDF (click the page link to open it there).

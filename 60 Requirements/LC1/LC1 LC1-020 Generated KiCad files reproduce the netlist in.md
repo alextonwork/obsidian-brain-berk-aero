@@ -22,4 +22,4 @@ boards:
 | Source | CLAUDE.md |
 | Acceptance | [[Board generator pipeline\|check_net.py]]: 0 mismatches |
 | Verification method | CI / script |
-| Status | PROPOSED |
+| Status | BASELINE (review thread, delegated by bro, 2026-11-12) |

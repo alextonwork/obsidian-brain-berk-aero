@@ -24,4 +24,4 @@ boards:
 | Requirements | [[LC1 LC1-004 Fire window is a once-per-arming one-shot, 1.2 to 1.8 s\|LC1-004]] |
 | Current implementation | C28 R59 [[LCP D10 Sharp reflective memory LCD with no backlight\|D10]] |
 | Action to close | Replaced by 220 nF [[C0G dielectric\|C0G]] 5 % + 9.76 M + BAS116; worst case 1.37 to 1.73 s including 15 nA leakage ([[LC1 DEC-018 Fire window RC C28 1 uF film replaced by 220 nF C0G 5 %\|DEC-018]]). bro to confirm the window still meets the paper 1.2 to 1.8 s band |
-| Status | PROPOSED CLOSE (bro) |
+| Status | CLOSED (review thread, delegated by bro, 2026-11-12) |

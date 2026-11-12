@@ -22,4 +22,4 @@ boards:
 | Source | spec [[LCP D52 Timing allowance applies to the E96 nominal; count target\|D52]]/[[LCP D71 Keep the 8.3 s hardware floor below the 13.0 s firmware\|D71]] ([[Berk launch controller paper design\|SRC-101]]) |
 | Acceptance | >= 8.3 s measured on 3 units, cold and hot |
 | Verification method | Analysis + test |
-| Status | PROPOSED |
+| Status | BASELINE (review thread, delegated by bro, 2026-11-12) |

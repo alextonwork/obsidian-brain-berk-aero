@@ -24,4 +24,4 @@ boards:
 | Requirements | [[LC1 LC1-014 Board passes KiCad 10.0.8 DRCERC with 0 errors and JLC\|LC1-014]] |
 | Current implementation | [[Footprint]] QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm |
 | Action to close | TI RGE0024 example land pattern shows 2.7 x 2.7 mm exposed pad; KiCad footprint uses 2.6 x 2.6 mm (0.05 mm per side smaller, still solderable). Keep or enlarge: bro's call |
-| Status | OPEN |
+| Status | ACCEPTED (review thread, delegated by bro, 2026-11-12) |

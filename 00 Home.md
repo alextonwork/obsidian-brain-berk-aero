@@ -90,10 +90,10 @@ Generated 2026-11-12 from the three repos. Records keep their repo status (PROPO
 | Kind | Notes |
 |---|---|
 | concept | 223 |
+| decision | 125 |
 | requirement | 122 |
-| decision | 116 |
+| finding | 85 |
 | source | 79 |
-| finding | 70 |
 | verification | 37 |
 | rule | 32 |
 | unknown | 28 |
@@ -101,7 +101,7 @@ Generated 2026-11-12 from the three repos. Records keep their repo status (PROPO
 | alternative | 20 |
 | part | 20 |
 | calculation | 13 |
-| change | 10 |
+| change | 11 |
 | board | 8 |
 | deviation | 4 |
 | system | 3 |

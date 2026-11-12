@@ -22,4 +22,4 @@ boards:
 | Source | [[CV3 LR-15 PTH parts 5 g shall be staked\|LR-15]] |
 | Acceptance | Assembly note; inspection |
 | Verification method | Inspection |
-| Status | PROPOSED |
+| Status | BASELINE (2026-11-12, review thread, delegated by bro) |

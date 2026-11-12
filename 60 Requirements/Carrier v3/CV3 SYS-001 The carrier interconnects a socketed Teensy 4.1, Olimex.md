@@ -22,4 +22,4 @@ boards:
 | Source | [[Carrier KiCad handoff (kicad-carrier-handoff.md)\|SRC-001]] kicad-carrier-handoff.md (2026-10-30) s2; [[Box and Board 1 integration review\|SRC-004]] |
 | Acceptance | Every function on the schematic; netlist matches v2 function-for-function (no function lost) |
 | Verification method | Inspection (netlist diff) |
-| Status | PROPOSED |
+| Status | BASELINE (2026-11-12, review thread, delegated by bro) |

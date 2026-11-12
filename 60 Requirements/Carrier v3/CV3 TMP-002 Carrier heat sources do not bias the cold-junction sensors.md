@@ -22,4 +22,4 @@ boards:
 | Source | [[CV3 LR-30 Place the sensor away from the main heat-generating parts\|LR-30]]; [[CV3 DEC-06 Thermocouple measurand is the hot junction. The carrier's\|DEC-06]] |
 | Acceptance | Distance table ([[Placement by noise and function\|placement]]); bench: 4 CJ temps within 0.5 C of each other after 30 min powered |
 | Verification method | Analysis + test |
-| Status | PROPOSED (30 mm, 0.5 C are my proposals) |
+| Status | BASELINE (2026-11-12, review thread, delegated by bro); limit is the designer proposal, adopted |

@@ -22,4 +22,4 @@ boards:
 | Source | carrier thread interface, [[LC1 UDP packet spec\|SRC-119]] |
 | Acceptance | LC1 has no code path acting on received commands |
 | Verification method | Firmware review |
-| Status | PROPOSED |
+| Status | BASELINE (review thread, delegated by bro, 2026-11-12) |

@@ -26,4 +26,4 @@ boards:
 | Change made | REV-B: 4 pours incl. 6 mm B.Cu band |
 | Evidence | same |
 | Evidence status | analysis-supported |
-| Human acceptance | PENDING bro |
+| Human acceptance | fix accepted (2026-11-12, review thread under bro's delegation) |

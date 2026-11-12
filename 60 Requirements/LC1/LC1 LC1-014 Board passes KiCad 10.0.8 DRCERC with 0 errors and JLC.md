@@ -22,4 +22,4 @@ boards:
 | Source | CLAUDE.md, [[JLCPCB JLC04161H-7628 stackup data\|SRC-017]] |
 | Acceptance | CI kicad-check green; [[Continuous integration\|jlc_precheck]] no hard-limit hits |
 | Verification method | CI |
-| Status | PROPOSED |
+| Status | BASELINE (review thread, delegated by bro, 2026-11-12) |

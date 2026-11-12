@@ -26,4 +26,4 @@ boards:
 | Change made | none |
 | Evidence | [[Gate status\|GATE_STATUS.md]] |
 | Evidence status | OPEN (blocked by [[B1 UNK-009 Who is the experienced reviewer for the pyrorecovery\|UNK-009]]) |
-| Human acceptance | PENDING bro |
+| Human acceptance | NOT ACCEPTED. Stays OPEN: delegation of gates (bro 2026-11-12) does not make the AI reviewer the experienced human reviewer the safety boundary asks for. Live pyro stays blocked; [[Dummy load\|dummy loads]] only |

@@ -22,4 +22,4 @@ boards:
 | Source | [[Carrier KiCad handoff (kicad-carrier-handoff.md)\|SRC-001]] kicad-carrier-handoff.md (2026-10-30) s7, s13 |
 | Acceptance | Divider ratios; A0 <= 3.3 V at 5.5 V in |
 | Verification method | Analysis + inspection |
-| Status | PROPOSED |
+| Status | BASELINE (2026-11-12, review thread, delegated by bro) |

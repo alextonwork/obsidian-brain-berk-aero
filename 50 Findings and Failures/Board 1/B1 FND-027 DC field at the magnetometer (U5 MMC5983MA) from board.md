@@ -26,7 +26,7 @@ boards:
 | Change made | none in layout. Proposed: treat mag heading as low-trust, calibrate in the vehicle at known load currents, or compensate from measured current |
 | Evidence | rework analysis (magdc.py), not measured |
 | Evidence status | analysis only |
-| Human acceptance | PENDING bro |
+| Human acceptance | limitation accepted (2026-11-12, review thread under bro's delegation); firmware item: mag heading low-trust until calibrated in the vehicle under load |
 
 ## From the library
 The exact text this note relies on, quoted from the PDF (click the page link to open it there).

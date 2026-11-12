@@ -22,4 +22,4 @@ boards:
 | Source | Workflow Gate 4 (test access); [[CV3 LR-14 Test points separate from component pads\|LR-14]] |
 | Acceptance | TPs on board, labelled, separate from [[Pad size\|pads]] |
 | Verification method | Inspection |
-| Status | PROPOSED |
+| Status | BASELINE (2026-11-12, review thread, delegated by bro) |

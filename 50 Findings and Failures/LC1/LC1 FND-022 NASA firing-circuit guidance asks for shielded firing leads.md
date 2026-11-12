@@ -24,4 +24,4 @@ boards:
 | Requirements | [[LC1 LC1-018 Fire output terminals have a bidirectional TVS and a\|LC1-018]] |
 | Current implementation | J7 PAD LEADS |
 | Action to close | No board change: four series inhibits (key, abort, [[eFuse]], low side) exceed the two-inhibit minimum ([[NASA LaRC pyro firing circuit design\|SRC-129]] 5.3.1). [[Static bleed]] 100k each side to GND is inside the 10k-100k range ([[AFSPCMAN 91-710 Vol 3 range safety\|SRC-128]] 13.3.1.6). Procedure (bro OK 2026-11-12): shorting clip on the [[igniter]] leads until the pad is cleared; twisted pair is acceptable for a short pigtail ([[NASA LaRC pyro firing circuit design\|SRC-129]] fn 2), shielded twisted pair for long runs ([[AFSPCMAN 91-710 Vol 3 range safety\|SRC-128]] 13.3.3.1); no-volts then resistance check before connecting ([[NASA LaRC pyro firing circuit design\|SRC-129]] 5.3.42) |
-| Status | PROPOSED CLOSE (bro) |
+| Status | CLOSED (review thread, delegated by bro, 2026-11-12) |

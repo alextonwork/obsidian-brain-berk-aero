@@ -22,4 +22,4 @@ boards:
 | Source | [[Carrier KiCad handoff (kicad-carrier-handoff.md)\|SRC-001]] kicad-carrier-handoff.md (2026-10-30) s5 |
 | Acceptance | Pin map check; bench reading at zero load in the 1.65 V +/- 0.1 V [[Common-mode voltage\|common-mode]] window |
 | Verification method | Inspection + test |
-| Status | PROPOSED |
+| Status | BASELINE (2026-11-12, review thread, delegated by bro) |

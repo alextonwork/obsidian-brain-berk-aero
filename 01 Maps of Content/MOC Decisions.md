@@ -44,7 +44,7 @@ cssclasses:
 - [[CV3 DEV-04 ECSS 70-12C 5 mm conveyor border deviation]]
 
 ## LC1
-22 records.
+31 records.
 
 - [[LC1 DEC-001 The KiCad schematic and PCB are generated from]]
 - [[LC1 DEC-002 High-side eFuse TPS259470L replaced by TPS26636PWP]]
@@ -68,6 +68,15 @@ cssclasses:
 - [[LC1 DEC-020 Buzzer BZ1 is a Huaneng TMB12A03 (3 V active, LCSC C96222]]
 - [[LC1 DEC-021 Placement the bulk caps on U2 SYS, PMID, VBUS and REGN, U3]]
 - [[LC1 DEC-022 Capacitor voltage derating every ceramic runs at 50 % of]]
+- [[LC1 DEC-023 Lamp output L_HOLD moved from U13 pin 61 to pin 10 (PF0]]
+- [[LC1 DEC-024 Hand fan-out at U3 right side SW (pin 9) leaves straight]]
+- [[LC1 DEC-025 KEY_SENSE (key NO to abort NC, carries all fire current) is]]
+- [[LC1 DEC-026 D22 PMEG4030ER (Nexperia, 40 V 3 A Schottky, SOD-123W) from]]
+- [[LC1 DEC-027 Shunt sense is Kelvin R34 now connects to R33 pad 1 by a]]
+- [[LC1 DEC-028 R59 (9.76 MOhm window resistor) moved from (113.5, 53) to]]
+- [[LC1 DEC-029 Three small protections R128 10k in series from CHG_STAT to]]
+- [[LC1 DEC-030 Q6 (HOT lamp) and Q7 (buzzer) are AO3400A instead of 2N7002]]
+- [[LC1 DEC-031 Berk Aero logo on F.SilkS 21 x 11.3 mm at (81.5, 85), the]]
 
 ## LC paper design
 73 records.
