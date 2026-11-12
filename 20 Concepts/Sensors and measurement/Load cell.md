@@ -58,6 +58,13 @@ Measured on the bench: about **20,800 counts/kg** at 3.3 V excitation, gain 128,
 - [[Carrier KiCad handoff (kicad-carrier-handoff.md)]]
 - [[Static Test Box Main Design]]
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[ECSS-Q-ST-70-12C Design rules for PCBs#Highly critical signals (13.13.2.3)]]
+
+![[NASA-HDBK-4001A Electrical grounding architecture#Signal returns isolated from shields (5.2.3)]]
+
 ## Figures
 ![[plot_load_cell.png]]
 
@@ -68,3 +75,5 @@ Measured on the bench: about **20,800 counts/kg** at 3.3 V excitation, gain 128,
 - [[Programmable gain amplifier]]
 - [[Tare and calibration]]
 - [[Strain gauge]]
+- [[ECSS-Q-ST-70-12C Design rules for PCBs]]
+- [[NASA-HDBK-4001A Electrical grounding architecture]]

@@ -45,6 +45,11 @@ boards:
 - [[Static Test Box Main Design]]
 - [[Carrier KiCad handoff (kicad-carrier-handoff.md)]]
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[GSFC-STD-7000B GEVS#Comprehensive performance test after each stage (2.3.2)]]
+
 ## Related
 - [[Static test measurement box]]
 - [[Load cell]]
@@ -53,3 +58,4 @@ boards:
 - [[Ethernet]]
 - [[Carrier v1]]
 - [[Floating input]]
+- [[GSFC-STD-7000B GEVS]]

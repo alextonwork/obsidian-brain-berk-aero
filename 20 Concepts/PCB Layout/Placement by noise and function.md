@@ -42,7 +42,13 @@ Board 1 [[Pyro current limiting resistor|pyro limiter]] moved from 7 mm to ≥ 2
 - [[TI SNOA967A Temperature sensor PCB guidelines]]
 - [[NASA-HDBK-4001A Electrical grounding architecture]]
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[ECSS-Q-ST-70-12C Design rules for PCBs#Zone management (13.12.2a)]]
+
 ## Related
 - [[Analog and digital zoning]]
 - [[Board 1 layout walkthrough]]
 - [[Critical analog track]]
+- [[ECSS-Q-ST-70-12C Design rules for PCBs]]

@@ -23,3 +23,11 @@ boards:
 | Rule (as written) | Separate analog and digital [[Copper pour\|zones]]; digital signals should not route through analog zones |
 | Applies here | [[ADS1220]] + [[Load cell\|load cell]] + pressure zone vs [[Teensy 4.1\|Teensy]]/SPI0/LED zone |
 | Verification | [[Placement by noise and function\|Placement]] map, `checks.py` M3 |
+
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[ECSS-Q-ST-70-12C Design rules for PCBs#Zone management (13.12.2a)]]
+
+## Related
+- [[ECSS-Q-ST-70-12C Design rules for PCBs]]

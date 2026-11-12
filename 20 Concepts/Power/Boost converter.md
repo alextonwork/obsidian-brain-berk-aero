@@ -62,6 +62,13 @@ Inductor ripple (1 µH, 600 kHz): $\Delta i = \frac{V_{in} D}{L f} = \frac{3.3 \
 - [[TI TPS61088 datasheet]]
 - [[TI SLVA773 Five steps to a good boost layout]]
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[TI SLVA773 Five steps to a good boost layout#Step 1 output capacitor first]]
+
+![[TI SLVA773 Five steps to a good boost layout#Step 5 signal ground to power ground at one point]]
+
 ## Figures
 ![[anim_boost_inductor.gif]]
 ![[plot_boost_current.png]]
@@ -73,3 +80,4 @@ Inductor ripple (1 µH, 600 kHz): $\Delta i = \frac{V_{in} D}{L f} = \frac{3.3 \
 - [[Forced PWM mode]]
 - [[Buck converter]]
 - [[Power path charger]]
+- [[TI SLVA773 Five steps to a good boost layout]]

@@ -35,6 +35,12 @@ boards:
 
     - **But why?** [[Geometry checks script|checks.py]] R1 enforces it on [[Carrier v3|the carrier]].
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[ECSS-Q-ST-70-12C Design rules for PCBs#Edge and hole distances (Table 14-1)]]
+
 ## Related
 - [[Board outline]]
 - [[Mounting holes]]
+- [[ECSS-Q-ST-70-12C Design rules for PCBs]]

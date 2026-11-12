@@ -46,8 +46,17 @@ Carrier v3 [[CV3 DEC-03 One GND net, not split. Analog and digital are separated
 - [[NASA-HDBK-4001A Electrical grounding architecture]]
 - [[TI SCAA082A High speed layout guidelines]]
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[NASA-HDBK-4001A Electrical grounding architecture#Signal returns isolated from shields (5.2.3)]]
+
+![[TI SLVA773 Five steps to a good boost layout#Step 5 signal ground to power ground at one point]]
+
 ## Related
 - [[Ground loop]]
 - [[Return current path]]
 - [[Solid ground plane]]
 - [[Analog and digital zoning]]
+- [[NASA-HDBK-4001A Electrical grounding architecture]]
+- [[TI SLVA773 Five steps to a good boost layout]]

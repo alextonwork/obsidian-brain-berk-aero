@@ -42,6 +42,15 @@ boards:
 - [[TI SCAA082A High speed layout guidelines]]
 - [[ECSS-Q-ST-70-12C Design rules for PCBs]]
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[ECSS-Q-ST-70-12C Design rules for PCBs#Mixed analog and digital boards (13.14)]]
+
+![[TI SCAA082A High speed layout guidelines#Do not split ground planes or route over a gap]]
+
 ## Related
 - [[Solid ground plane]]
 - [[Return current path]]
+- [[ECSS-Q-ST-70-12C Design rules for PCBs]]
+- [[TI SCAA082A High speed layout guidelines]]

@@ -32,7 +32,16 @@ boards:
 
     - **But why?** Costs more than [[HASL]] and has a process-control risk ([[Black pad|black pad]]).
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[NASA The art of metal whisker appreciation#Pb in Sn is a mitigation, not an elimination]]
+
+![[Sood Building reliable PCBs lessons learned#Black pad in ENIG]]
+
 ## Related
 - [[Surface finish]]
 - [[Black pad]]
 - [[HASL]]
+- [[NASA The art of metal whisker appreciation]]
+- [[Sood Building reliable PCBs lessons learned]]

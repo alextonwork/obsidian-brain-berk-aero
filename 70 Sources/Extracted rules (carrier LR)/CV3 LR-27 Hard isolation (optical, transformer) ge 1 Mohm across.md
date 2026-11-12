@@ -23,3 +23,11 @@ boards:
 | Rule (as written) | Hard [[Galvanic isolation\|isolation]] (optical, transformer) ≥ 1 MΩ across interfaces |
 | Applies here | [[SYNC link Board 1 to box\|SYNC]] [[Optocoupler\|opto]] (done in v2), [[Ethernet\|Ethernet magnetics]] (PJRC kit) |
 | Verification | Test 3 in the integration list |
+
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[NASA-HDBK-4001A Electrical grounding architecture#Interface isolation of at least 1 MOhm (5.3)]]
+
+## Related
+- [[NASA-HDBK-4001A Electrical grounding architecture]]

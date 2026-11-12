@@ -42,6 +42,11 @@ $$\vec B(\vec r) = \frac{\mu_0}{4\pi}\int \frac{I\,d\vec l \times (\vec r - \vec
 ## How we used it
 Board 1 verification of FND-005/FND-027; bench check: fire into 1 Ω dummy and compare the mag glitch to ~15 µT.
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[NASA-HDBK-4001A Electrical grounding architecture#DC ground currents upset magnetometers]]
+
 ## Figures
 ![[plot_biot_savart.png]]
 
@@ -49,3 +54,4 @@ Board 1 verification of FND-005/FND-027; bench check: fire into 1 Ω dummy and c
 - [[Magnetometer]]
 - [[Pyro channel]]
 - [[Return current path]]
+- [[NASA-HDBK-4001A Electrical grounding architecture]]

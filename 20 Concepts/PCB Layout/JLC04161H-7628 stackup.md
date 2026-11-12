@@ -38,7 +38,13 @@ boards:
 ## Sources
 - [[JLCPCB JLC04161H-7628 stackup data]]
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[Sood PCB quality metrics that drive reliability#CAF and 7628 glass]]
+
 ## Related
 - [[Stackup]]
 - [[Microstrip impedance]]
 - [[Conductive anodic filament]]
+- [[Sood PCB quality metrics that drive reliability]]

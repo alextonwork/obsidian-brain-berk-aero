@@ -27,3 +27,11 @@ boards:
 | Evidence | rework analysis (magdc.py), not measured |
 | Evidence status | analysis only |
 | Human acceptance | PENDING bro |
+
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[NASA-HDBK-4001A Electrical grounding architecture#DC ground currents upset magnetometers]]
+
+## Related
+- [[NASA-HDBK-4001A Electrical grounding architecture]]

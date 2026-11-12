@@ -58,6 +58,11 @@ Opto margin: see [[Optocoupler]] (≈3× at CTR 50 %, ≥8× with rank B).
 - [[Sharp PC817 datasheet]]
 - [[JST GH series catalogue]]
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[NASA-HDBK-4001A Electrical grounding architecture#Interface isolation of at least 1 MOhm (5.3)]]
+
 ## Figures
 ![[plot_opto_ctr.png]]
 ![[plot_clock_drift.png]]
@@ -68,3 +73,4 @@ Opto margin: see [[Optocoupler]] (≈3× at CTR 50 %, ≥8× with rank B).
 - [[Pelican case integration]]
 - [[Board 1]]
 - [[Carrier v3]]
+- [[NASA-HDBK-4001A Electrical grounding architecture]]

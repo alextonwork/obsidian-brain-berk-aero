@@ -221,7 +221,7 @@ def build():
         fname = pdf.split('/', 1)[1]
         idtxt = ', '.join(f'{BOARDN[ns]} `{i}`' for ns, i in ids.items())
         body = (f'**Kind:** library document (shared reference library)  \n**IDs:** {idtxt}\n\n'
-                f'**Open the PDF:** [[{fname}]]' + (f'  \n**Web:** {web}' if web else '') +
+                f'**Open the PDF:** [[{fname}]] (you usually do not need to: the passages we used are quoted under *Key passages from the PDF* below)' + (f'  \n**Web:** {web}' if web else '') +
                 f'\n\n## What it is\n{what}\n\n## How we used it\n{used}')
         N(title, '70 Sources/Library', body, tags=['source', 'library'], aliases=[f'{ns} {i}' for ns, i in ids.items()],
           kind='source', boards=[BOARDN[ns] for ns in ids])

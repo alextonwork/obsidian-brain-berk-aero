@@ -25,3 +25,11 @@ boards:
 | Current implementation | C8 C9 C10 C12 C13 ([[Package types\|1206]]), C28 (1210) |
 | Action to close | C28 is [[C0G dielectric\|C0G]] with flexible termination, 35 mm from edges. 1206 parts are >= 11 mm from an edge and >= 24 mm from holes and terminals. Hand-solder rules in 01_references/LIBRARY_REVIEW.md |
 | Status | PROPOSED CLOSE (bro) |
+
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[Teverovsky Cracking problems in low-voltage chip ceramic capacitors#Larger chips crack more (1210 rule of thumb)]]
+
+## Related
+- [[Teverovsky Cracking problems in low-voltage chip ceramic capacitors]]

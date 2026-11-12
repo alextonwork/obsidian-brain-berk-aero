@@ -41,6 +41,11 @@ boards:
 - [[Bhargava 2011 Buck converter EMI reduction by layout]]
 - [[TI BQ25620 BQ25622 EVM user guide]]
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[Bhargava 2011 Buck converter EMI reduction by layout#Flat loop over a ground plane radiates least]]
+
 ## Figures
 ![[board1_charger_before.png]]
 
@@ -49,3 +54,4 @@ boards:
 - [[Power path charger]]
 - [[B1 DEC-006 Charger switch node moves to In2, so the PMID cap GND can]]
 - [[Via inductance]]
+- [[Bhargava 2011 Buck converter EMI reduction by layout]]

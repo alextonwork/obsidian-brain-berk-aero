@@ -36,8 +36,14 @@ boards:
 
     - **But why?** Its thermal conductivity is poor (~0.3 W/m·K), so copper and [[Via|vias]] do the heat spreading.
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[Sood PCB quality metrics that drive reliability#CAF and 7628 glass]]
+
 ## Related
 - [[Prepreg and core]]
 - [[Dielectric constant]]
 - [[JLC04161H-7628 stackup]]
 - [[Conductive anodic filament]]
+- [[Sood PCB quality metrics that drive reliability]]

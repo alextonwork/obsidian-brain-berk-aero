@@ -36,6 +36,12 @@ boards:
 ## The math
 $$V_{out} = V_{ref}\left(1+\frac{R_{top}}{R_{bot}}\right)$$ [[TPS61088]] ($V_{ref}$ = 1.212 V class): $178\text{k}/56.2\text{k}$ → $1.212\times(1+3.167)\approx 5.05$ V; the README quotes 5.02 V with the datasheet reference.
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[TI SLVA773 Five steps to a good boost layout#Step 2 inductor and switch node]]
+
 ## Related
 - [[Boost converter]]
 - [[Switch node]]
+- [[TI SLVA773 Five steps to a good boost layout]]

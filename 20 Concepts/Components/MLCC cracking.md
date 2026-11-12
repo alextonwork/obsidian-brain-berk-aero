@@ -43,8 +43,19 @@ Board 1 FND-022 rules; [[LC1 DEC-022 Capacitor voltage derating every ceramic ru
 - [[Teverovsky Cracking problems in low-voltage chip ceramic capacitors]]
 - [[Teverovsky Cracking failures in ceramic capacitors and screening]]
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[Teverovsky Cracking problems in low-voltage chip ceramic capacitors#Larger chips crack more (1210 rule of thumb)]]
+
+![[Teverovsky Cracking problems in low-voltage chip ceramic capacitors#Hand-soldering rules for MLCCs (8.1)]]
+
+![[Teverovsky Cracking failures in ceramic capacitors and screening#Conclusion]]
+
 ## Related
 - [[MLCC]]
 - [[Hand soldering]]
 - [[Reflow soldering]]
 - [[Solder joint fatigue]]
+- [[Teverovsky Cracking problems in low-voltage chip ceramic capacitors]]
+- [[Teverovsky Cracking failures in ceramic capacitors and screening]]

@@ -42,8 +42,17 @@ Carrier v3 SYS-004; [[Board 1]] FND-022 rules; bench lesson: solder headers, don
 - [[ECSS-Q-ST-70-61C High reliability assembly]]
 - [[Teverovsky Cracking problems in low-voltage chip ceramic capacitors]]
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[ECSS-Q-ST-70-12C Design rules for PCBs#Track width into a through-hole pad (14.3.5a)]]
+
+![[Teverovsky Cracking problems in low-voltage chip ceramic capacitors#Hand-soldering rules for MLCCs (8.1)]]
+
 ## Related
 - [[MLCC cracking]]
 - [[Reflow soldering]]
 - [[Staking]]
 - [[Electrochemical migration]]
+- [[ECSS-Q-ST-70-12C Design rules for PCBs]]
+- [[Teverovsky Cracking problems in low-voltage chip ceramic capacitors]]

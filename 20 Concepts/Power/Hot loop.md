@@ -55,9 +55,18 @@ Long loop → ringing, EMI, over-voltage spikes on the switch, unstable regulati
 - [[Bhargava 2011 Buck converter EMI reduction by layout]]
 - [[TI BQ25622 datasheet]]
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[TI SLVA773 Five steps to a good boost layout#Step 1 output capacitor first]]
+
+![[Bhargava 2011 Buck converter EMI reduction by layout#Flat loop over a ground plane radiates least]]
+
 ## Related
 - [[Switch node]]
 - [[Boost converter]]
 - [[Buck converter]]
 - [[Decoupling capacitor]]
 - [[Loop inductance]]
+- [[TI SLVA773 Five steps to a good boost layout]]
+- [[Bhargava 2011 Buck converter EMI reduction by layout]]

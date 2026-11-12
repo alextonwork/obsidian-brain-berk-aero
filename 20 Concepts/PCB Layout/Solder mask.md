@@ -35,7 +35,13 @@ boards:
 
     - **But why?** Mask openings exposing traces are [[JLC DFM|DFM]] dangers ([[B1 FND-031 JLC DFM report on r36 (bro upload 2026-11-10 1239) Danger|B1 FND-031]]).
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[ECSS-Q-ST-70-12C Design rules for PCBs#Solder mask web and tented vias (7.8.2.2)]]
+
 ## Related
 - [[Solder mask dam]]
 - [[Tented via]]
 - [[Silkscreen]]
+- [[ECSS-Q-ST-70-12C Design rules for PCBs]]

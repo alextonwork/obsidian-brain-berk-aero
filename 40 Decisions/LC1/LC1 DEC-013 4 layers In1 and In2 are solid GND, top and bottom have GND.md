@@ -23,3 +23,11 @@ boards:
 | Why | Short [[Return current path\|return paths]] for the [[SPI]] cables and the buck [[Hot loop\|hot loop]] |
 | Sources | [[Bhargava 2011 Buck converter EMI reduction by layout\|SRC-005]]; [[TI SCAA082A High speed layout guidelines\|SRC-013]]; [[TI TPS62177 buck datasheet\|SRC-103]] (layout) |
 | Status | PROPOSED |
+
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[TI SCAA082A High speed layout guidelines#Do not split ground planes or route over a gap]]
+
+## Related
+- [[TI SCAA082A High speed layout guidelines]]

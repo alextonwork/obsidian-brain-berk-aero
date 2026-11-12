@@ -39,7 +39,16 @@ Coffin-Manson: $N_f = C\,(\Delta\varepsilon_p)^{-n}$, $n \approx 2$. Miner's rul
 ## Sources
 - [[NASA SpaceCube life cycle analysis (physics of failure)]]
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[ECSS-Q-ST-70-61C High reliability assembly#Parts over 5 g must be supported]]
+
+![[NASA SpaceCube life cycle analysis (physics of failure)#Conclusion]]
+
 ## Related
 - [[Staking]]
 - [[Mounting holes]]
 - [[MLCC cracking]]
+- [[ECSS-Q-ST-70-61C High reliability assembly]]
+- [[NASA SpaceCube life cycle analysis (physics of failure)]]

@@ -46,7 +46,13 @@ Board 1 boost SW 9 mm² on F.Cu; charger SW crosses on In2 (about 6 mm, 1.7-2.1 
 - [[TI SLVA773 Five steps to a good boost layout]]
 - [[TI BQ25622 datasheet]]
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[TI SLVA773 Five steps to a good boost layout#Step 2 inductor and switch node]]
+
 ## Related
 - [[Hot loop]]
 - [[Capacitive coupling]]
 - [[Boost converter]]
+- [[TI SLVA773 Five steps to a good boost layout]]

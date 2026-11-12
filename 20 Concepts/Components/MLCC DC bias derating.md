@@ -46,8 +46,14 @@ Board 1 rule: ≥ 16 V on 5 V rails, ≥ 10 V on VSYS/BAT and 3.3 V, all X5R/X7R
 - [[NASA-STD-8739.10 EEE parts assurance]]
 - [[Teverovsky Cracking problems in low-voltage chip ceramic capacitors]]
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[NASA-STD-8739.10 EEE parts assurance#Derating must be specified and analysed (5.3.1)]]
+
 ## Related
 - [[MLCC]]
 - [[Derating]]
 - [[X7R and X5R dielectrics]]
 - [[Boost converter]]
+- [[NASA-STD-8739.10 EEE parts assurance]]

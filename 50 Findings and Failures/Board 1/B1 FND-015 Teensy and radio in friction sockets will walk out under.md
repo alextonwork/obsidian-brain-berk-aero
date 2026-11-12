@@ -27,3 +27,14 @@ boards:
 | Evidence | DOCS_REVIEW |
 | Evidence status | OPEN (blocked by [[B1 UNK-001 Flighttest environment vibration, shock, temperature range\|UNK-001]]) |
 | Human acceptance | PENDING bro |
+
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[ECSS-Q-ST-70-61C High reliability assembly#Parts over 5 g must be supported]]
+
+![[NASA SpaceCube life cycle analysis (physics of failure)#Conclusion]]
+
+## Related
+- [[ECSS-Q-ST-70-61C High reliability assembly]]
+- [[NASA SpaceCube life cycle analysis (physics of failure)]]

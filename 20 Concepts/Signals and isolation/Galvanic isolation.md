@@ -50,8 +50,14 @@ If any wire bypasses the barrier (a shared GND pin, a USB cable, a bonded case) 
 - [[Sharp PC817 datasheet]]
 - [[Box and Board 1 integration review]]
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[NASA-HDBK-4001A Electrical grounding architecture#Interface isolation of at least 1 MOhm (5.3)]]
+
 ## Related
 - [[Optocoupler]]
 - [[Ground loop]]
 - [[LC1 UDP link]]
 - [[SYNC link Board 1 to box]]
+- [[NASA-HDBK-4001A Electrical grounding architecture]]

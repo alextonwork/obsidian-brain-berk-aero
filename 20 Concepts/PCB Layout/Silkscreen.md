@@ -39,6 +39,12 @@ boards:
 ## How we used it
 [[Board 1|Board 1 r36]]: + / - on both batteries both sides, [[Arming plug|ARM PLUG]], CH1/CH2, [[SYNC link Board 1 to box|SYNC]]>BOX, VTVL BOARD 1, REV B r36, "PYRO: [[Dummy load|DUMMY LOAD]] ONLY UNTIL REVIEWED". Carrier: "SYNC" / "B1 GND" so nobody ties it to box GND; 18 labels widened 0.12 → 0.15 mm ([[CV3 FND-15 JLC DFM on r1 gerbers, run by bro 2026-11-08) 0|CV3 FND-15]]).
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[ECSS-Q-ST-70-12C Design rules for PCBs#Board marking with part number and revision (6.4a)]]
+
 ## Related
 - [[Reference designator]]
 - [[JLC DFM]]
+- [[ECSS-Q-ST-70-12C Design rules for PCBs]]

@@ -13,3 +13,9 @@ Builds the Obsidian vault from the evidence records in the three board repos
 
 Run: clone the three repos into /home/user, then `python3 plots.py && python3 build.py --nopdf && ./sync_repo.py`.
 Library PDFs are not committed (copyright); they live in the project files and in bro's local vault.
+
+## PDF passages (c_97_snippets.py, pdfsnip.py)
+Each library source note gets a "Key passages from the PDF" section: the exact text, pulled from the PDF with pdftotext at build time,
+with its page number, a link that opens the PDF at that page (`[[file.pdf#page=N]]`), and how it ties to our boards. Concept and record
+notes that rely on a passage embed it under "From the library" (`![[Source#Heading]]`). PDFs are read from
+/mnt/project-files/berk-aero-vault/pdfs; extracted text is cached in `pdftxt/` (git-ignored).

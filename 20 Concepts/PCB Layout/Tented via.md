@@ -37,7 +37,13 @@ boards:
 ## Alternatives we did not choose
 - [[Untented vias per ECSS]]
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[ECSS-Q-ST-70-12C Design rules for PCBs#Solder mask web and tented vias (7.8.2.2)]]
+
 ## Related
 - [[Via]]
 - [[Solder mask]]
 - [[Via in pad]]
+- [[ECSS-Q-ST-70-12C Design rules for PCBs]]

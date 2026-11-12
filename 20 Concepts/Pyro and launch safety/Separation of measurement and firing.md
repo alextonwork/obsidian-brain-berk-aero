@@ -43,9 +43,15 @@ Box ↔ Board 1 integration review; LC1 [[LC1 UDP link|UDP spec]]; [[LC1 DEC-007
 - [[Box and Board 1 integration review]]
 - [[LC1 UDP packet spec]]
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[NASA-HDBK-4001A Electrical grounding architecture#Pyrotechnic subsystem interfaces (5.2.6)]]
+
 ## Related
 - [[Galvanic isolation]]
 - [[LC1 UDP link]]
 - [[SYNC link Board 1 to box]]
 - [[Dead bus fire path]]
 - [[Ground loop]]
+- [[NASA-HDBK-4001A Electrical grounding architecture]]

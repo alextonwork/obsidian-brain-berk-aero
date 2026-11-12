@@ -41,7 +41,13 @@ $$T_J = T_A + P_D\,\theta_{JA}$$
 ## Sources
 - [[JPL PD-ED-1226 Thermal design practices]]
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[JPL PD-ED-1226 Thermal design practices#Limit junction temperature]]
+
 ## Related
 - [[Thermal resistance]]
 - [[LDO]]
 - [[Derating]]
+- [[JPL PD-ED-1226 Thermal design practices]]

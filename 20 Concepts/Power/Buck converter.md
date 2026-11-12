@@ -54,8 +54,14 @@ Input cap far away → large hot loop → EMI and input spikes; [[Feedback divid
 - [[Bhargava 2011 Buck converter EMI reduction by layout]]
 - [[TI TPS62177 buck datasheet]]
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[Bhargava 2011 Buck converter EMI reduction by layout#Flat loop over a ground plane radiates least]]
+
 ## Related
 - [[Boost converter]]
 - [[LDO]]
 - [[Ferrite bead]]
 - [[Analog and digital supply split]]
+- [[Bhargava 2011 Buck converter EMI reduction by layout]]

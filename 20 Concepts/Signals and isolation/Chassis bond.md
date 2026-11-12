@@ -41,6 +41,14 @@ Shield grounded at the box end only; no chassis bond (plastic case). Flagged for
 ## Sources
 - [[NASA-HDBK-4001A Electrical grounding architecture]]
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[NASA-HDBK-4001A Electrical grounding architecture#Signal returns isolated from shields (5.2.3)]]
+
+![[NASA-HDBK-4001A Electrical grounding architecture#Pigtail shield terminations]]
+
 ## Related
 - [[Ground loop]]
 - [[Pelican case integration]]
+- [[NASA-HDBK-4001A Electrical grounding architecture]]

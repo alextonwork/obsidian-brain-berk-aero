@@ -24,3 +24,11 @@ boards:
 | Reason | [[Annular ring]] after drill wander |
 | Applies here | All [[NPTH and PTH\|PTH]] [[Pad size\|pads]] (v2 sockets are 1.0 / 1.7, i.e. +0.7) |
 | Verification | `checks.py` R3 |
+
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[ECSS-Q-ST-70-12C Design rules for PCBs#Pad size for component holes (7.5.3d)]]
+
+## Related
+- [[ECSS-Q-ST-70-12C Design rules for PCBs]]

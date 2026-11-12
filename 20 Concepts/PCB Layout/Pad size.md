@@ -33,6 +33,12 @@ boards:
 
     - **But why?** [[Board 1]] checked every IC land pattern against its datasheet (e.g. [[BQ25622]] RYK0018A pad for pad).
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[ECSS-Q-ST-70-12C Design rules for PCBs#Pad size for component holes (7.5.3d)]]
+
 ## Related
 - [[Annular ring]]
 - [[Footprint]]
+- [[ECSS-Q-ST-70-12C Design rules for PCBs]]

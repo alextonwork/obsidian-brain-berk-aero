@@ -35,7 +35,13 @@ boards:
 
     - **But why?** But a via with only one thermal spoke to the [[Copper pour|pour]] is "starved" — the [[KiCad 7 versus KiCad 10|KiCad 10]] [[DRC]] caught 4 on [[TPS2557|U12]]/U13 ([[B1 FND-019 KiCad 10 DRC (bro, 2026-11-08) found 5 errors KiCad 7|B1 FND-019]]).
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[JPL PD-ED-1226 Thermal design practices#Limit junction temperature]]
+
 ## Related
 - [[Thermal resistance]]
 - [[Thermal relief]]
 - [[Starved thermal relief]]
+- [[JPL PD-ED-1226 Thermal design practices]]

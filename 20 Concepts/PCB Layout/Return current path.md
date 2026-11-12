@@ -41,8 +41,14 @@ boards:
 - [[TI SCAA082A High speed layout guidelines]]
 - [[NASA-HDBK-4001A Electrical grounding architecture]]
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[TI SCAA082A High speed layout guidelines#Do not split ground planes or route over a gap]]
+
 ## Related
 - [[Solid ground plane]]
 - [[Plane splits]]
 - [[Ground loop]]
 - [[Common impedance coupling]]
+- [[TI SCAA082A High speed layout guidelines]]

@@ -60,8 +60,16 @@ Example: 4 A pyro pulse, 10 mΩ shared wire: $V_{err} = 4 \times 0.010 = 40$ mV.
 - [[Box and Board 1 integration review]]
 - [[LC1 UDP packet spec]]
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[NASA-HDBK-4001A Electrical grounding architecture#DC ground currents upset magnetometers]]
+
+![[NASA-HDBK-4001A Electrical grounding architecture#Interface isolation of at least 1 MOhm (5.3)]]
+
 ## Related
 - [[Galvanic isolation]]
 - [[Common impedance coupling]]
 - [[Chassis bond]]
 - [[Separation of measurement and firing]]
+- [[NASA-HDBK-4001A Electrical grounding architecture]]

@@ -43,6 +43,15 @@ $$\Delta T = P\,\theta$$
 - [[JPL PD-ED-1226 Thermal design practices]]
 - [[TI SNOAA47 PCB thermal resistance in temperature sensing]]
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[TI SNOA967A Temperature sensor PCB guidelines#Ground planes carry heat to the sensor (2.1)]]
+
+![[TI SNOAA47 PCB thermal resistance in temperature sensing#Thermal resistance gives offset and lag]]
+
 ## Related
 - [[Junction temperature]]
 - [[Thermal vias]]
+- [[TI SNOA967A Temperature sensor PCB guidelines]]
+- [[TI SNOAA47 PCB thermal resistance in temperature sensing]]

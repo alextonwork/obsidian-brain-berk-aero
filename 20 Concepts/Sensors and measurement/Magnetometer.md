@@ -43,6 +43,11 @@ U5, kept away from inductors and the pyro path. Buzzer BZ1 38 mm away; its stati
 ## Sources
 - [[MEMSIC MMC5983MA datasheet]]
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[NASA-HDBK-4001A Electrical grounding architecture#DC ground currents upset magnetometers]]
+
 ## Figures
 ![[plot_biot_savart.png]]
 
@@ -50,3 +55,4 @@ U5, kept away from inductors and the pyro path. Buzzer BZ1 38 mm away; its stati
 - [[Biot-Savart law]]
 - [[Hard-iron calibration]]
 - [[I2C]]
+- [[NASA-HDBK-4001A Electrical grounding architecture]]

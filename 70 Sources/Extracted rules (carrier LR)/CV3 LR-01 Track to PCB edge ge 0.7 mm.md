@@ -24,3 +24,11 @@ boards:
 | Reason | Edge damage, routing tolerance |
 | Applies here | All tracks |
 | Verification | `checks.py` R1 |
+
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[ECSS-Q-ST-70-12C Design rules for PCBs#Edge and hole distances (Table 14-1)]]
+
+## Related
+- [[ECSS-Q-ST-70-12C Design rules for PCBs]]

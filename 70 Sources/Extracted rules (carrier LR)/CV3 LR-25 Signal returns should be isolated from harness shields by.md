@@ -23,3 +23,11 @@ boards:
 | Rule (as written) | Signal returns should be isolated from harness shields by ≥ 1 MΩ |
 | Applies here | [[Load cell\|Load-cell]] 5th wire is currently tied to signal GND. **Finding [[CV3 FND-04 Load-cell shield (5th wire) is tied to signal GND at J8.5\|FND-04]]** |
 | Verification | Schematic + [[Continuity sense\|continuity test]] |
+
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[NASA-HDBK-4001A Electrical grounding architecture#Signal returns isolated from shields (5.2.3)]]
+
+## Related
+- [[NASA-HDBK-4001A Electrical grounding architecture]]

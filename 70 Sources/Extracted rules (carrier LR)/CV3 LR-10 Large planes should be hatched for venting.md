@@ -24,3 +24,11 @@ boards:
 | Reason | Humidity desorption in vacuum |
 | Applies here | **Tailored out** (ground use, [[CV3 DEV-02 ECSS 70-12C large pours hatched deviation\|DEV-02]]) |
 | Verification | n/a |
+
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[ECSS-Q-ST-70-12C Design rules for PCBs#Hatched copper planes (7.6a)]]
+
+## Related
+- [[ECSS-Q-ST-70-12C Design rules for PCBs]]

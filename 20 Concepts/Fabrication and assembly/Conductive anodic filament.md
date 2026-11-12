@@ -37,7 +37,13 @@ boards:
 - [[Sood Building reliable PCBs lessons learned]]
 - [[Sood PCB quality metrics that drive reliability]]
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[Sood PCB quality metrics that drive reliability#CAF and 7628 glass]]
+
 ## Related
 - [[Electrochemical migration]]
 - [[FR-4]]
 - [[JLC04161H-7628 stackup]]
+- [[Sood PCB quality metrics that drive reliability]]

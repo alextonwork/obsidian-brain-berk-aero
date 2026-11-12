@@ -36,6 +36,12 @@ boards:
 ## Sources
 - [[TI SLVA773 Five steps to a good boost layout]]
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[TI SLVA773 Five steps to a good boost layout#Step 1 output capacitor first]]
+
 ## Related
 - [[Via]]
 - [[Power pours]]
+- [[TI SLVA773 Five steps to a good boost layout]]

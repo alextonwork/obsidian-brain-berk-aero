@@ -23,3 +23,11 @@ boards:
 | Rule (as written) | Manual soldering heat shock and board [[MLCC cracking\|flex crack]] chip [[MLCC\|MLCCs]] |
 | Applies here | Keep hand-soldered caps leaded (THT disc/radial). Any chip cap goes away from edges, terminals and standoffs |
 | Verification | [[BOM]] review |
+
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[Teverovsky Cracking problems in low-voltage chip ceramic capacitors#Hand-soldering rules for MLCCs (8.1)]]
+
+## Related
+- [[Teverovsky Cracking problems in low-voltage chip ceramic capacitors]]

@@ -43,6 +43,11 @@ boards:
 ## Sources
 - [[ECSS-Q-ST-70-12C Design rules for PCBs]]
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[ECSS-Q-ST-70-12C Design rules for PCBs#Highly critical signals (13.13.2.3)]]
+
 ## Figures
 ![[carrier_v3_routing_plot.png]]
 
@@ -51,3 +56,4 @@ boards:
 - [[Differential signal]]
 - [[Analog and digital zoning]]
 - [[Geometry checks script]]
+- [[ECSS-Q-ST-70-12C Design rules for PCBs]]

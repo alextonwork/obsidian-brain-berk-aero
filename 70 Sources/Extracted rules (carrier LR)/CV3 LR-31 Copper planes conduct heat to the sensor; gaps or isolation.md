@@ -23,3 +23,11 @@ boards:
 | Rule (as written) | Copper planes conduct heat to the sensor; gaps or [[Galvanic isolation\|isolation]] [[Copper islands\|islands]] reduce it |
 | Applies here | Optional: no 3V3/5V [[Copper pour\|pour]] under the TC sockets, GND only |
 | Verification | Review |
+
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[TI SNOA967A Temperature sensor PCB guidelines#Ground planes carry heat to the sensor (2.1)]]
+
+## Related
+- [[TI SNOA967A Temperature sensor PCB guidelines]]

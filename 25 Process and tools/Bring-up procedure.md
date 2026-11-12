@@ -39,6 +39,13 @@ boards:
 ## How we used it
 [[Board 1]] bring-up list; carrier VER-07..14; combined box/Board 1 test list 1-8.
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[GSFC-STD-7000B GEVS#Tailoring the verification plan]]
+
+![[GSFC-STD-7000B GEVS#Comprehensive performance test after each stage (2.3.2)]]
+
 ## Related
 - [[Test points]]
 - [[Dummy load]]
@@ -46,3 +53,4 @@ boards:
 - [[Firmware must-dos for Board 1]]
 - [[Gate status]]
 - [[MLCC cracking]]
+- [[GSFC-STD-7000B GEVS]]

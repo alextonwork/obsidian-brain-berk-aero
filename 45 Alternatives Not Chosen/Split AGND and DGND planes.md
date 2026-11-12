@@ -28,8 +28,17 @@ Mixed-signal boards with true separate analog and digital grounds on the convert
 - [[ECSS-Q-ST-70-12C Design rules for PCBs]]
 - [[NASA-HDBK-4001A Electrical grounding architecture]]
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[ECSS-Q-ST-70-12C Design rules for PCBs#Mixed analog and digital boards (13.14)]]
+
+![[TI SCAA082A High speed layout guidelines#Do not split ground planes or route over a gap]]
+
 ## Related
 - [[Solid ground plane]]
 - [[Plane splits]]
 - [[Analog and digital zoning]]
 - [[Ground loop]]
+- [[ECSS-Q-ST-70-12C Design rules for PCBs]]
+- [[TI SCAA082A High speed layout guidelines]]

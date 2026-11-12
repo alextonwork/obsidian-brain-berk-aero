@@ -39,7 +39,16 @@ boards:
 ## How we used it
 All three boards (CI [[Continuous integration|jlc_precheck]]).
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[ECSS-Q-ST-70-61C High reliability assembly#Lead-free soldering is out of scope]]
+
+![[GSFC-STD-8001 QA requirements for PCBs#IPC-2221 Class 3 design (5.1.1)]]
+
 ## Related
 - [[JLC DFM]]
 - [[Custom design rules]]
 - [[Continuous integration]]
+- [[ECSS-Q-ST-70-61C High reliability assembly]]
+- [[GSFC-STD-8001 QA requirements for PCBs]]

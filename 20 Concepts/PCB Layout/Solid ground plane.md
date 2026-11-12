@@ -59,9 +59,18 @@ Routing on the plane layer, splitting it into [[Copper islands|islands]], or lea
 - [[ECSS-Q-ST-70-12C Design rules for PCBs]]
 - [[NASA-HDBK-4001A Electrical grounding architecture]]
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[ECSS-Q-ST-70-12C Design rules for PCBs#Hatched copper planes (7.6a)]]
+
+![[TI SCAA082A High speed layout guidelines#Do not split ground planes or route over a gap]]
+
 ## Related
 - [[Return current path]]
 - [[Plane splits]]
 - [[Stackup]]
 - [[Analog and digital zoning]]
 - [[GND stitching vias]]
+- [[ECSS-Q-ST-70-12C Design rules for PCBs]]
+- [[TI SCAA082A High speed layout guidelines]]

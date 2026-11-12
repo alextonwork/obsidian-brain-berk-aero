@@ -41,7 +41,13 @@ boards:
 ## Alternatives we did not choose
 - [[Thermal relief everywhere]]
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[ECSS-Q-ST-70-12C Design rules for PCBs#Track width into a through-hole pad (14.3.5a)]]
+
 ## Related
 - [[Starved thermal relief]]
 - [[Copper pour]]
 - [[Hand soldering]]
+- [[ECSS-Q-ST-70-12C Design rules for PCBs]]

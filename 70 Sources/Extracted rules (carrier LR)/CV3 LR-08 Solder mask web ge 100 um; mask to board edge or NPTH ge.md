@@ -24,3 +24,11 @@ boards:
 | Reason | Lifted mask |
 | Applies here | Board setup |
 | Verification | [[DRC]] / fab check |
+
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[ECSS-Q-ST-70-12C Design rules for PCBs#Solder mask web and tented vias (7.8.2.2)]]
+
+## Related
+- [[ECSS-Q-ST-70-12C Design rules for PCBs]]

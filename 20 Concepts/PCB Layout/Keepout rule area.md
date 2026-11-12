@@ -34,6 +34,12 @@ boards:
 
     - **But why?** Residual: 2 vias at the [[IMU|BMI088]] east edge stay outside it ([[B1 FND-025 BMI088 (U2) had a via at the package centre, a MISO track|B1 FND-025]]).
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[ECSS-Q-ST-70-12C Design rules for PCBs#No tracks under components on outer layers (req 1200394)]]
+
 ## Related
 - [[MEMS package stress]]
 - [[B1 DEC-007 No copper, vias or mask on F.Cu under the BMI088 and BMP581]]
+- [[ECSS-Q-ST-70-12C Design rules for PCBs]]

@@ -27,3 +27,11 @@ boards:
 | Evidence | audit/REWORK_2026-11-07.md, rework/scripts/measure.py |
 | Evidence status | analysis-supported (geometry measured) |
 | Human acceptance | PENDING bro |
+
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[TI SLVA773 Five steps to a good boost layout#Step 1 output capacitor first]]
+
+## Related
+- [[TI SLVA773 Five steps to a good boost layout]]

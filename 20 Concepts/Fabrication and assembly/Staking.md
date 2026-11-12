@@ -42,6 +42,15 @@ Board 1: stake [[Arming plug|XT30]] pigtails, screw terminals, L1/L_BOOST1; plan
 - [[ECSS-Q-ST-70-61C High reliability assembly]]
 - [[NASA SpaceCube life cycle analysis (physics of failure)]]
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[ECSS-Q-ST-70-61C High reliability assembly#Parts over 5 g must be supported]]
+
+![[NASA SpaceCube life cycle analysis (physics of failure)#Conclusion]]
+
 ## Related
 - [[Solder joint fatigue]]
 - [[Hand soldering]]
+- [[ECSS-Q-ST-70-61C High reliability assembly]]
+- [[NASA SpaceCube life cycle analysis (physics of failure)]]

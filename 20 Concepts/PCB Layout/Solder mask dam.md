@@ -34,6 +34,12 @@ boards:
 
     - **But why?** Moving 15 vias in CHG-006 made room for dams.
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[ECSS-Q-ST-70-12C Design rules for PCBs#Solder mask web and tented vias (7.8.2.2)]]
+
 ## Related
 - [[Solder mask]]
 - [[Same-net via to pad spacing]]
+- [[ECSS-Q-ST-70-12C Design rules for PCBs]]

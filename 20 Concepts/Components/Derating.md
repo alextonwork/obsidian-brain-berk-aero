@@ -48,7 +48,13 @@ All boards. [[LC1]] also derates the [[Ferrite bead|ferrite beads]] (FB1/FB2 12 
 - [[NASA-STD-8739.10 EEE parts assurance]]
 - [[NASA EEE-INST-002 parts selection and derating]]
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[NASA-STD-8739.10 EEE parts assurance#Derating must be specified and analysed (5.3.1)]]
+
 ## Related
 - [[MLCC DC bias derating]]
 - [[Pulse power rating]]
 - [[Junction temperature]]
+- [[NASA-STD-8739.10 EEE parts assurance]]

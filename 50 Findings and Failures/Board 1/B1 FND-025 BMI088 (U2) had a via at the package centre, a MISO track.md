@@ -27,3 +27,11 @@ boards:
 | Evidence | rework/scripts/chg008b_sensor_nogo.py; CI run 42859662525 |
 | Evidence status | executed: [[DRC]] 0 errors, 0 unconnected |
 | Human acceptance | PENDING bro (accept 2 residual edge vias) |
+
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[ECSS-Q-ST-70-12C Design rules for PCBs#No tracks under components on outer layers (req 1200394)]]
+
+## Related
+- [[ECSS-Q-ST-70-12C Design rules for PCBs]]

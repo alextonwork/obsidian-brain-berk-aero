@@ -26,3 +26,11 @@ boards:
 | Evidence | schematic |
 | Evidence status | design change |
 | Human acceptance | PENDING bro ([[CV3 DEC-04 Load-cell shield gets its own net (SHIELD) on J8.5. Jumper\|DEC-04]]) |
+
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[NASA-HDBK-4001A Electrical grounding architecture#Signal returns isolated from shields (5.2.3)]]
+
+## Related
+- [[NASA-HDBK-4001A Electrical grounding architecture]]

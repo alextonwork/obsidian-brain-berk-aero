@@ -24,3 +24,11 @@ boards:
 | Reason | [[Slivers]] and peelables |
 | Applies here | [[Copper pour\|Zone]] min width |
 | Verification | [[DRC]] (zone min width 0.2) |
+
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[ECSS-Q-ST-70-12C Design rules for PCBs#No slivers under 0.1 mm (7.7a)]]
+
+## Related
+- [[ECSS-Q-ST-70-12C Design rules for PCBs]]

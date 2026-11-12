@@ -23,3 +23,11 @@ boards:
 | Why | Keeps fire current out of other boards' grounds ([[VTVL avionics system\|VTVL]] thread, PYRO-006) |
 | Sources | [[NASA-HDBK-4001A Electrical grounding architecture\|SRC-008]] |
 | Status | PROPOSED |
+
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[NASA-HDBK-4001A Electrical grounding architecture#Interface isolation of at least 1 MOhm (5.3)]]
+
+## Related
+- [[NASA-HDBK-4001A Electrical grounding architecture]]

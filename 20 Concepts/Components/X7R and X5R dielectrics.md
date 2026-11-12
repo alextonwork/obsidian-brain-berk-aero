@@ -37,7 +37,13 @@ boards:
 
     - **But why?** [[LC1]]'s small 100n/10n/47n parts are 50 V X7R: cheap, and the bias loss is negligible at 3.3-8.4 V.
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[Teverovsky Cracking problems in low-voltage chip ceramic capacitors#Larger chips crack more (1210 rule of thumb)]]
+
 ## Related
 - [[MLCC]]
 - [[MLCC DC bias derating]]
 - [[C0G dielectric]]
+- [[Teverovsky Cracking problems in low-voltage chip ceramic capacitors]]

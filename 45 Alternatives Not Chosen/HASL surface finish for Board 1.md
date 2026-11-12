@@ -25,7 +25,13 @@ Through-hole and coarse SMD boards like [[Carrier v3|the carrier]].
 ## Sources
 - [[Sood Building reliable PCBs lessons learned]]
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[Sood Building reliable PCBs lessons learned#Black pad in ENIG]]
+
 ## Related
 - [[Surface finish]]
 - [[HASL]]
 - [[ENIG]]
+- [[Sood Building reliable PCBs lessons learned]]

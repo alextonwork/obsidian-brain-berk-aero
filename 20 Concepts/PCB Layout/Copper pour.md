@@ -38,8 +38,14 @@ boards:
 
     - **But why?** Pours must be refilled after edits, or [[Gerber files|Gerbers]] carry stale copper — [[Release package|release.py]] refills on a temp copy.
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[ECSS-Q-ST-70-12C Design rules for PCBs#No slivers under 0.1 mm (7.7a)]]
+
 ## Related
 - [[Solid ground plane]]
 - [[Thermal relief]]
 - [[Copper islands]]
 - [[Hatched copper pours]]
+- [[ECSS-Q-ST-70-12C Design rules for PCBs]]

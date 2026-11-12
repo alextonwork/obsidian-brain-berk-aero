@@ -34,6 +34,12 @@ boards:
 
     - **But why?** Domes cause problems on fine-pitch [[Package types|LGA]]/QFN.
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[NASA The art of metal whisker appreciation#Pb in Sn is a mitigation, not an elimination]]
+
 ## Related
 - [[Surface finish]]
 - [[ENIG]]
+- [[NASA The art of metal whisker appreciation]]

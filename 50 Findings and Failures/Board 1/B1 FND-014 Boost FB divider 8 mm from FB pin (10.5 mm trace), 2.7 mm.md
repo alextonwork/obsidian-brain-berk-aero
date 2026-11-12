@@ -27,3 +27,11 @@ boards:
 | Evidence | DOCS_REVIEW |
 | Evidence status | OPEN |
 | Human acceptance | accepted by bro 2026-11-08 (leave as is; bench ripple check) |
+
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[TI SLVA773 Five steps to a good boost layout#Step 2 inductor and switch node]]
+
+## Related
+- [[TI SLVA773 Five steps to a good boost layout]]

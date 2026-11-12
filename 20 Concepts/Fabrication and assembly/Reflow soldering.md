@@ -41,7 +41,13 @@ Board 1 FND-022 assembly rules.
 - [[Teverovsky Cracking problems in low-voltage chip ceramic capacitors]]
 - [[ECSS-Q-ST-70-61C High reliability assembly]]
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[ECSS-Q-ST-70-61C High reliability assembly#Lead-free soldering is out of scope]]
+
 ## Related
 - [[Hand soldering]]
 - [[MLCC cracking]]
 - [[Solder paste stencil]]
+- [[ECSS-Q-ST-70-61C High reliability assembly]]

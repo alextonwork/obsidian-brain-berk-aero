@@ -36,6 +36,12 @@ boards:
 ## Sources
 - [[Sood Building reliable PCBs lessons learned]]
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[Sood Building reliable PCBs lessons learned#Black pad in ENIG]]
+
 ## Related
 - [[ENIG]]
 - [[Surface finish]]
+- [[Sood Building reliable PCBs lessons learned]]

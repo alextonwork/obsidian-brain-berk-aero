@@ -34,6 +34,12 @@ boards:
 
     - **But why?** Ground use does not have vacuum, so [[Carrier v3|the carrier]] stays solid ([[CV3 DEV-02 ECSS 70-12C large pours hatched deviation|CV3 DEV-02]]).
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[ECSS-Q-ST-70-12C Design rules for PCBs#Hatched copper planes (7.6a)]]
+
 ## Related
 - [[Copper pour]]
 - [[Solid ground plane]]
+- [[ECSS-Q-ST-70-12C Design rules for PCBs]]

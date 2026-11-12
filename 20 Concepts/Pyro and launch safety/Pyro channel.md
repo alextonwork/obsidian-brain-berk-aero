@@ -57,6 +57,11 @@ Board 1 pyro block x 35-68, y 70-97; return through In1 under the block only, â‰
 - [[AOS AO3400A datasheet]]
 - [[NASA LaRC pyro firing circuit design]]
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[NASA-HDBK-4001A Electrical grounding architecture#Pyrotechnic subsystem interfaces (5.2.6)]]
+
 ## Figures
 ![[board1_pyro_before.png]]
 ![[board1_pyro_after.png]]
@@ -69,3 +74,4 @@ Board 1 pyro block x 35-68, y 70-97; return through In1 under the block only, â‰
 - [[Dummy load]]
 - [[Biot-Savart law]]
 - [[MOSFET]]
+- [[NASA-HDBK-4001A Electrical grounding architecture]]

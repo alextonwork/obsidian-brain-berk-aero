@@ -43,7 +43,17 @@ boards:
 - [[TI SNOAA47 PCB thermal resistance in temperature sensing]]
 - [[JPL PD-ED-1226 Thermal design practices]]
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[TI SNOA967A Temperature sensor PCB guidelines#Ground planes carry heat to the sensor (2.1)]]
+
+![[TI SNOA967A Temperature sensor PCB guidelines#Place the sensor away from heat sources (2.2)]]
+
+![[TI SNOA967A Temperature sensor PCB guidelines#Isolation island cut-out (2.3)]]
+
 ## Related
 - [[Barometer]]
 - [[Cold-junction compensation]]
 - [[Thermal resistance]]
+- [[TI SNOA967A Temperature sensor PCB guidelines]]

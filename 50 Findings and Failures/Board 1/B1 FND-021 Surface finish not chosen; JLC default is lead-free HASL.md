@@ -27,3 +27,11 @@ boards:
 | Evidence | - |
 | Evidence status | not executed (order setting) |
 | Human acceptance | decided by bro 2026-11-08: ENIG |
+
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[Sood Building reliable PCBs lessons learned#Black pad in ENIG]]
+
+## Related
+- [[Sood Building reliable PCBs lessons learned]]

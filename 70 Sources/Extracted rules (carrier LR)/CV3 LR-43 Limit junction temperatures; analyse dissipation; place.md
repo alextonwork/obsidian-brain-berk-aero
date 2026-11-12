@@ -23,3 +23,11 @@ boards:
 | Rule (as written) | Limit junction temperatures; analyse dissipation; place heat sources sensibly |
 | Applies here | U1 [[LP2985]] (VBAT 8.4 V → 5 V) |
 | Verification | `03_analysis/derating.md` |
+
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[JPL PD-ED-1226 Thermal design practices#Limit junction temperature]]
+
+## Related
+- [[JPL PD-ED-1226 Thermal design practices]]

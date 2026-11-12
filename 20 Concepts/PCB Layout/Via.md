@@ -39,6 +39,11 @@ boards:
 ## How we used it
 [[Board 1]]: 0.6/0.3 standard plus 0.45/0.2 GND vias at tight IC pins (both JLC standard). [[Carrier v3]]: 0.9/0.3 to meet ECSS hole + 0.6 ([[CV3 DEC-10 Pads and vias sized to ECSS minimums 1.0 mm-hole pads|CV3 DEC-10]]). [[LC1]] FIRE netclass 1.0/0.5.
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[ECSS-Q-ST-70-12C Design rules for PCBs#Pad size for vias (7.5.3f)]]
+
 ## Related
 - [[Annular ring]]
 - [[Via in pad]]
@@ -46,3 +51,4 @@ boards:
 - [[Teardrop]]
 - [[Via inductance]]
 - [[Vias per amp]]
+- [[ECSS-Q-ST-70-12C Design rules for PCBs]]

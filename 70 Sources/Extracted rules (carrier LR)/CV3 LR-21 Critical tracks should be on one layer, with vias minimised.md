@@ -23,3 +23,11 @@ boards:
 | Rule (as written) | [[Critical analog track\|Critical tracks]] should be on one layer, with [[Via\|vias]] minimised |
 | Applies here | LC_SIG±, AVDD_SEL |
 | Verification | `checks.py` M1 (layer count, vias) |
+
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[ECSS-Q-ST-70-12C Design rules for PCBs#Highly critical signals (13.13.2.3)]]
+
+## Related
+- [[ECSS-Q-ST-70-12C Design rules for PCBs]]

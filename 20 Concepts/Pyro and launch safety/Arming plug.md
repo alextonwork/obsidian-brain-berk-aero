@@ -42,8 +42,14 @@ Board 1 XT30 arm pigtail; [[LC1]] uses a key switch and ABORT in series instead 
 - [[NFPA 1127 Code for High Power Rocketry]]
 - [[NAR safety codes]]
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[NASA-HDBK-4001A Electrical grounding architecture#Pyrotechnic subsystem interfaces (5.2.6)]]
+
 ## Related
 - [[Pyro channel]]
 - [[Dead bus fire path]]
 - [[Key switch and ABORT]]
 - [[Shorting plug]]
+- [[NASA-HDBK-4001A Electrical grounding architecture]]

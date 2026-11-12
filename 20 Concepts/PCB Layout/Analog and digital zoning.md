@@ -44,7 +44,15 @@ Carrier v3: [[Teensy 4.1|Teensy]] and digital left (x 50-118), analog right (x 1
 - [[ECSS-Q-ST-70-12C Design rules for PCBs]]
 - [[TI SCAA082A High speed layout guidelines]]
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[ECSS-Q-ST-70-12C Design rules for PCBs#Zone management (13.12.2a)]]
+
+![[ECSS-Q-ST-70-12C Design rules for PCBs#Mixed analog and digital boards (13.14)]]
+
 ## Related
 - [[Solid ground plane]]
 - [[Placement by noise and function]]
 - [[CV3 LR-22 Separate analog and digital zones; digital signals should]]
+- [[ECSS-Q-ST-70-12C Design rules for PCBs]]

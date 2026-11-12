@@ -42,7 +42,13 @@ U4; pyro resistor moved from 7.0 mm to 32.7 mm away ([[B1 FND-005 Pyro limiter 7
 ## Sources
 - [[Bosch BMP581 datasheet]]
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[TI SNOA967A Temperature sensor PCB guidelines#Place the sensor away from heat sources (2.2)]]
+
 ## Related
 - [[MEMS package stress]]
 - [[Sensor self-heating]]
 - [[I2C]]
+- [[TI SNOA967A Temperature sensor PCB guidelines]]

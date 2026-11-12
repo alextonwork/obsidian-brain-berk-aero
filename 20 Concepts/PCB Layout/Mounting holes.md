@@ -35,7 +35,13 @@ boards:
 
     - **But why?** Carrier H3 is plated on purpose: it bonds the shield to the tray (CHASSIS) ([[CV3 DEC-04 Load-cell shield gets its own net (SHIELD) on J8.5. Jumper|CV3 DEC-04]]).
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[ECSS-Q-ST-70-12C Design rules for PCBs#Edge and hole distances (Table 14-1)]]
+
 ## Related
 - [[Edge clearance]]
 - [[Chassis bond]]
 - [[MLCC cracking]]
+- [[ECSS-Q-ST-70-12C Design rules for PCBs]]

@@ -22,3 +22,11 @@ boards:
 | Why (source) | NASA-HDBK-4001A s5.2.8 (shields are not signal returns), [[CV3 LR-25 Signal returns should be isolated from harness shields by\|LR-25]]/26. v2 tied the shield straight to GND ([[CV3 FND-04 Load-cell shield (5th wire) is tied to signal GND at J8.5\|FND-04]]) |
 | Alternatives considered | Shield fixed to GND (v2); shield floating |
 | Status | PROPOSED. Bro to pick the default jumper position after a noise check ([[CV3 THR-003 Zero-load noise on the PCB is no worse than on the\|THR-003]]) |
+
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[NASA-HDBK-4001A Electrical grounding architecture#Pigtail shield terminations]]
+
+## Related
+- [[NASA-HDBK-4001A Electrical grounding architecture]]

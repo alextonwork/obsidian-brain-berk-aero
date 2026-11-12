@@ -33,5 +33,11 @@ boards:
 
     - **But why?** So calibrate with the board installed and loads running.
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[NASA-HDBK-4001A Electrical grounding architecture#DC ground currents upset magnetometers]]
+
 ## Related
 - [[Magnetometer]]
+- [[NASA-HDBK-4001A Electrical grounding architecture]]

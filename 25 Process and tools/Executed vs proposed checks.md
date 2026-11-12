@@ -35,6 +35,12 @@ boards:
 
     - **But why?** The CLAUDE.md rules require it.
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[GSFC-STD-7000B GEVS#Tailoring the verification plan]]
+
 ## Related
 - [[PCB evidence workflow]]
 - [[Continuous integration]]
+- [[GSFC-STD-7000B GEVS]]

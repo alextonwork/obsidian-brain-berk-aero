@@ -33,3 +33,11 @@ boards:
 - **Executed (r34):** every capacitor value now reads `<C> <V> <dielectric>` (for example `22u 16V X5R`). The rule is coded in `generator/cap_rating.py` and the generator applies it. The schematic Value fields were edited in place to keep symbol UUIDs, so the PCB links stay intact. Netlist vs PCB: 0 value differences, 0 net differences.
 - **Extra rails beyond the table:** CHG_PMID 25 V (follows VBUS; TI's EVM uses 25 V); REGN, BTST, boost VCC/BOOT/SS/COMP and MAG_CAP 16 V; all pyro sense caps 25 V (they sit on nets that can see the 13 V rail if a part fails).
 - **Invalidates:** [[BOM]] only. No re-route.
+
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[NASA-STD-8739.10 EEE parts assurance#Derating must be specified and analysed (5.3.1)]]
+
+## Related
+- [[NASA-STD-8739.10 EEE parts assurance]]

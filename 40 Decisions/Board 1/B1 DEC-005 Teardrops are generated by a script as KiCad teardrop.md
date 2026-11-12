@@ -23,3 +23,11 @@ boards:
 | Sources | [[ECSS-Q-ST-70-12C Design rules for PCBs\|SRC-006]] |
 | Requirements | — |
 | Status | Done at bro's request (2026-11-08). |
+
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[ECSS-Q-ST-70-12C Design rules for PCBs#Teardrops on pads]]
+
+## Related
+- [[ECSS-Q-ST-70-12C Design rules for PCBs]]

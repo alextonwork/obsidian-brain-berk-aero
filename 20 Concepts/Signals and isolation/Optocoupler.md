@@ -55,6 +55,11 @@ SYNC link: $I_F = (3.3-1.2)/1\,\text{k}\Omega = 2.1$ mA. At $CTR_{min} = 50\%$: 
 - [[Sharp PC817 datasheet]]
 - [[Box and Board 1 integration review]]
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[NASA-HDBK-4001A Electrical grounding architecture#Interface isolation of at least 1 MOhm (5.3)]]
+
 ## Figures
 ![[plot_opto_ctr.png]]
 
@@ -62,3 +67,4 @@ SYNC link: $I_F = (3.3-1.2)/1\,\text{k}\Omega = 2.1$ mA. At $CTR_{min} = 50\%$: 
 - [[Galvanic isolation]]
 - [[SYNC link Board 1 to box]]
 - [[Pull-up resistor]]
+- [[NASA-HDBK-4001A Electrical grounding architecture]]

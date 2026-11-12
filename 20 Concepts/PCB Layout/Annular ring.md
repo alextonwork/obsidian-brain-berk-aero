@@ -42,6 +42,14 @@ $$AR = \frac{D_{pad}-D_{hole}}{2}$$ [[Carrier v2]] via 0.6/0.3 → 0.15 mm ring;
 - [[ECSS-Q-ST-70-12C Design rules for PCBs]]
 - [[Sood Building reliable PCBs lessons learned]]
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[ECSS-Q-ST-70-12C Design rules for PCBs#Pad size for component holes (7.5.3d)]]
+
+![[ECSS-Q-ST-70-12C Design rules for PCBs#Pad size for vias (7.5.3f)]]
+
 ## Related
 - [[Via]]
 - [[Pad size]]
+- [[ECSS-Q-ST-70-12C Design rules for PCBs]]

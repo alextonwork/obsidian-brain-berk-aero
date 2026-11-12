@@ -46,6 +46,12 @@ Bad crimps or unshielded runs past the pyro leads cause dropped datagrams; the d
 - [[PJRC Teensy 4.1 pinout cards]]
 - [[WIZnet WIZ850io docs]]
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[NASA-HDBK-4001A Electrical grounding architecture#Interface isolation of at least 1 MOhm (5.3)]]
+
 ## Related
 - [[LC1 UDP link]]
 - [[Static IP addressing]]
+- [[NASA-HDBK-4001A Electrical grounding architecture]]

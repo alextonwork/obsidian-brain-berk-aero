@@ -38,7 +38,13 @@ boards:
 ## Sources
 - [[KEMET C0G MLCC catalog]]
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[Teverovsky Cracking problems in low-voltage chip ceramic capacitors#Larger chips crack more (1210 rule of thumb)]]
+
 ## Related
 - [[MLCC]]
 - [[Fire window one-shot]]
 - [[X7R and X5R dielectrics]]
+- [[Teverovsky Cracking problems in low-voltage chip ceramic capacitors]]

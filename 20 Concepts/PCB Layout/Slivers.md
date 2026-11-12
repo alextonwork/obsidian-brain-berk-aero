@@ -33,7 +33,13 @@ boards:
 
     - **But why?** So minimum widths are set in the board rules.
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[ECSS-Q-ST-70-12C Design rules for PCBs#No slivers under 0.1 mm (7.7a)]]
+
 ## Related
 - [[Copper islands]]
 - [[Solder mask]]
 - [[CV3 LR-07 Copper and dielectric features ge 0.1 mm]]
+- [[ECSS-Q-ST-70-12C Design rules for PCBs]]

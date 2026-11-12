@@ -37,6 +37,11 @@ boards:
 
     - **But why?** Where a rule is cheap (teardrops, [[Tented via|tented vias]] decisions, [[MLCC]] size limits) the project adopts it anyway.
 
+## From the library
+The exact text this note relies on, quoted from the PDF (click the page link to open it there).
+
+![[GSFC-STD-8001 QA requirements for PCBs#IPC-2221 Class 3 design (5.1.1)]]
+
 ## Related
 - [[JLC capabilities]]
 - [[GSFC-STD-8001 QA requirements for PCBs]]
