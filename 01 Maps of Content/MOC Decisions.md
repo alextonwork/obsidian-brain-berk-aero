@@ -11,7 +11,7 @@ cssclasses:
 > [!tip] Every decisions record, generated from the evidence files in the three repos.
 
 ## Board 1
-9 records.
+11 records.
 
 - [[B1 DEC-001 The pyro limiter is 2x Bourns CRM2512-JW-4R7ELF in parallel]]
 - [[B1 DEC-002 CAN transceiver is TJA1051T3 instead of TCAN1042V]]
@@ -22,6 +22,8 @@ cssclasses:
 - [[B1 DEC-007 No copper, vias or mask on F.Cu under the BMI088 and BMP581]]
 - [[B1 DEC-008 Magnetometer stays where it is; its DC error from board]]
 - [[B1 DEC-009 Wire strain-relief holes at the pyro battery and arm pads]]
+- [[B1 DEC-010 Order REV-B r37 now as a bench, firmware and static-test]]
+- [[B1 DEC-011 L_BOOST1 and L1 buy Coilcraft XGL4020-102MEC instead of]]
 
 ## Carrier v3
 16 records.

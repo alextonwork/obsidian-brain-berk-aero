@@ -100,7 +100,7 @@ P('STM32G071RB', 'ST Cortex-M0+ microcontroller, 64 MHz, 128 KB flash, 12-bit AD
 P('XAL4020-102', 'Coilcraft 1.0 µH shielded power inductor, Isat 8.7 A (30 % drop).',
   '- Board 1 boost inductor L_BOOST1 for the TPS61088.',
   'Low DCR and soft saturation in a 4 mm package.',
-  '- 8.7 A Isat > 6.7 A worst-case peak, but below the IC\'s 9.4-10.5 A limit, so in an output short it saturates ([[Inductor saturation]]).\n- Stake it: heavy part.',
+  '- 8.7 A Isat > 6.7 A worst-case peak, but below the IC\'s 9.4-10.5 A limit, so in an output short it saturates ([[Inductor saturation]]).\n- Stake it: heavy part.\n- Out of stock at Coilcraft Direct (2026-11-12): the r37 order buys Coilcraft XGL4020-102MEC instead, same footprint, 1 uH, lower DCR ([[B1 DEC-011 L_BOOST1 and L1 buy Coilcraft XGL4020-102MEC instead of|DEC-011]]).',
   [B1], [], ['Inductor saturation', 'Boost converter', 'Staking'], ['L_BOOST1', 'boost inductor'])
 
 P('RFM96W', 'HopeRF 433 MHz LoRa transceiver module (Semtech SX1276), on an Adafruit-style breakout.',
@@ -108,3 +108,10 @@ P('RFM96W', 'HopeRF 433 MHz LoRa transceiver module (Semtech SX1276), on an Adaf
   'Long range at low power; fits ham-band operation.',
   '- Row spacing 25.4 mm (fixed from 26.67 mm).\n- VIN from 3V3_D, so its regulator is in dropout.\n- Antenna outside the case; check the box zero does not move while it transmits.',
   [B1], [], ['LoRa radio link', 'SPI'], [])
+
+
+# nightly 2026-11-13: commentary on new Board 1 records (airframe input, r37 buy substitutions)
+from records import EXTRA as _EX
+_EX[('B1','DEC-010')] = "Board 1 r37 is a bench and static-test board: at 74 mm wide it cannot go in the 2 in prototype tube. The airframe consequences (RF through aluminium, tube width) are in FND-032; the tube-sized outline stays open under SYS-003."
+_EX[('B1','FND-032')] = "An aluminium tube is a Faraday cage for 1575 MHz GPS and the 433 MHz LoRa link, so both antennas must sit outside the metal or behind an RF window. Both are already off-board connectors ([[GPS antenna feed]], [[LoRa radio link]]), so this is a mechanical/harness item, not a PCB change."
+_EX[('B1','DEC-011')] = "A stock-driven buy substitution, not a design change: XGL4020-102MEC has the same 4 x 4 mm footprint and 1 uH value as [[XAL4020-102]], with lower DCR. Re-check the saturation margin against the boost peak current ([[Inductor saturation]]) when the parts arrive."

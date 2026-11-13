@@ -11,7 +11,7 @@ cssclasses:
 > [!tip] Every findings and failures record, generated from the evidence files in the three repos.
 
 ## Board 1
-31 records.
+32 records.
 
 - [[B1 FND-001 Boost output caps about 9 mm from VOUT; power traces]]
 - [[B1 FND-002 5V_SYS ran about 107 mm on thin traces to the ports]]
@@ -44,6 +44,7 @@ cssclasses:
 - [[B1 FND-029 Board had no board-level silkscreen text no battery or pyro]]
 - [[B1 FND-030 Three use notes that were not written down (1) do not plug]]
 - [[B1 FND-031 JLC DFM report on r36 (bro upload 2026-11-10 1239) Danger]]
+- [[B1 FND-032 Airframe input received 2026-11-12 (mech eng numbers via]]
 
 ## Carrier v3
 16 records.
