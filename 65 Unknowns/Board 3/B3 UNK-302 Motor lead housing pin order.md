@@ -14,7 +14,7 @@ boards:
 # B3 UNK-302 Motor lead housing pin order
 
 **Board:** [[Board 3 gimbal board]]  
-**Record:** `UNK-302` in [00_requirements/assumptions_and_unknowns.csv](https://github.com/alextonwork/avionics-board/blob/main/board3/evidence/00_requirements/assumptions_and_unknowns.csv)
+**Record:** `UNK-302` in [00_requirements/assumptions_and_unknowns.csv](https://github.com/alextonwork/avionics-board/blob/claude/project-thread-ixy8w2/board3/evidence/00_requirements/assumptions_and_unknowns.csv)
 
 | Field | Value |
 |---|---|

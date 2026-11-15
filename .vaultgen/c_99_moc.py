@@ -143,6 +143,7 @@ graph LR
   VTVL[VTVL avionics system] --> B1[Board 1]
   VTVL --> B2[Board 2 perception board]
   VTVL --> B3[Board 3 gimbal board]
+  B3 -- superseded by --> B3B[Board 3 rev B servo board]
   LCP[LC paper design] --> LC1[LC1]
   B1 -- SYNC opto --> CV3
   LC1 -- UDP over Ethernet --> BOX

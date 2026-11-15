@@ -14,7 +14,7 @@ boards:
 # B3 DEC-305 4-layer JLC04161H-7628 (same as Board 1) In1 solid GND with
 
 **Board:** [[Board 3 gimbal board]]  
-**Record:** `DEC-305` in [02_design/design_decisions.md](https://github.com/alextonwork/avionics-board/blob/main/board3/evidence/02_design/design_decisions.md)
+**Record:** `DEC-305` in [02_design/design_decisions.md](https://github.com/alextonwork/avionics-board/blob/claude/project-thread-ixy8w2/board3/evidence/02_design/design_decisions.md)
 
 | Field | Value |
 |---|---|

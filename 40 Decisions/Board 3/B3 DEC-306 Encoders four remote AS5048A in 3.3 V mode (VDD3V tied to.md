@@ -14,7 +14,7 @@ boards:
 # B3 DEC-306 Encoders four remote AS5048A in 3.3 V mode (VDD3V tied to
 
 **Board:** [[Board 3 gimbal board]]  
-**Record:** `DEC-306` in [02_design/design_decisions.md](https://github.com/alextonwork/avionics-board/blob/main/board3/evidence/02_design/design_decisions.md)
+**Record:** `DEC-306` in [02_design/design_decisions.md](https://github.com/alextonwork/avionics-board/blob/claude/project-thread-ixy8w2/board3/evidence/02_design/design_decisions.md)
 
 | Field | Value |
 |---|---|

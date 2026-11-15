@@ -14,7 +14,7 @@ boards:
 # B3 B3-001 Drive four 2-phase steppers (GW12T-10BY, 39 ohm, 128 mA)
 
 **Board:** [[Board 3 gimbal board]]  
-**Record:** `B3-001` in [00_requirements/requirements.csv](https://github.com/alextonwork/avionics-board/blob/main/board3/evidence/00_requirements/requirements.csv)
+**Record:** `B3-001` in [00_requirements/requirements.csv](https://github.com/alextonwork/avionics-board/blob/claude/project-thread-ixy8w2/board3/evidence/00_requirements/requirements.csv)
 
 | Field | Value |
 |---|---|

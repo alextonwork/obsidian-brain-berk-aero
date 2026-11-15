@@ -14,7 +14,7 @@ boards:
 # B3 FND-302 STM32G431 pin functions taken from the KiCad symbol (ST
 
 **Board:** [[Board 3 gimbal board]]  
-**Record:** `FND-302` in [04_reviews/findings_and_waivers.csv](https://github.com/alextonwork/avionics-board/blob/main/board3/evidence/04_reviews/findings_and_waivers.csv)
+**Record:** `FND-302` in [04_reviews/findings_and_waivers.csv](https://github.com/alextonwork/avionics-board/blob/claude/project-thread-ixy8w2/board3/evidence/04_reviews/findings_and_waivers.csv)
 
 | Field | Value |
 |---|---|

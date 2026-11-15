@@ -14,7 +14,7 @@ boards:
 # B3 VER-B3-003 check of B3-003 CAN
 
 **Board:** [[Board 3 gimbal board]]  
-**Record:** `VER-[[B3 B3-003 Join the VTVL CAN-FD bus at 1 Mbits as a bus end (120 ohm|B3-003]]` in [05_verification/verification_matrix.csv](https://github.com/alextonwork/avionics-board/blob/main/board3/evidence/05_verification/verification_matrix.csv)
+**Record:** `VER-[[B3 B3-003 Join the VTVL CAN-FD bus at 1 Mbits as a bus end (120 ohm|B3-003]]` in [05_verification/verification_matrix.csv](https://github.com/alextonwork/avionics-board/blob/claude/project-thread-ixy8w2/board3/evidence/05_verification/verification_matrix.csv)
 
 | Field | Value |
 |---|---|

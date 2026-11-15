@@ -27,7 +27,7 @@ cssclasses:
 - [[B1 VER-SENS-001 check of SENS-001 sensor set]]
 
 ## Carrier v3
-14 records.
+15 records.
 
 - [[CV3 VER-01 v3 netlist covers every v2 function (netlist diff)]]
 - [[CV3 VER-02 Outline 150 x 100, 4 corner holes, keepouts LR-03LR-04]]
@@ -43,9 +43,10 @@ cssclasses:
 - [[CV3 VER-12 Every test point probes the right rail (meter, power on)]]
 - [[CV3 VER-13 Continuity J8.5 to J20.2; J20.3 to H3 barrel; J20.1 to GND]]
 - [[CV3 VER-14 Fit check in the case with the printed layout; staking]]
+- [[CV3 VER-15 Stand watch the thrust zero at 1 kSPS while the igniter]]
 
 ## LC1
-11 records.
+13 records.
 
 - [[LC1 VER-LC1-003 check of LC1-003 Count timer floor]]
 - [[LC1 VER-LC1-004 check of LC1-004 Fire window]]
@@ -58,6 +59,8 @@ cssclasses:
 - [[LC1 VER-LC1-014 check of LC1-014 DRCERC KiCad 10.0.8]]
 - [[LC1 VER-LC1-014-2 check of LC1-014 JLC capability precheck]]
 - [[LC1 VER-LC1-020 check of LC1-020 Netlist parity]]
+- [[LC1 VER-LC1-021 check of LC1-021 Switching transients at the pad (FND-043)]]
+- [[LC1 VER-LC1-022 check of LC1-022 Fire current at low pack (FND-042)]]
 
 ## Board 2 perception board
 13 records.
@@ -87,3 +90,19 @@ cssclasses:
 - [[B3 VER-B3-006 check of B3-006 Unpowered board]]
 - [[B3 VER-B3-010 check of B3-010 DRCERC KiCad 10.0.8]]
 - [[B3 VER-B3-010-2 check of B3-010 JLC capability precheck]]
+
+## Board 3 rev B servo board
+12 records.
+
+- [[B3B VER-B3B-001 check of B3B-001 Netlist parity]]
+- [[B3B VER-B3B-003 check of B3B-003 Rail voltage and load]]
+- [[B3B VER-B3B-003-2 check of B3B-003 Buck temperature]]
+- [[B3B VER-B3B-004 check of B3B-004 Reverse battery]]
+- [[B3B VER-B3B-004-2 check of B3B-004 Q3 turn-on inrush (FND-B15)]]
+- [[B3B VER-B3B-005 check of B3B-005 Servo veto]]
+- [[B3B VER-B3B-006 check of B3B-006 ADC channels]]
+- [[B3B VER-B3B-007 check of B3B-007 Encoder link]]
+- [[B3B VER-B3B-008 check of B3B-008 CAN]]
+- [[B3B VER-B3B-009 check of B3B-009 5V_IN current]]
+- [[B3B VER-B3B-012 check of B3B-012 DRCERC KiCad 10.0.8]]
+- [[B3B VER-B3B-012-2 check of B3B-012 JLC capability precheck]]

@@ -14,7 +14,7 @@ boards:
 # B3 VER-B3-002 check of B3-002 Encoder link
 
 **Board:** [[Board 3 gimbal board]]  
-**Record:** `VER-[[B3 B3-002 Read four remote AS5048A absolute encoders over SPI on 305|B3-002]]` in [05_verification/verification_matrix.csv](https://github.com/alextonwork/avionics-board/blob/main/board3/evidence/05_verification/verification_matrix.csv)
+**Record:** `VER-[[B3 B3-002 Read four remote AS5048A absolute encoders over SPI on 305|B3-002]]` in [05_verification/verification_matrix.csv](https://github.com/alextonwork/avionics-board/blob/claude/project-thread-ixy8w2/board3/evidence/05_verification/verification_matrix.csv)
 
 | Field | Value |
 |---|---|

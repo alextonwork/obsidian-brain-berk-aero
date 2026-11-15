@@ -1,0 +1,25 @@
+---
+aliases:
+  - "B3B DEC-301"
+tags:
+  - decision
+  - b3b
+type: decision
+cssclasses:
+  - bk-decision
+boards:
+  - "[[Board 3 rev B servo board]]"
+---
+
+# B3B DEC-301 carried from rev A) Schematic and PCB generated from
+
+**Board:** [[Board 3 rev B servo board]]  
+**Record:** `DEC-301` in [02_design/design_decisions.md](https://github.com/alextonwork/avionics-board/blob/claude/project-thread-ixy8w2/board3b/evidence/02_design/design_decisions.md)
+
+| Field | Value |
+|---|---|
+| Date | 2026-11-14 |
+| Decision | (carried from rev A) Schematic and PCB generated from `board3b/gen/design.py` ([[Board generator pipeline\|netlist as code]]) with the rev A pipeline: gen_sch.py, gen_pcb.py, route.py with [[Freerouting]], `check_net.py` comparing the [[KiCad 7 versus KiCad 10\|KiCad]] netlist export with design.py |
+| Why | One reviewed source for every connection; regeneration cannot drift from it |
+| Sources | [[B3B SRC-001 VTVL Avionics Architecture & Interface Spec\|SRC-001]] ([[Board 3 gimbal board\|Board 3]] scope); [[B3B SRC-306 Board 1 generator J_PWR2, J_SIG2, LSW2 load switch\|SRC-306]] ([[Board 1]] interface) |
+| Status | ACCEPTED (2026-11-14, review thread, delegated by bro) |

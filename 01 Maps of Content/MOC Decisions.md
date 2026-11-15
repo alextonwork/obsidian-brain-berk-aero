@@ -11,7 +11,7 @@ cssclasses:
 > [!tip] Every decisions record, generated from the evidence files in the three repos.
 
 ## Board 1
-11 records.
+12 records.
 
 - [[B1 DEC-001 The pyro limiter is 2x Bourns CRM2512-JW-4R7ELF in parallel]]
 - [[B1 DEC-002 CAN transceiver is TJA1051T3 instead of TCAN1042V]]
@@ -24,9 +24,10 @@ cssclasses:
 - [[B1 DEC-009 Wire strain-relief holes at the pyro battery and arm pads]]
 - [[B1 DEC-010 Order REV-B r37 now as a bench, firmware and static-test]]
 - [[B1 DEC-011 L_BOOST1 and L1 buy Coilcraft XGL4020-102MEC instead of]]
+- [[B1 DEC-012 Stock-driven buy changes for the r37 order (stock]]
 
 ## Carrier v3
-16 records.
+17 records.
 
 - [[CV3 DEC-01 2-layer board. B.Cu is kept as a continuous GND plane]]
 - [[CV3 DEC-02 B.Cu is used only for short crossings (a hop via, a few mm]]
@@ -40,13 +41,14 @@ cssclasses:
 - [[CV3 DEC-10 Pads and vias sized to ECSS minimums 1.0 mm-hole pads]]
 - [[CV3 DEC-11 Zone fill thermal relief on through-hole pads only, solid]]
 - [[CV3 DEC-12 Stake (RTV dot) the Teensy and each module header row after]]
+- [[CV3 DEC-13 Fit C8 (10 nF 50 V C0G, 5 mm) across LC_SIG+- as the]]
 - [[CV3 DEV-01 ECSS 70-12C vias not tented unless agreed deviation]]
 - [[CV3 DEV-02 ECSS 70-12C large pours hatched deviation]]
 - [[CV3 DEV-03 GSFC-STD-8001A procurement QA (coupons, IPC-6012 Class 33A)]]
 - [[CV3 DEV-04 ECSS 70-12C 5 mm conveyor border deviation]]
 
 ## LC1
-32 records.
+33 records.
 
 - [[LC1 DEC-001 The KiCad schematic and PCB are generated from]]
 - [[LC1 DEC-002 High-side eFuse TPS259470L replaced by TPS26636PWP]]
@@ -80,6 +82,7 @@ cssclasses:
 - [[LC1 DEC-030 Q6 (HOT lamp) and Q7 (buzzer) are AO3400A instead of 2N7002]]
 - [[LC1 DEC-031 Berk Aero logo on F.SilkS 21 x 11.3 mm at (81.5, 85), the]]
 - [[LC1 DEC-032 J5 (KEY NO), J6 (ABORT NC) and J7 (PAD LEADS) rotated 180]]
+- [[LC1 DEC-033 Library review of bro's Launch Controller Files (16 files]]
 
 ## LC paper design
 73 records.
@@ -159,7 +162,7 @@ cssclasses:
 - [[LCP D9 POWER, ARMED, HOT and CHG lamps are hardware-driven; seven]]
 
 ## Board 2 perception board
-21 records.
+22 records.
 
 - [[B2 DEC-201 J1 = Molex Micro-Fit 3.0 43045-0400 2x2, pins 12 = 5V_IN]]
 - [[B2 DEC-202 J2 = JST-GH SM08B-GHS-TB 1 CAN_H, 2 CAN_L, 3 GND, 4 SYNC, 5]]
@@ -182,6 +185,7 @@ cssclasses:
 - [[B2 DEC-219 Project rule `kicadvtvl_board2.kicad_dru` on In2.Cu only]]
 - [[B2 DEC-220 Pi supply pre-routed before autorouting (`genroute.py]]
 - [[B2 DEC-221 D1 TVS SMAJ6.0A (was SMAJ5.0A); vias that Freerouting put]]
+- [[B2 DEC-223 The two edge vias that `nudge_edge_vias` had shrunk to]]
 
 ## Board 3 gimbal board
 14 records.
@@ -200,3 +204,21 @@ cssclasses:
 - [[B3 DEC-312 Layout 90 x 56 mm, M3 holes in the corners. Power and the]]
 - [[B3 DEC-313 Driver support parts are placed from a fixed template]]
 - [[B3 DEC-314 Motor supply path sized for current (review finding B3-01)]]
+
+## Board 3 rev B servo board
+14 records.
+
+- [[B3B DEC-301 carried from rev A) Schematic and PCB generated from]]
+- [[B3B DEC-303 Servo enable = MOTOR_EN (Board 1, 100k pull-down) AND]]
+- [[B3B DEC-306 carried from rev A unchanged) Four remote AS5048A encoders]]
+- [[B3B DEC-307 Capacitor voltage derating le 60 % every ceramic on 5V_IN]]
+- [[B3B DEC-308 carried from rev A unchanged) CAN TJA1051T3, VCC 5V_IN]]
+- [[B3B DEC-309 carried from rev A) Board 1 link J2 = JST-GH SM08B-GHS-TB]]
+- [[B3B DEC-315 Servo power comes from a separate 2S LiPo (6.6-8.4 V, LiHV]]
+- [[B3B DEC-316 Battery protection and switching, in order along the centre]]
+- [[B3B DEC-317 Two TPS566247 6 V 6 A synchronous bucks (U9 to VSA for]]
+- [[B3B DEC-318 MCU STM32G431CBT6 pin map (rev B) PWM1..4 on TIM1_CH1 PA8]]
+- [[B3B DEC-319 Servo signal SN74AHCT125 (U7, VCC 5V_IN) buffers PWM1..4]]
+- [[B3B DEC-320 Layout 158 x 36 mm, 4 layers (JLC04161H-7628), all parts on]]
+- [[B3B DEC-321 High-current copper is drawn by hand]]
+- [[B3B DEC-322 Re-spin for review B3B-R1..R10 (commit 86348a3 review) (1)]]

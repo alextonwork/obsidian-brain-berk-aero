@@ -14,7 +14,7 @@ boards:
 # B3 SRC-306 Board 1 generator J_PWR2, J_SIG2, LSW2 load switch
 
 **Board:** [[Board 3 gimbal board]]  
-**Record:** `SRC-306` in [01_references/source_register.csv](https://github.com/alextonwork/avionics-board/blob/main/board3/evidence/01_references/source_register.csv)
+**Record:** `SRC-306` in [01_references/source_register.csv](https://github.com/alextonwork/avionics-board/blob/claude/project-thread-ixy8w2/board3/evidence/01_references/source_register.csv)
 
 | Field | Value |
 |---|---|

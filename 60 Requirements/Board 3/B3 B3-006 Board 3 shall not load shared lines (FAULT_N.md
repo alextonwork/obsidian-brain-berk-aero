@@ -14,7 +14,7 @@ boards:
 # B3 B3-006 Board 3 shall not load shared lines (FAULT_N
 
 **Board:** [[Board 3 gimbal board]]  
-**Record:** `B3-006` in [00_requirements/requirements.csv](https://github.com/alextonwork/avionics-board/blob/main/board3/evidence/00_requirements/requirements.csv)
+**Record:** `B3-006` in [00_requirements/requirements.csv](https://github.com/alextonwork/avionics-board/blob/claude/project-thread-ixy8w2/board3/evidence/00_requirements/requirements.csv)
 
 | Field | Value |
 |---|---|

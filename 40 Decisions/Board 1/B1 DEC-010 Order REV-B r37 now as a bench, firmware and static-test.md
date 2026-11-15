@@ -25,4 +25,4 @@ boards:
 | Status | bro 2026-11-12 (decision card: 'Order r37 now for bench use'). |
 
 ## What this means
-Board 1 r37 is a bench and static-test board: at 74 mm wide it cannot go in the 2 in prototype tube. The airframe consequences (RF through aluminium, tube width) are in [[B1 FND-032 Airframe input received 2026-11-12 (mech eng numbers via|FND-032]]; the tube-sized [[Board outline|outline]] stays open under [[B1 SYS-003 Board 1 rev A outline is provisional 74 x 140 mm; final|SYS-003]].
+Board 1 r37 is a bench and static-test board: at 74 mm wide it cannot go in the 2 in prototype tube. The airframe consequences (RF through aluminium, tube width) are in [[B1 FND-038 Numbered FND-032 until 2026-11-14; renumbered because the|FND-038]] (numbered [[B1 FND-032 Flight log depends only on the Teensy micro-SD socket|FND-032]] until 2026-11-14); the tube-sized [[Board outline|outline]] stays open under [[B1 SYS-003 Board 1 rev A outline is provisional 74 x 140 mm; final|SYS-003]].

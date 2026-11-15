@@ -112,6 +112,11 @@ P('RFM96W', 'HopeRF 433 MHz LoRa transceiver module (Semtech SX1276), on an Adaf
 
 # nightly 2026-11-13: commentary on new Board 1 records (airframe input, r37 buy substitutions)
 from records import EXTRA as _EX
-_EX[('B1','DEC-010')] = "Board 1 r37 is a bench and static-test board: at 74 mm wide it cannot go in the 2 in prototype tube. The airframe consequences (RF through aluminium, tube width) are in FND-032; the tube-sized outline stays open under SYS-003."
-_EX[('B1','FND-032')] = "An aluminium tube is a Faraday cage for 1575 MHz GPS and the 433 MHz LoRa link, so both antennas must sit outside the metal or behind an RF window. Both are already off-board connectors ([[GPS antenna feed]], [[LoRa radio link]]), so this is a mechanical/harness item, not a PCB change."
+_EX[('B1','DEC-010')] = "Board 1 r37 is a bench and static-test board: at 74 mm wide it cannot go in the 2 in prototype tube. The airframe consequences (RF through aluminium, tube width) are in FND-038 (numbered FND-032 until 2026-11-14); the tube-sized outline stays open under SYS-003."
+_EX[('B1','FND-038')] = "An aluminium tube is a Faraday cage for 1575 MHz GPS and the 433 MHz LoRa link, so both antennas must sit outside the metal or behind an RF window. Both are already off-board connectors ([[GPS antenna feed]], [[LoRa radio link]]), so this is a mechanical/harness item, not a PCB change."
 _EX[('B1','DEC-011')] = "A stock-driven buy substitution, not a design change: XGL4020-102MEC has the same 4 x 4 mm footprint and 1 uH value as [[XAL4020-102]], with lower DCR. Re-check the saturation margin against the boost peak current ([[Inductor saturation]]) when the parts arrive."
+
+# nightly 2026-11-15: Board 1 library cross-check records (FND-032..037, PR #11 branch claude/board1-dec010)
+_EX[('B1','FND-032')] = "Vibration can unseat or stall a micro-SD card mid-flight, so the robust pattern is to log to soldered memory in flight and copy to SD after landing (firmware item B1-FW-09). The optional W25Q128JV only fits under the Teensy with standard 8.5 mm headers, not low-profile sockets."
+_EX[('B1','FND-035')] = "Board 1 r37 has no reverse-polarity protection or fuse on the battery net, so the protection is procedural: bench supply first, meter every pigtail, and an in-line 7.5 A fuse before any cell. The next revision must add both on the board."
+_EX[('B1','FND-037')] = "This only confirms the pyro circuit already follows the usual two-stage arm/fire pattern ([[Pyro channel]]); it does not replace the human pyro review, which stays open (FND-016)."

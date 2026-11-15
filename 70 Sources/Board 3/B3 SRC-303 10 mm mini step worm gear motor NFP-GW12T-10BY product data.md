@@ -14,7 +14,7 @@ boards:
 # B3 SRC-303 10 mm mini step worm gear motor NFP-GW12T-10BY product data
 
 **Board:** [[Board 3 gimbal board]]  
-**Record:** `SRC-303` in [01_references/source_register.csv](https://github.com/alextonwork/avionics-board/blob/main/board3/evidence/01_references/source_register.csv)
+**Record:** `SRC-303` in [01_references/source_register.csv](https://github.com/alextonwork/avionics-board/blob/claude/project-thread-ixy8w2/board3/evidence/01_references/source_register.csv)
 
 | Field | Value |
 |---|---|

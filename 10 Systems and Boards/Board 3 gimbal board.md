@@ -2,6 +2,7 @@
 aliases:
   - "Board 3"
   - "Board 3 gimbal"
+  - "Board 3 rev A"
 tags:
   - system
   - board
@@ -15,8 +16,11 @@ cssclasses:
 > [!abstract] What it is
 > [[VTVL avionics system|VTVL]] "Board 3", gimbal. An [[STM32G431]] drives four [[TMC2300]] stepper drivers (STEP/DIR, UART config) for four [[GW12T-10BY stepper]] motors that move the vanes, and reads four remote [[AS5048A]] magnetic encoders over [[SPI]]. CAN-FD and MOTOR_EN come from [[Board 1]]. 90 x 56 mm, 4 layers (In1 GND, In2 VMOT), 123 placed parts.
 
-> [!success] Status (2026-11-12)
-> Cleared for fabrication: gates 1-5 closed by the review thread under bro's delegation (board content c18dcc5). Order once avionics-board PR #10 is merged; bro places the order and picks the finish ([[HASL]] or [[ENIG]]). Open at order time: the [[TPD4E05U06]] source (FND-307). Bench [[Bring-up procedure|bring-up]] has not started.
+> [!danger] Superseded 2026-11-14: do not order
+> bro chose the servo version on 2026-11-14 ([[Board 3 rev B servo board]]). The GW12T-10BY steppers hold about 0.05 N m, roughly ten times less than the ~0.68 N m per vane of the cited MIT jet-vane rig ([[B3 FND-308 Actuator torque may be far too low for jet vanes|FND-308]]). Their magnets could also disturb the Board 1 magnetometer ([[B3 FND-309 Stepper motors carry permanent magnets. The Hoverjet team|FND-309]]). This rev A stays on file for reference.
+
+> [!note] Earlier status (2026-11-12)
+> Gates 1-5 had been closed by the review thread under bro's delegation (board content c18dcc5) before the torque problem was found.
 
 ## How it connects
 | Conn | Pins | Mates with |
@@ -45,8 +49,8 @@ Board 1 allows 1.19 A for Board 3 (limit R23 = 68.1k, 1.39 A min). Worst-case Bo
 | 2 Architecture and failure behavior | **Closed 2026-11-12** (review thread, bro's delegation) | [[B3 DEC-301 The KiCad schematic and PCB are generated from\|DEC-301]]..313 accepted; [[B3 FND-301 Worst-tolerance peak 5V_IN load 1.29 A (all four motors\|FND-301]] accepted with a firmware current cap (IRUN about 110 mA, zero standstill, no simultaneous start), tracked by the review thread | - |
 | 3 Schematic by block | **Closed 2026-11-12** (review thread, bro's delegation) | Generated schematic, netlist parity, [[KiCad 7 versus KiCad 10\|KiCad 10]] [[DRC\|ERC]] 0; [[B3 FND-302 STM32G431 pin functions taken from the KiCad symbol (ST\|FND-302]] closed (TMC2300 Rev 1.08 pin table matches) | [[B3 FND-303 TMC2300 datasheet read only as search-engine text extracts\|FND-303]] ([[STM32G431\|STM32]] pins vs DS12589) still tracked |
 | 4 [[Placement by noise and function\|Placement]] and stackup | **Closed 2026-11-12** (review thread, bro's delegation) | 90 x 56 mm, 4L [[JLC04161H-7628 stackup\|JLC04161H-7628]], all parts top ([[B3 DEC-305 4-layer JLC04161H-7628 (same as Board 1) In1 solid GND with\|DEC-305]], [[B3 DEC-312 Layout 90 x 56 mm, M3 holes in the corners. Power and the\|DEC-312]]) | - |
-| 5 Physical design | **Closed 2026-11-12 for f3f508f** (review thread, bro's delegation; board content of c18dcc5, CI run 43201647107) | Routed; review findings B3-01 (power path, [[B3 DEC-314 Motor supply path sized for current (review finding B3-01)\|DEC-314]]) and B3-02 (R1/R2 [[Reference designator\|refs]]) closed; KiCad 10 gate PASS; `fab/` [[Gerber files\|Gerbers]] rebuilt at c18dcc5 | Order after PR #10 is merged; bro places it. One [[JLC DFM\|JLCDFM]] upload at order time. [[B3 FND-307 TPD4E05U06DQAR (TI) shows stock only at Arrow (3k MOQ) and\|FND-307]] (TPD4E05U06 source) at order time |
-| 6 Release and bring-up | Not started | - | Release ID; bench bring-up |
+| 5 Physical design | **Closed 2026-11-12 for f3f508f** (review thread, bro's delegation; board content of c18dcc5, CI run 43201647107) | Routed; review findings B3-01 (power path, [[B3 DEC-314 Motor supply path sized for current (review finding B3-01)\|DEC-314]]) and B3-02 (R1/R2 [[Reference designator\|refs]]) closed; KiCad 10 gate PASS; `fab/` [[Gerber files\|Gerbers]] rebuilt at c18dcc5 | Order after PR #10 is merged; bro places it. One [[JLC DFM\|JLCDFM]] upload at order time. [[B3 FND-307 TPD4E05U06DQAR (TI) shows stock only at Arrow (3k MOQ) and\|FND-307]] ([[TPD4E05U06]] source) at order time |
+| 6 Release and [[Bring-up procedure\|bring-up]] | Not started | - | Release ID; bench bring-up |
 | 7 Verification | Not started | `05_verification/verification_matrix.csv` (proposed tests) | Approved verification plan |
 
 Records: [[MOC Board 3 gimbal board]].
@@ -55,3 +59,4 @@ Records: [[MOC Board 3 gimbal board]].
 - [[VTVL avionics system]]
 - [[Load switch]]
 - [[Board 2 perception board]]
+- [[Board 3 rev B servo board]]

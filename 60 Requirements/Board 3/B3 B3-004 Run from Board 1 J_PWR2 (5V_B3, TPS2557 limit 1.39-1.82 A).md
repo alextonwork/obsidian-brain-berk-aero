@@ -14,7 +14,7 @@ boards:
 # B3 B3-004 Run from Board 1 J_PWR2 (5V_B3, TPS2557 limit 1.39-1.82 A)
 
 **Board:** [[Board 3 gimbal board]]  
-**Record:** `B3-004` in [00_requirements/requirements.csv](https://github.com/alextonwork/avionics-board/blob/main/board3/evidence/00_requirements/requirements.csv)
+**Record:** `B3-004` in [00_requirements/requirements.csv](https://github.com/alextonwork/avionics-board/blob/claude/project-thread-ixy8w2/board3/evidence/00_requirements/requirements.csv)
 
 | Field | Value |
 |---|---|

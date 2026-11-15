@@ -14,7 +14,7 @@ boards:
 # B3 VER-B3-005 check of B3-005 Motor veto
 
 **Board:** [[Board 3 gimbal board]]  
-**Record:** `VER-[[B3 B3-005 Motors cannot run unless Board 1 MOTOR_EN is high AND the|B3-005]]` in [05_verification/verification_matrix.csv](https://github.com/alextonwork/avionics-board/blob/main/board3/evidence/05_verification/verification_matrix.csv)
+**Record:** `VER-[[B3 B3-005 Motors cannot run unless Board 1 MOTOR_EN is high AND the|B3-005]]` in [05_verification/verification_matrix.csv](https://github.com/alextonwork/avionics-board/blob/claude/project-thread-ixy8w2/board3/evidence/05_verification/verification_matrix.csv)
 
 | Field | Value |
 |---|---|

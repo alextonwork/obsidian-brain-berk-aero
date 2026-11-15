@@ -30,7 +30,8 @@ flowchart TB
 
 ## Boards
 - [[Board 1]]: designed, routed, r36 ready for bro's order decision.
-- [[Board 2 perception board]] and [[Board 3 gimbal board]]: designed and cleared for fabrication on 2026-11-12 (gates 1-5 closed by the review thread under bro's delegation); waiting for bro to order.
+- [[Board 2 perception board]]: designed and cleared for fabrication on 2026-11-12 (gates 1-5 closed by the review thread under bro's delegation); waiting for bro to order.
+- [[Board 3 rev B servo board]]: servo version, gates 1-5 closed 2026-11-14; order held until the airframe is final. The stepper [[Board 3 gimbal board]] (rev A) is superseded, do not order.
 
 ## Why one flight computer powers and commands the others
 - **Why centralise power on Board 1?** One battery, one charger, one boost: fewer packs to manage on test day.

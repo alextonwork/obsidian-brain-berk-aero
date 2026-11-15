@@ -14,7 +14,7 @@ boards:
 # B3 DEC-303 Driver enable = MOTOR_EN (from Board 1, 100k pull-down
 
 **Board:** [[Board 3 gimbal board]]  
-**Record:** `DEC-303` in [02_design/design_decisions.md](https://github.com/alextonwork/avionics-board/blob/main/board3/evidence/02_design/design_decisions.md)
+**Record:** `DEC-303` in [02_design/design_decisions.md](https://github.com/alextonwork/avionics-board/blob/claude/project-thread-ixy8w2/board3/evidence/02_design/design_decisions.md)
 
 | Field | Value |
 |---|---|

@@ -47,10 +47,10 @@ Its estimated peak current set the J_PWR1 limit R21 = 53.6k on Board 1 ([[B1 DEC
 | Gate | What | State |
 |---|---|---|
 | 1 Requirements | [[B2 REQ-B2-001 Run from Board 1 J_PWR1 5V_B2 (4.75-5.25 V) through a 11\|REQ-B2-001]]..010 | BASELINED 2026-11-12 (review thread, delegated by bro) |
-| 2 Architecture / parts | [[B2 DEC-201 J1 = Molex Micro-Fit 3.0 43045-0400 2x2, pins 12 = 5V_IN\|DEC-201]]..222 | ACCEPTED 2026-11-12 (review thread, delegated by bro) |
+| 2 Architecture / parts | [[B2 DEC-201 J1 = Molex Micro-Fit 3.0 43045-0400 2x2, pins 12 = 5V_IN\|DEC-201]]..223 | ACCEPTED 2026-11-12 (review thread, delegated by bro) |
 | 3 Schematic | gen/design.py at e7cff47; netlist check PASS; [[KiCad 7 versus KiCad 10\|KiCad 10]] [[DRC\|ERC]] 0 | CLOSED for e7cff47 (review thread, delegated by bro) |
 | 4 Layout | routed at e7cff47; KiCad 10 CI DRC 0, unconnected 0, parity 0 (ci_runs.md) | CLOSED for e7cff47 (review thread, delegated by bro) |
-| 5 Release | CI review-package Gerbers from run 43193280153 (ed6565a: adds the Berk Aero logo on B.SilkS, DEC-222) | CLOSED for 00e1a00 / board content of ed6565a (review thread, delegated by bro). Order the Gerbers from CI run 43193280153 (artifact 13931033997), not the e7cff47 set. Board may be ordered once PR #6 is merged; bro places the order. One [[JLC DFM\|JLCDFM]] upload is recommended, not a gate condition |
+| 5 Release | Order files in `board2/fab/REL_e9a55e2/` (from CI run 43642842747, artifact 14133425260, sha256 in README) | RE-CLOSED 2026-11-14 for e9a55e2 (review thread, delegated by bro). SUPERSEDED, do not order: the 43193280153 set (ed6565a) and the e7cff47 set. Order is on hold until the airframe is final (bro) |
 | 6 Build / bring-up | bench tests in verification_matrix.csv | not started |
 | 7 Integration | Board 1 + Board 2 on CAN, SYNC, FAULT_N | not started |
 

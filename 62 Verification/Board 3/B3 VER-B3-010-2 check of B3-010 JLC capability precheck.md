@@ -14,7 +14,7 @@ boards:
 # B3 VER-B3-010-2 check of B3-010 JLC capability precheck
 
 **Board:** [[Board 3 gimbal board]]  
-**Record:** `VER-[[B3 B3-010 Manufacturable at JLCPCB with the same stackup and finish|B3-010]]-2` in [05_verification/verification_matrix.csv](https://github.com/alextonwork/avionics-board/blob/main/board3/evidence/05_verification/verification_matrix.csv)
+**Record:** `VER-[[B3 B3-010 Manufacturable at JLCPCB with the same stackup and finish|B3-010]]-2` in [05_verification/verification_matrix.csv](https://github.com/alextonwork/avionics-board/blob/claude/project-thread-ixy8w2/board3/evidence/05_verification/verification_matrix.csv)
 
 | Field | Value |
 |---|---|

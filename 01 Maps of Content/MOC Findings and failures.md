@@ -11,7 +11,7 @@ cssclasses:
 > [!tip] Every findings and failures record, generated from the evidence files in the three repos.
 
 ## Board 1
-32 records.
+38 records.
 
 - [[B1 FND-001 Boost output caps about 9 mm from VOUT; power traces]]
 - [[B1 FND-002 5V_SYS ran about 107 mm on thin traces to the ports]]
@@ -44,10 +44,16 @@ cssclasses:
 - [[B1 FND-029 Board had no board-level silkscreen text no battery or pyro]]
 - [[B1 FND-030 Three use notes that were not written down (1) do not plug]]
 - [[B1 FND-031 JLC DFM report on r36 (bro upload 2026-11-10 1239) Danger]]
-- [[B1 FND-032 Airframe input received 2026-11-12 (mech eng numbers via]]
+- [[B1 FND-032 Flight log depends only on the Teensy micro-SD socket]]
+- [[B1 FND-033 No status LED on Board 1; only the Teensy pin 13 LED plus]]
+- [[B1 FND-034 No power switch on the logic supply]]
+- [[B1 FND-035 No reverse-polarity protection and no fuse on LIHV_BAT_POS]]
+- [[B1 FND-036 Radio supply noise from the boost (lesson in SRC-033 C1)]]
+- [[B1 FND-037 Pyro lessons in SRC-033 (C1C3) two-stage arm+fire, gate]]
+- [[B1 FND-038 Numbered FND-032 until 2026-11-14; renumbered because the]]
 
 ## Carrier v3
-16 records.
+18 records.
 
 - [[CV3 FND-01 Load-cell signals LC_SIG+- run 106 102 mm from J8 to the]]
 - [[CV3 FND-02 Excitationreference AVDD_SEL is 109 mm long, 69 mm of it on]]
@@ -65,9 +71,11 @@ cssclasses:
 - [[CV3 FND-14 found by KiCad DRC on v3) 14 silk overlaps, 6 silk over]]
 - [[CV3 FND-15 JLC DFM on r1 gerbers, run by bro 2026-11-08) 0]]
 - [[CV3 FND-16 found on v1 bring-up 2026-11-10) J4, J12, J13 are 3-pin]]
+- [[CV3 FND-17 library review 2026-11-14) Load-cell inputs LC_SIG+- have]]
+- [[CV3 FND-18 library review 2026-11-14) Thermocouple probe type is not]]
 
 ## LC1
-39 records.
+46 records.
 
 - [[LC1 FND-001 BQ25886 pin 1 the pin table says D-, while other text in]]
 - [[LC1 FND-002 BQ25886 exposed pad assumed 2.6 x 2.6 mm (KiCad QFN-24 4x4]]
@@ -108,9 +116,16 @@ cssclasses:
 - [[LC1 FND-037 R-13 fire copper is 0.8 mm; Q4 source leg runs on In2 (0.5]]
 - [[LC1 FND-038 R-14 PA8, PB15, PD0, PD2 are UCPD CC pins and can show a]]
 - [[LC1 FND-039 R-15 committed board had no fill stored on the F.Cu and]]
+- [[LC1 FND-040 Continuity sense current vs no-fire data in the new library]]
+- [[LC1 FND-041 MSFC-SPEC-3635C forbids fuses in firing circuits and]]
+- [[LC1 FND-042 MSFC asks for = 1.5 x all-fire at the initiator. With the]]
+- [[LC1 FND-043 MSFC no pulses = 1 V for = 50 us on the EED during]]
+- [[LC1 FND-044 Build-blog safety features (weld detection, auto-disarm]]
+- [[LC1 FND-045 Robot Room prefers a relay over MOSFETs (body diode]]
+- [[LC1 FND-046 Low-cost DAQ paper shorts both igniter terminals to ground]]
 
 ## Board 2 perception board
-12 records.
+14 records.
 
 - [[B2 FND-201 KiCad 7 local DRC silk_overlap 3 silk_over_copper 2]]
 - [[B2 FND-202 lib_footprint_issues (87) in KiCad 7 local DRC footprint]]
@@ -124,9 +139,11 @@ cssclasses:
 - [[B2 FND-210 Independent review B2-06 FAULT_N fails silent]]
 - [[B2 FND-211 Independent review B2-07 Pi face-down SoC faces Board 2]]
 - [[B2 FND-212 Independent review B2-08 DEC-203 PB4PB6 have USB-PD]]
+- [[B2 FND-213 Library review (SRC-213 sec. C1 BPS.space Landing Model]]
+- [[B2 FND-214 Full read of Avionics Board Files (SRC-213 all 16]]
 
 ## Board 3 gimbal board
-7 records.
+9 records.
 
 - [[B3 FND-301 Worst-tolerance peak 5V_IN load 1.29 A (all four motors]]
 - [[B3 FND-302 STM32G431 pin functions taken from the KiCad symbol (ST]]
@@ -135,3 +152,25 @@ cssclasses:
 - [[B3 FND-305 DNP boost parts (MT3608, SRN4018-220M, SS34) not checked]]
 - [[B3 FND-306 Encoder SPI over 305 mm cable AS5048A MISO is rated for 50]]
 - [[B3 FND-307 TPD4E05U06DQAR (TI) shows stock only at Arrow (3k MOQ) and]]
+- [[B3 FND-308 Actuator torque may be far too low for jet vanes]]
+- [[B3 FND-309 Stepper motors carry permanent magnets. The Hoverjet team]]
+
+## Board 3 rev B servo board
+16 records.
+
+- [[B3B FND-B01 Buck switch-node neck between the input-capacitor pads is]]
+- [[B3B FND-B02 AO4407A RDS(on) at VGS -6 V not read from the AOS]]
+- [[B3B FND-B03 Buck thermal about +30 C at 3.4 A, about +78 C at 6 A]]
+- [[B3B FND-B04 10 A 1206 time-lag fuse its time-current curve was not]]
+- [[B3B FND-B05 STM32G431 ADC and timer pin functions for the new rev B]]
+- [[B3B FND-B06 TPS566247 stock at LCSC is 160 (C5219274); two per board]]
+- [[B3B FND-B07 INA180 sense lines must be Kelvin-connected to the 5 mOhm]]
+- [[B3B FND-B08 Servo stall at the buck current limit makes the rail]]
+- [[B3B FND-B09 B3B-R1 J9-J12 side-entry GH opened over the long edges 0.2]]
+- [[B3B FND-B10 B3B-R2 no board-level silkscreen (battery polarity, 2S]]
+- [[B3B FND-B11 B3B-R4 PB4 resets as NJTRST with about 40k pull-up; against]]
+- [[B3B FND-B12 B3B-R5 fab zip was a KiCad 7.0.11 export; the other boards]]
+- [[B3B FND-B13 B3B-R6 tube fit only checked as width; headroom for the]]
+- [[B3B FND-B14 B3B-R10 BOM marked THT parts 'stencil + hot plate'; shunt]]
+- [[B3B FND-B15 Q3 turn-on the 10 nF gate cap sets the gate ramp, not the]]
+- [[B3B FND-B16 No .kicad_dru min-width guard on BAT_RAW..VS_IN, VSA, VSB]]

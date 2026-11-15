@@ -14,7 +14,7 @@ boards:
 # B3 SRC-309 MT3608 boost; KiCad symbol Regulator_SwitchingMT3608
 
 **Board:** [[Board 3 gimbal board]]  
-**Record:** `SRC-309` in [01_references/source_register.csv](https://github.com/alextonwork/avionics-board/blob/main/board3/evidence/01_references/source_register.csv)
+**Record:** `SRC-309` in [01_references/source_register.csv](https://github.com/alextonwork/avionics-board/blob/claude/project-thread-ixy8w2/board3/evidence/01_references/source_register.csv)
 
 | Field | Value |
 |---|---|

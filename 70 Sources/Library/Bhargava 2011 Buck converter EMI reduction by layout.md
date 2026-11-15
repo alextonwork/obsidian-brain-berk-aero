@@ -15,6 +15,7 @@ boards:
   - "[[Carrier v3]]"
   - "[[Board 2 perception board]]"
   - "[[Board 3 gimbal board]]"
+  - "[[Board 3 rev B servo board]]"
 ---
 
 # Bhargava 2011 Buck converter EMI reduction by layout

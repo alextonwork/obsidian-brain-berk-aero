@@ -14,7 +14,7 @@ boards:
 # B3 SRC-302 KiCad 7 symbol MCU_ST_STM32G4STM32G431CBTx with pin
 
 **Board:** [[Board 3 gimbal board]]  
-**Record:** `SRC-302` in [01_references/source_register.csv](https://github.com/alextonwork/avionics-board/blob/main/board3/evidence/01_references/source_register.csv)
+**Record:** `SRC-302` in [01_references/source_register.csv](https://github.com/alextonwork/avionics-board/blob/claude/project-thread-ixy8w2/board3/evidence/01_references/source_register.csv)
 
 | Field | Value |
 |---|---|

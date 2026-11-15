@@ -14,7 +14,7 @@ boards:
 # B3 UNK-301 Remote encoder boards (which AS5048A board and its
 
 **Board:** [[Board 3 gimbal board]]  
-**Record:** `UNK-301` in [00_requirements/assumptions_and_unknowns.csv](https://github.com/alextonwork/avionics-board/blob/main/board3/evidence/00_requirements/assumptions_and_unknowns.csv)
+**Record:** `UNK-301` in [00_requirements/assumptions_and_unknowns.csv](https://github.com/alextonwork/avionics-board/blob/claude/project-thread-ixy8w2/board3/evidence/00_requirements/assumptions_and_unknowns.csv)
 
 | Field | Value |
 |---|---|

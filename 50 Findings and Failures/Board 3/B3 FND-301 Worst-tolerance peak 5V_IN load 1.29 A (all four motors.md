@@ -14,7 +14,7 @@ boards:
 # B3 FND-301 Worst-tolerance peak 5V_IN load 1.29 A (all four motors
 
 **Board:** [[Board 3 gimbal board]]  
-**Record:** `FND-301` in [04_reviews/findings_and_waivers.csv](https://github.com/alextonwork/avionics-board/blob/main/board3/evidence/04_reviews/findings_and_waivers.csv)
+**Record:** `FND-301` in [04_reviews/findings_and_waivers.csv](https://github.com/alextonwork/avionics-board/blob/claude/project-thread-ixy8w2/board3/evidence/04_reviews/findings_and_waivers.csv)
 
 | Field | Value |
 |---|---|

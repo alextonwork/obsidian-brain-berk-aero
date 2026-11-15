@@ -78,7 +78,8 @@ flowchart TB
 
 ## Boards
 - [[Board 1]]: designed, routed, r36 ready for bro's order decision.
-- [[Board 2 perception board]] and [[Board 3 gimbal board]]: designed and cleared for fabrication on 2026-11-12 (gates 1-5 closed by the review thread under bro's delegation); waiting for bro to order.
+- [[Board 2 perception board]]: designed and cleared for fabrication on 2026-11-12 (gates 1-5 closed by the review thread under bro's delegation); waiting for bro to order.
+- [[Board 3 rev B servo board]]: servo version, gates 1-5 closed 2026-11-14; order held until the airframe is final. The stepper [[Board 3 gimbal board]] (rev A) is superseded, do not order.
 
 ## Why one flight computer powers and commands the others
 - **Why centralise power on Board 1?** One battery, one charger, one boost: fewer packs to manage on test day.
@@ -137,8 +138,11 @@ N('Board 3 gimbal board', '10 Systems and Boards', r'''
 > [!abstract] What it is
 > VTVL "Board 3", gimbal. An [[STM32G431]] drives four [[TMC2300]] stepper drivers (STEP/DIR, UART config) for four [[GW12T-10BY stepper]] motors that move the vanes, and reads four remote [[AS5048A]] magnetic encoders over SPI. CAN-FD and MOTOR_EN come from [[Board 1]]. 90 x 56 mm, 4 layers (In1 GND, In2 VMOT), 123 placed parts.
 
-> [!success] Status (2026-11-12)
-> Cleared for fabrication: gates 1-5 closed by the review thread under bro's delegation (board content c18dcc5). Order once avionics-board PR #10 is merged; bro places the order and picks the finish (HASL or ENIG). Open at order time: the TPD4E05U06 source (FND-307). Bench bring-up has not started.
+> [!danger] Superseded 2026-11-14: do not order
+> bro chose the servo version on 2026-11-14 ([[Board 3 rev B servo board]]). The GW12T-10BY steppers hold about 0.05 N m, roughly ten times less than the ~0.68 N m per vane of the cited MIT jet-vane rig ([[B3 FND-308|FND-308]]). Their magnets could also disturb the Board 1 magnetometer ([[B3 FND-309|FND-309]]). This rev A stays on file for reference.
+
+> [!note] Earlier status (2026-11-12)
+> Gates 1-5 had been closed by the review thread under bro's delegation (board content c18dcc5) before the torque problem was found.
 
 ## How it connects
 | Conn | Pins | Mates with |
@@ -164,7 +168,28 @@ Board 1 allows 1.19 A for Board 3 (limit R23 = 68.1k, 1.39 A min). Worst-case Bo
 ''' + _gates('B3') + r'''
 
 Records: [[MOC Board 3 gimbal board]].
-''', tags=['system'], aliases=['Board 3', 'Board 3 gimbal'], kind='board', links=['VTVL avionics system', 'Load switch', 'Board 2 perception board'])
+''', tags=['system'], aliases=['Board 3', 'Board 3 gimbal', 'Board 3 rev A'], kind='board', links=['VTVL avionics system', 'Load switch', 'Board 2 perception board', 'Board 3 rev B servo board'])
+
+N('Board 3 rev B servo board', '10 Systems and Boards', r'''
+> [!abstract] What it is
+> VTVL "Board 3" rev B, the servo version that replaces the stepper [[Board 3 gimbal board]] (rev A). An [[STM32G431]] drives four standard hobby servos with one hardware timer channel each (PWM1..4 on TIM1-TIM4 CH1, buffered to 5 V), keeps the four remote [[AS5048A]] encoders, and takes CAN-FD and MOTOR_EN from [[Board 1]]. The servos run from their own 2S LiPo through an XT30 plug, a fuse, a reverse-blocking PFET and a buck to 6 V; nothing for the servos comes from Board 1's 5 V port ([[B3B B3B-002|B3B-002]]). 158 x 36 mm, 4 layers (JLC04161H-7628), all parts on top.
+
+> [!success] Status (2026-11-14)
+> Gates 1-5 closed by the review thread under bro's delegation, for board commit 66277e5. Ordering is bro's and is held until the airframe is final. Before ordering: pick the servo (stall current at 6 V of 3 A or less, [[B3B UNK-B01|UNK-B01]]), confirm the vane torque with Hunter/David, and get the mounting holes placed ([[B3B UNK-B03|UNK-B03]], [[B3B FND-B13|FND-B13]]). Records read from branch claude/project-thread-ixy8w2 until it merges.
+
+## Why rev B exists
+- **Why servos instead of steppers?** The rev A micro steppers hold about 0.05 N m; the MIT four-vane rig needed about 0.68 N m per vane on a smaller motor ([[B3 FND-308|FND-308]]). Standard servos give that class of torque from a stock part.
+  - **Why their own battery?** Four stalled servos can pull several amps, more than Board 1's load-switched 5 V port allows for Board 3, so a servo fault cannot brown out the flight computer.
+    - **Why a reverse-blocking FET on the XT30?** A reversed pack then shows as "nothing powers up", not damage ([[B3B UNK-B05|UNK-B05]]).
+- **Why 2S only?** A 3S pack would conduct the SMBJ10A and exceed the buck's input range ([[B3B UNK-B02|UNK-B02]]).
+- **Why keep the encoders and the MOTOR_EN veto?** Same reasons as rev A: Board 1 can stop the actuators without trusting Board 3 firmware, and the encoders report the real vane angle.
+
+## Gates
+''' + _gates('B3B') + r'''
+
+Records: [[MOC Board 3 rev B servo board]].
+''', tags=['system'], aliases=['Board 3 rev B', 'Board 3b', 'Board 3 servo'], kind='board',
+  links=['VTVL avionics system', 'Board 3 gimbal board', 'Board 1'])
 
 N('Board 1', '10 Systems and Boards', r'''
 > [!abstract] What it is

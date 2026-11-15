@@ -69,3 +69,12 @@ cssclasses:
 - [[B3 UNK-303 Gimbal load torque vs motor pull-out torque]]
 - [[B3 UNK-304 Board 3 mounting position and outline in the airframe]]
 - [[B3 UNK-305 Board 1 to Board 3 harness length]]
+
+## Board 3 rev B servo board
+5 records.
+
+- [[B3B UNK-B01 Servo model]]
+- [[B3B UNK-B02 Servo battery]]
+- [[B3B UNK-B03 Mounting holes]]
+- [[B3B UNK-B04 Remote encoder boards (unchanged from rev A UNK-301)]]
+- [[B3B UNK-B05 XT30 polarity]]

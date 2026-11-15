@@ -18,6 +18,7 @@ graph LR
   VTVL[VTVL avionics system] --> B1[Board 1]
   VTVL --> B2[Board 2 perception board]
   VTVL --> B3[Board 3 gimbal board]
+  B3 -- superseded by --> B3B[Board 3 rev B servo board]
   LCP[LC paper design] --> LC1[LC1]
   B1 -- SYNC opto --> CV3
   LC1 -- UDP over Ethernet --> BOX
@@ -90,19 +91,19 @@ Generated 2026-11-12 from the three repos. Records keep their repo status (PROPO
 | Kind | Notes |
 |---|---|
 | concept | 223 |
-| decision | 163 |
-| requirement | 144 |
-| source | 111 |
-| finding | 106 |
-| verification | 58 |
-| unknown | 40 |
+| decision | 181 |
+| requirement | 158 |
+| finding | 141 |
+| source | 137 |
+| verification | 73 |
+| unknown | 45 |
 | rule | 32 |
 | part | 32 |
-| moc | 26 |
+| moc | 27 |
 | alternative | 20 |
 | calculation | 13 |
 | change | 11 |
-| board | 8 |
+| board | 9 |
 | deviation | 4 |
 | system | 3 |
 

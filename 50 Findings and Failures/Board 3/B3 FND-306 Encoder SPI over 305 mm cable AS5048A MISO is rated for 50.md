@@ -14,7 +14,7 @@ boards:
 # B3 FND-306 Encoder SPI over 305 mm cable AS5048A MISO is rated for 50
 
 **Board:** [[Board 3 gimbal board]]  
-**Record:** `FND-306` in [04_reviews/findings_and_waivers.csv](https://github.com/alextonwork/avionics-board/blob/main/board3/evidence/04_reviews/findings_and_waivers.csv)
+**Record:** `FND-306` in [04_reviews/findings_and_waivers.csv](https://github.com/alextonwork/avionics-board/blob/claude/project-thread-ixy8w2/board3/evidence/04_reviews/findings_and_waivers.csv)
 
 | Field | Value |
 |---|---|

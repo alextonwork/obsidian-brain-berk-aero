@@ -14,7 +14,7 @@ boards:
 # B3 FND-307 TPD4E05U06DQAR (TI) shows stock only at Arrow (3k MOQ) and
 
 **Board:** [[Board 3 gimbal board]]  
-**Record:** `FND-307` in [04_reviews/findings_and_waivers.csv](https://github.com/alextonwork/avionics-board/blob/main/board3/evidence/04_reviews/findings_and_waivers.csv)
+**Record:** `FND-307` in [04_reviews/findings_and_waivers.csv](https://github.com/alextonwork/avionics-board/blob/claude/project-thread-ixy8w2/board3/evidence/04_reviews/findings_and_waivers.csv)
 
 | Field | Value |
 |---|---|

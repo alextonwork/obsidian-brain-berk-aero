@@ -177,3 +177,21 @@ cssclasses:
 - [[B3 B3-010 Manufacturable at JLCPCB with the same stackup and finish]]
 - [[B3 B3-011 Every BOM line in stock at an authorized distributor (bro]]
 - [[B3 B3-012 Debug and programming through SWD with a UART on the same]]
+
+## Board 3 rev B servo board
+14 records.
+
+- [[B3B B3B-001 Drive four hobby servos (standard 3-wire, 50-333 Hz PWM)]]
+- [[B3B B3B-002 Power the servos from their own 2S LiPo through an XT30]]
+- [[B3B B3B-003 Supply each servo pair with 6.0 V +-3 % at up to 3.4 A]]
+- [[B3B B3B-004 Survive a reversed battery, a 2S battery transient and a]]
+- [[B3B B3B-005 Servos cannot move unless Board 1 MOTOR_EN is high AND the]]
+- [[B3B B3B-006 Measure the servo battery voltage, the servo supply current]]
+- [[B3B B3B-007 Read four remote AS5048A absolute encoders over SPI on 305]]
+- [[B3B B3B-008 Join the VTVL CAN-FD bus at 1 Mbits as a bus end (unchanged]]
+- [[B3B B3B-009 Logic runs from Board 1 J_PWR2 (TPS2557 limit 1.39-1.82 A)]]
+- [[B3B B3B-010 Board 3 shall not load shared lines (FAULT_N, SYNC]]
+- [[B3B B3B-011 Fit inside the 2 in airframe tube with every connector]]
+- [[B3B B3B-012 Manufacturable at JLCPCB with Board 1's stackup and finish]]
+- [[B3B B3B-013 Every BOM line in stock at an authorized distributor and]]
+- [[B3B B3B-014 Debug and programming through SWD with a UART on the same]]
