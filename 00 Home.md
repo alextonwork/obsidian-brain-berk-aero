@@ -91,7 +91,7 @@ Generated 2026-11-12 from the three repos. Records keep their repo status (PROPO
 | Kind | Notes |
 |---|---|
 | concept | 223 |
-| decision | 181 |
+| decision | 184 |
 | requirement | 158 |
 | finding | 141 |
 | source | 137 |

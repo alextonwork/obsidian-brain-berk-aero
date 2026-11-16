@@ -11,7 +11,7 @@ cssclasses:
 > [!tip] Every decisions record, generated from the evidence files in the three repos.
 
 ## Board 1
-12 records.
+13 records.
 
 - [[B1 DEC-001 The pyro limiter is 2x Bourns CRM2512-JW-4R7ELF in parallel]]
 - [[B1 DEC-002 CAN transceiver is TJA1051T3 instead of TCAN1042V]]
@@ -25,9 +25,10 @@ cssclasses:
 - [[B1 DEC-010 Order REV-B r37 now as a bench, firmware and static-test]]
 - [[B1 DEC-011 L_BOOST1 and L1 buy Coilcraft XGL4020-102MEC instead of]]
 - [[B1 DEC-012 Stock-driven buy changes for the r37 order (stock]]
+- [[B1 DEC-013 JLC cart for REV-B r37 (2026-11-16; Gerbers unchanged)]]
 
 ## Carrier v3
-17 records.
+18 records.
 
 - [[CV3 DEC-01 2-layer board. B.Cu is kept as a continuous GND plane]]
 - [[CV3 DEC-02 B.Cu is used only for short crossings (a hop via, a few mm]]
@@ -42,6 +43,7 @@ cssclasses:
 - [[CV3 DEC-11 Zone fill thermal relief on through-hole pads only, solid]]
 - [[CV3 DEC-12 Stake (RTV dot) the Teensy and each module header row after]]
 - [[CV3 DEC-13 Fit C8 (10 nF 50 V C0G, 5 mm) across LC_SIG+- as the]]
+- [[CV3 DEC-14 Stock-driven BOM swaps, no PCB change U1 LP2985-50DBVR]]
 - [[CV3 DEV-01 ECSS 70-12C vias not tented unless agreed deviation]]
 - [[CV3 DEV-02 ECSS 70-12C large pours hatched deviation]]
 - [[CV3 DEV-03 GSFC-STD-8001A procurement QA (coupons, IPC-6012 Class 33A)]]
@@ -206,7 +208,7 @@ cssclasses:
 - [[B3 DEC-314 Motor supply path sized for current (review finding B3-01)]]
 
 ## Board 3 rev B servo board
-14 records.
+15 records.
 
 - [[B3B DEC-301 carried from rev A) Schematic and PCB generated from]]
 - [[B3B DEC-303 Servo enable = MOTOR_EN (Board 1, 100k pull-down) AND]]
@@ -221,4 +223,5 @@ cssclasses:
 - [[B3B DEC-319 Servo signal SN74AHCT125 (U7, VCC 5V_IN) buffers PWM1..4]]
 - [[B3B DEC-320 Layout 158 x 36 mm, 4 layers (JLC04161H-7628), all parts on]]
 - [[B3B DEC-321 High-current copper is drawn by hand]]
-- [[B3B DEC-322 Re-spin for review B3B-R1..R10 (commit 86348a3 review) (1)]]
+- [[B3B DEC-322 Re-spin for review B3B-R1..R10 (commit 86348a3 review)]]
+- [[B3B DEC-323 Freeze the mechanical interface as drawn in 66277e5 M3]]

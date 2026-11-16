@@ -11,7 +11,7 @@ boards:
   - "[[Board 3 rev B servo board]]"
 ---
 
-# B3B DEC-322 Re-spin for review B3B-R1..R10 (commit 86348a3 review) (1)
+# B3B DEC-322 Re-spin for review B3B-R1..R10 (commit 86348a3 review)
 
 **Board:** [[Board 3 rev B servo board]]  
 **Record:** `DEC-322` in [02_design/design_decisions.md](https://github.com/alextonwork/avionics-board/blob/claude/project-thread-ixy8w2/board3b/evidence/02_design/design_decisions.md)

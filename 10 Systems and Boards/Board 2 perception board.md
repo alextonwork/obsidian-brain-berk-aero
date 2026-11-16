@@ -50,7 +50,7 @@ Its estimated peak current set the J_PWR1 limit R21 = 53.6k on Board 1 ([[B1 DEC
 | 2 Architecture / parts | [[B2 DEC-201 J1 = Molex Micro-Fit 3.0 43045-0400 2x2, pins 12 = 5V_IN\|DEC-201]]..223 | ACCEPTED 2026-11-12 (review thread, delegated by bro) |
 | 3 Schematic | gen/design.py at e7cff47; netlist check PASS; [[KiCad 7 versus KiCad 10\|KiCad 10]] [[DRC\|ERC]] 0 | CLOSED for e7cff47 (review thread, delegated by bro) |
 | 4 Layout | routed at e7cff47; KiCad 10 CI DRC 0, unconnected 0, parity 0 (ci_runs.md) | CLOSED for e7cff47 (review thread, delegated by bro) |
-| 5 Release | Order files in `board2/fab/REL_e9a55e2/` (from CI run 43642842747, artifact 14133425260, sha256 in README) | RE-CLOSED 2026-11-14 for e9a55e2 (review thread, delegated by bro). SUPERSEDED, do not order: the 43193280153 set (ed6565a) and the e7cff47 set. Order is on hold until the airframe is final (bro) |
+| 5 Release | Order files in `board2/fab/REL_e9a55e2/` (from CI run 43642842747, artifact 14133425260, sha256 in README) | RE-CLOSED 2026-11-14 for e9a55e2 (review thread, delegated by bro). SUPERSEDED, do not order: the 43193280153 set (ed6565a) and the e7cff47 set. Airframe order hold lifted by bro 2026-11-15 (board fixed as designed, airframe built around it; HUNTER_MOUNTING.md) |
 | 6 Build / bring-up | bench tests in verification_matrix.csv | not started |
 | 7 Integration | Board 1 + Board 2 on CAN, SYNC, FAULT_N | not started |
 

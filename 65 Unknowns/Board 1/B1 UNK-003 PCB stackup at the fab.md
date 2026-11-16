@@ -23,4 +23,4 @@ boards:
 | Why it matters | GPS 50 ohm calculation depends on it |
 | Owner | bro |
 | Plan | Select JLC04161H-7628 at order time |
-| Status | OPEN |
+| Status | CLOSED: JLC041611-7628 selected in the JLC cart 2026-11-16 ([[B1 DEC-013 JLC cart for REV-B r37 (2026-11-16; Gerbers unchanged)\|DEC-013]]; review thread; delegated by bro) |

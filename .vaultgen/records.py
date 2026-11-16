@@ -31,6 +31,8 @@ def clean(s, n=60):
     s = s.replace('~', 'about ')
     if len(s) > n:
         s = s[:n].rsplit(' ', 1)[0]
+    s = s.strip(' ,.;-(')
+    s = re.sub(r'\s*\(\d+\)$', '', s)   # dangling list marker '(1)' left by truncation
     return s.strip(' ,.;-(')
 
 def rows(path):
