@@ -19,6 +19,14 @@ boards:
 
 ![[board1_full_after.png]]
 
+## On our boards
+
+![[walk_board1_pcb.png]]
+**Board 1 PCB.** Blocks: U9 (TPS61088) power at the bottom, A1 (Teensy) centre-left, U2 (BMI088) sensors, R_PYRO3 pyro right, U6 (MAX-M10S) GPS upper right, U10 (TJA1051) CAN top.
+
+![[board1_walkthrough_blocks.gif]]
+**GIF.** The walkthrough blocks highlighted one by one on the real Board 1 layout.
+
 ## How it works (3 layers of "how?")
 
 - **How?** [[Stackup]] first: F.Cu signals + [[Copper pour|pour]], In1 solid GND, In2 signals + pour, B.Cu signals + pour.

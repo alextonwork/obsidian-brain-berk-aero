@@ -17,6 +17,17 @@ boards:
 > [!abstract] Definition
 > A 5 V-powered sensor with a 0.5-4.5 V [[Ratiometric measurement|ratiometric]] output for 0-80 psi (per the parts sheet; exact model and range not verified). It measures chamber or feed pressure in the [[Static test measurement box|static test box]].
 
+## On our boards
+
+![[press2_carrier_pcb.png]]
+**Carrier v3 PCB.** PRESS_SIG (green) from J11 to J13, which sends it to the A0 divider or to ADS1220 #2.
+
+![[press2_carrier_3d.png]]
+**Carrier v3 3D.**
+
+![[pressure_transducer_divider.gif]]
+**GIF.** The divider scales 4.5 V to 3.0 V for the 3.3 V Teensy input; the dividers sit at the Teensy end (DEC-07).
+
 ## How it works (3 layers of "how?")
 
 - **How?** A piezoresistive bridge on a diaphragm feeds an internal amplifier.

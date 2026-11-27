@@ -19,6 +19,17 @@ boards:
 > [!abstract] Definition
 > A comparator whose output changes when an input crosses a reference. In [[LC1]] one comparator turns the fire-window capacitor's voltage into the [[Hardware sequencer|NOT_EXPIRED]] logic level.
 
+## On our boards
+
+![[wcomp_lc1_pcb.png]]
+**LC1 PCB.** U8 (TLV7031) with CW (green), VREF_HALF and NOT_EXPIRED.
+
+![[wcomp_lc1_sch.png]]
+**LC1 schematic.** IN+ = ARM/2, IN− = CW.
+
+![[comparator_not_expired.gif]]
+**GIF.** The comparator turns a slow RC ramp into a clean logic edge; offset (≤6 mV) shifts the time only slightly.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Two inputs, one output; output high when IN+ > IN−.

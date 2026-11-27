@@ -20,6 +20,20 @@ boards:
 > [!abstract] Definition
 > A switching regulator that makes a **lower** output voltage: a high-side switch chops the input, and an LC filter averages the chopped waveform to $V_{out} = D\,V_{in}$.
 
+## On our boards
+
+![[buck_board1_pcb.png]]
+**Board 1 PCB.** 5V_SYS → U11 (TLV62569) → L2 (2.2 µH) → 3V3_D (green).
+
+![[buck_board1_sch.png]]
+**Board 1 schematic.** U11 (TLV62569) with feedback R18/R19.
+
+![[buck_board1_3d.png]]
+**Board 1 3D.**
+
+![[buck_inductor_current.gif]]
+**GIF.** $D=V_{out}/V_{in}$; ripple $\Delta I=(V_{in}-V_{out})D/(fL)$.
+
 ## How it works (3 layers of "how?")
 
 - **How?** The high-side switch connects the inductor to $V_{in}$; current ramps up into the load and output cap.

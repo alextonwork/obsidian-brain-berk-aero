@@ -22,6 +22,20 @@ boards:
 > [!abstract] Definition
 > **Controller Area Network**: a two-wire [[Differential signal|differential]], multi-drop bus where every node can transmit, and collisions are resolved bit by bit without losing the winning message (arbitration). [[Board 1]] uses it to talk to [[Board 2 perception board|Boards 2 and 3]].
 
+## On our boards
+
+![[can_board1_pcb.png]]
+**Board 1 PCB.** CAN_H (green) and CAN_L (magenta) from U10 (TJA1051T/3) to J_SIG1 (Board 2) and J_SIG2 (Board 3).
+
+![[can_board1_sch.png]]
+**Board 1 schematic.**
+
+![[can_board1_3d.png]]
+**Board 1 3D.**
+
+![[can_bus_dominant_recessive.gif]]
+**GIF.** A dominant 0 always wins arbitration, so the lowest ID wins without corrupting the frame.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Two wires, CAN_H and CAN_L. A dominant bit drives them apart (about 3.5 V and 1.5 V); a recessive bit lets them float together at about 2.5 V.

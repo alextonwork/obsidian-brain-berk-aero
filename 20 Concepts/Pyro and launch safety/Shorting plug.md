@@ -18,6 +18,17 @@ boards:
 > [!abstract] Definition
 > A plug that shorts the [[igniter]] leads together (and often to ground) while the vehicle is handled, so no induced current or static can develop a voltage across the bridgewire.
 
+## On our boards
+
+![[short_lc1_pcb.png]]
+**LC1 PCB.** J7 (PAD LEADS). LC1 has no on-board shorting plug or relay (FND-022, FND-046); a shorting-clip procedure covers handling.
+
+![[short_lc1_sch.png]]
+**LC1 schematic.**
+
+![[shorting_plug_induced.gif]]
+**GIF.** A short across the leads leaves no voltage for RF or static to develop across the bridgewire.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Leads are shorted at the pad until arming.

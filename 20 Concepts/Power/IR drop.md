@@ -18,6 +18,17 @@ boards:
 > [!abstract] Definition
 > Voltage lost along a conductor because of its resistance: $V = IR$, with $P = I^2R$ turned into heat.
 
+## On our boards
+
+![[irdrop2_board1_pcb.png]]
+**Board 1 PCB.** 5V_SYS (green) arriving at the port switches U12/U13 (TPS2557), far from the boost at the bottom edge; REV-B widened this path (FND-002).
+
+![[irdrop2_board1_3d.png]]
+**Board 1 3D.**
+
+![[ir_drop_5v_sys_fnd002.gif]]
+**GIF.** $V_{drop}=I\,\rho L/(wt)$; 0.5 mΩ/sq for 1 oz copper.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Copper trace resistance $R = \rho L/(w t)$, $\rho_{Cu} \approx 1.7\times10^{-8}\,\Omega\,m$.

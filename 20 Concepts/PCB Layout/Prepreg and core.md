@@ -17,6 +17,17 @@ boards:
 > [!abstract] Definition
 > The two dielectric materials in a multilayer PCB. **Core** is fully cured [[FR-4|laminate]] with copper on both sides; **prepreg** is resin-impregnated glass cloth that is cured during lamination to bond layers.
 
+## On our boards
+
+![[prepreg_core_thickness.gif]]
+**GIF.** Prepreg (0.2104 mm) sits between outer copper and the inner planes; the core is the rigid middle. The core value is the 1.6 mm remainder, approximate.
+
+![[prepreg_board1_pcb.png]]
+**Board 1 PCB.** The GPS feed width is set by the 0.2104 mm prepreg between F.Cu and In1.
+
+![[prepreg_board1_3d.png]]
+**Board 1 3D.**
+
 ## How it works (3 layers of "how?")
 
 - **How?** Glass weave styles ([[JLC04161H-7628 stackup|7628]], 2116, 1080...) differ in thickness and resin content.

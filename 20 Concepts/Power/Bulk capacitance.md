@@ -18,6 +18,20 @@ boards:
 > [!abstract] Definition
 > Larger capacitors (µF to mF) on a rail that hold up the voltage during slower load steps and supply the low-frequency part of a converter's ripple current.
 
+## On our boards
+
+![[bulk_board1_pcb.png]]
+**Board 1 PCB.** Bulk on 5V_SYS: C17/C18/C19 (3 × 22 µF X5R) at 1.8/4.1/6.4 mm from U9 VOUT.
+
+![[bulk_board1_sch.png]]
+**Board 1 schematic.** Output bulk caps.
+
+![[bulk_board1_3d.png]]
+**Board 1 3D.**
+
+![[bulk_cap_droop.gif]]
+**GIF.** $\Delta V\approx I\,\Delta t/C$: tripling C cuts the droop to a third (ceramic DC-bias derating ignored).
+
 ## How it works (3 layers of "how?")
 
 - **How?** They store charge $Q = CV$ and give it back when the load steps up.

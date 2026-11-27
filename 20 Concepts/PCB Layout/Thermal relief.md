@@ -19,6 +19,17 @@ boards:
 > [!abstract] Definition
 > Connecting a pad to a [[Copper pour|copper pour]] through a few thin spokes instead of solid copper.
 
+## On our boards
+
+![[thermal_board1_pcb.png]]
+**Board 1 PCB.** GND pours use "thru-hole only" thermals: THT pins like A1 (Teensy 4.1) GND get 0.3 mm spokes, SMD pads join solid.
+
+![[thermal_board1_3d.png]]
+**Board 1 3D.**
+
+![[thermal_relief_spokes.gif]]
+**GIF.** Spokes limit heat flow into the plane so the joint reaches solder temperature.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Usually 2-4 spokes of fixed width.

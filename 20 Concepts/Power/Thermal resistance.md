@@ -20,6 +20,17 @@ boards:
 > [!abstract] Definition
 > How many degrees a part heats per watt dissipated along a path (°C/W). Lower is better.
 
+## On our boards
+
+![[rth_lc1_pcb.png]]
+**LC1 PCB.** U5 (TPS26636 eFuse) thermal pad uses the footprint via array (DEC-002).
+
+![[rth_lc1_sch.png]]
+**LC1 schematic.**
+
+![[thermal_resistance_chain.gif]]
+**GIF.** $T_j=T_a+P\,\theta_{JA}$; 41.7 °C/W is the paper-design eFuse value on an EVM-style board.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Conduction through copper, [[Via|vias]] and [[FR-4]]; convection to air.

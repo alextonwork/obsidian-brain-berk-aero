@@ -21,6 +21,17 @@ boards:
 > [!abstract] Definition
 > LAUNCH must be **held** through the hold, the countdown and the fire pulse; releasing it at any time stops the sequence in hardware. This replaced the baseline's HOLD_DONE timer and LATCH flip-flop.
 
+## On our boards
+
+![[deadman_lc1_pcb.png]]
+**LC1 PCB.** J8 (LAUNCH BTN) brings both SPDT contacts (PRESS_RAW, REL_RAW) and a second contact for cross-checking.
+
+![[deadman_lc1_sch.png]]
+**LC1 schematic.**
+
+![[deadman_launch_timeline.gif]]
+**GIF.** Fire command at 13 s of continuous press; releasing at any time before aborts.
+
 ## How it works (3 layers of "how?")
 
 - **How?** LAUNCH contact A is SPDT: common = ARM 3.3 V, NO → PRESSED, NC → RELEASED, each with a 100 kΩ [[Pull-up resistor|pull-down]].

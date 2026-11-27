@@ -19,6 +19,17 @@ boards:
 > [!abstract] Definition
 > The CPL ([[Placement by noise and function|component placement]] list): X, Y, rotation and side for every SMD part, used by the assembly machine.
 
+## On our boards
+
+![[cpl_board1_pcb.png]]
+**Board 1 PCB.** The CPL gives each part X, Y, rotation and side; values from the PCB file are shown for U9, L_BOOST1 and U8.
+
+![[cpl_board1_3d.png]]
+**Board 1 3D.**
+
+![[pick_and_place_path_board1.gif]]
+**GIF.** The machine visits each CPL coordinate in turn (a few Board 1 parts shown).
+
 ## How it works (3 layers of "how?")
 
 - **How?** Exported from [[KiCad 7 versus KiCad 10|KiCad]]'s footprint positions.

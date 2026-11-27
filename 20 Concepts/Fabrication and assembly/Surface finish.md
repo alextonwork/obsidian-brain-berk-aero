@@ -19,6 +19,23 @@ boards:
 > [!abstract] Definition
 > The coating on exposed copper [[Pad size|pads]] that protects them until soldering. Options here: **[[HASL]]** (lead-free hot-air solder level, JLC default) and **[[ENIG]]** (electroless nickel, immersion gold). [[Board 1]] chose ENIG (bro's call, logged).
 
+## On our boards
+
+![[finish_carrier_pcb.png]]
+**Carrier v3 PCB.** Carrier v3 uses leaded HASL (coarse 2.54 mm pitch); Board 1 uses ENIG for fine-pitch parts.
+
+![[finish_carrier_3d.png]]
+**Carrier v3 3D.**
+
+![[finish_board1_pcb.png]]
+**Board 1 PCB.** U4 (BMP581, 2 x 2 mm LGA) wants flat ENIG pads.
+
+![[finish_board1_3d.png]]
+**Board 1 3D.**
+
+![[surface_finish_thickness.gif]]
+**GIF.** Relative coating thickness of the three finishes (typical values).
+
 ## How it works (3 layers of "how?")
 
 - **How?** HASL dips the board in solder and blows off the excess: cheap, robust, but leaves uneven domes.

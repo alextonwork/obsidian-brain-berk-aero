@@ -19,6 +19,20 @@ boards:
 > [!abstract] Definition
 > How much power a resistor can take for a **short** pulse, given as a curve of power (or energy) against pulse width. For short pulses the element has no time to heat the substrate, so it can take many times its steady rating, but only up to the point where the thin film itself overheats.
 
+## On our boards
+
+![[pulse_board1_pcb.png]]
+**Board 1 PCB.** Channel 2 limiter pair: ~16.8 W each for 50 ms, ~2.3× margin (DEC-001).
+
+![[pulse_board1_sch.png]]
+**Board 1 schematic.**
+
+![[pulse_board1_3d.png]]
+**Board 1 3D.**
+
+![[pulse_power_rating.gif]]
+**GIF.** Short pulses may exceed the continuous rating by a lot; the allowed power falls as the pulse gets longer.
+
 ## How it works (3 layers of "how?")
 
 - **How?** For very short pulses the limit is energy into the resistive element's own heat capacity (adiabatic).

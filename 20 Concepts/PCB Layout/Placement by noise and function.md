@@ -19,6 +19,17 @@ boards:
 > [!abstract] Definition
 > Placing parts so noisy and sensitive circuits are far apart, each block is next to what it connects to, and cables leave from one edge.
 
+## On our boards
+
+![[placement_noise_board1.gif]]
+**Board 1 GIF.** Blocks shaded on the real layout: power U8/U9/U11 (charger, boost, buck), pyro R_PYRO/Q11-Q14, MCU A1 (Teensy 4.1), sensors U2-U5, RF U6 (MAX-M10S).
+
+![[place_board1_pcb.png]]
+**Board 1 PCB.** FND-005: the pyro limiter was 10.6 mm from U5 (MMC5983MA magnetometer); placement by function separates them.
+
+![[place_board1_3d.png]]
+**Board 1 3D.**
+
 ## How it works (3 layers of "how?")
 
 - **How?** Group each IC with its own passives.

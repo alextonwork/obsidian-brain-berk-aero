@@ -1,0 +1,211 @@
+- [x] Components/C0G dielectric - assets c0g_*; LC1 C28/R59 pcb+sch (no 3D render for LC1)
+- [x] Components/Derating - assets derating_*; Board 1 pcb/sch/3d
+- [x] Components/Ferrite bead - assets ferrite_*; Board 1 FB1 pcb/sch/3d; LC1 FB1/FB2 pcb/sch
+- [x] Components/Fuse - assets fuse_*; LC1 F1/F2 pcb/sch (not on Board 1)
+- [x] Components/Loop inductance - assets loop_l_*; Board 1 boost loop pcb/sch/3d; LC1 fire path pcb
+- [x] Components/MLCC DC bias derating - assets mlcc_bias_*; Board 1 pcb/sch/3d; LC1 pcb
+- [x] Components/MLCC cracking - assets mlcc_crack_*; LC1 C28; Board 1 C47
+- [x] Components/MLCC - assets mlcc_*; Board 1 pcb/sch/3d; Carrier v3 pcb/3d (no schematic: KiCad 10)
+- [x] Components/MOSFET - assets mosfet_*; Board 1 Q11/Q12 pcb/sch/3d; LC1 Q4-Q6 pcb/sch
+- [x] Components/Package types - assets packages_*; Board 1 pcb only (wide crop)
+- [x] Components/Schottky diode - assets schottky_*; Board 1, LC1, Carrier v3 pcb (+sch/3d where available)
+- [x] Components/X7R and X5R dielectrics - assets x7r_*; Board 1 pcb/sch/3d; Carrier v3 pcb/3d
+- [x] Fabrication and assembly/BOM - assets bom_*; Board 1 pcb/3d (BOM counted from PCB file)
+- [x] Fabrication and assembly/Black pad - assets blackpad_*; Board 1 U8 pcb/sch/3d
+- [x] Fabrication and assembly/Conductive anodic filament - assets caf_*; Board 1 closest via pair (computed)
+- [x] Fabrication and assembly/Drill file - assets drill_*; Board 1 pcb/3d
+- [x] Fabrication and assembly/ENIG - assets enig_*; Board 1 U4/U5 pcb/sch/3d
+- [x] Fabrication and assembly/Electrochemical migration - assets ecm_*; Board 1 12 V armed net pcb/3d
+- [x] Fabrication and assembly/FR-4 - assets fr4_*; Board 1 full board pcb/3d
+- [x] Fabrication and assembly/Gerber files - assets gerber_*; Board 1 U9 area (real layers from the PCB)
+- [x] Fabrication and assembly/HASL - assets hasl_*; Carrier v3 J6 pcb/3d
+- [x] Fabrication and assembly/Hand soldering - assets handsolder_*; Carrier v3 J8/J11 pcb/3d
+- [x] Fabrication and assembly/IPC classes - assets ipc_*; Board 1 pcb/3d
+- [x] Fabrication and assembly/JLC DFM - assets jlcdfm_*; Board 1 pcb/3d
+- [x] Fabrication and assembly/JLC capabilities - assets jlccap_*; LC1 U13 pcb; Board 1 values computed
+- [x] Fabrication and assembly/Metal whiskers - assets whisker_*; Carrier v3 U1 pcb/3d
+- [x] Fabrication and assembly/Parts order - assets parts_*; Carrier v3 pcb/3d
+- [x] Fabrication and assembly/Pick and place file - assets cpl_*; Board 1 coordinates from PCB
+- [x] Fabrication and assembly/Reflow soldering - assets reflow_*; Board 1 pcb/3d
+- [x] Fabrication and assembly/Solder joint fatigue - assets fatigue_*; Board 1 pcb/3d
+- [x] Fabrication and assembly/Solder paste stencil - assets stencil_*; Board 1 pcb/3d
+- [x] Fabrication and assembly/Staking - assets staking_*; Board 1 A1/BZ1 pcb/3d
+- [x] Fabrication and assembly/Surface finish - assets finish_*; Carrier v3 + Board 1 pcb/3d
+- [x] PCB Layout/Analog and digital zoning - assets zoning_*; Board 1 + Carrier v3 pcb/3d
+- [x] PCB Layout/Annular ring - assets ring_*; Carrier v3 J8, Board 1 U9 pcb/3d
+- [x] PCB Layout/Autorouter blind spots - assets autorouter_*; Board 1 boost loop pcb/3d
+- [x] PCB Layout/Board 1 layout walkthrough - assets walk*, board1_walkthrough_blocks; Board 1 full pcb
+- [x] PCB Layout/Board outline - assets outline_*, board_outline_sizes; Board 1 pcb/3d
+- [x] PCB Layout/Capacitive coupling - assets capc_*; Board 1 U2 pcb/3d
+- [x] PCB Layout/Clearance - assets clear_*; Board 1 pcb/3d
+- [x] PCB Layout/Coplanar waveguide - assets cpwg_*; Board 1 GPS RF pcb/3d
+- [x] PCB Layout/Copper islands - assets island_*; Board 1 pcb/3d
+- [x] PCB Layout/Copper pour - assets pour_*; Board 1 + LC1 pcb
+- [x] PCB Layout/Courtyard - assets court_*; Board 1 pcb/3d
+- [x] PCB Layout/Critical analog track - assets critan_*; Carrier v3 pcb/3d
+- [x] PCB Layout/Crosstalk - assets xtalk_*; Board 1 pcb/3d (Carrier v3 note boards listed carrier: same logic)
+- [x] PCB Layout/DRC passes is not the same as good - assets drcgood_*, drc_vs_review_findings; Board 1 pcb/3d
+- [x] PCB Layout/Dielectric constant - assets dk_*, dielectric_constant_z0; Board 1 GPS pcb/3d
+- [x] PCB Layout/Differential signal - assets diff_*, differential_can_noise; Board 1 CAN pcb/3d
+- [x] PCB Layout/Edge clearance - assets edge_*, edge_clearance_board1; Board 1 pcb/3d
+- [x] PCB Layout/Electrical length - assets elen_*, electrical_length_gps; Board 1 GPS pcb/3d
+- [x] PCB Layout/Footprint - assets fp_*, footprint_pads_u9; Board 1 U9 pcb/3d
+- [x] PCB Layout/Freerouting - assets freer_*; Board 1 + Carrier v3 pcb/3d
+- [x] PCB Layout/GND stitching vias - assets stitch_*, stitching_vias_parallel; Board 1 pcb/3d
+- [x] PCB Layout/Grid router - assets grid_*; Board 1 pcb
+- [x] PCB Layout/Hatched copper pours - assets hatched_vs_solid_pour; not on any board (all pours solid), board views skipped
+- [x] PCB Layout/Isolation clearance - assets iso_*, isolation_ipc2221_b2; Carrier v3 U2 pcb/3d
+- [x] PCB Layout/JLC04161H-7628 stackup - assets stack_*, jlc04161h_7628_stackup; Board 1 pcb/3d
+- [x] PCB Layout/Keepout rule area - assets keepout_*; Board 1 pcb/3d
+- [x] PCB Layout/Land pattern verification - assets landpat_*, land_pattern_check_u2; Board 1 pcb/3d
+- [x] PCB Layout/Microstrip impedance - assets mstrip_*, microstrip_z0_vs_width; Board 1 pcb/3d
+- [x] PCB Layout/Mounting holes - assets mh_*, mounting_hole_sizes; Board 1 pcb/3d
+- [x] PCB Layout/NPTH and PTH - assets npth_*; Carrier v3 J8 + Board 1 MH3 pcb/3d
+- [x] PCB Layout/Neck-down - assets neck_*, neckdown_current_capacity; Board 1 pcb/3d
+- [x] PCB Layout/Netclass - assets netcls_*, netclass_board1_widths; Board 1 pcb/3d
+- [x] PCB Layout/Pad size - assets pad_*, pad_sizes_board1; Board 1 pcb/3d
+- [x] PCB Layout/Placement by noise and function - assets placement_noise_board1, place_*; Board 1
+- [x] PCB Layout/Plane splits - assets split_*, plane_split_return; Board 1 pcb/3d
+- [x] PCB Layout/Prepreg and core - assets prepreg_*; Board 1 pcb/3d
+- [x] PCB Layout/Reference designator - assets refdes_*; Board 1 pcb/3d
+- [x] PCB Layout/Return current path - assets retpath_*, return_path_frequency; Board 1 pcb/3d
+- [x] PCB Layout/Same-net via to pad spacing - assets svpad_*, samenet_via_pad_fnd020; Board 1 pcb/3d
+- [x] PCB Layout/Silkscreen - assets silk_*, silkscreen_fnd020_fixes; Board 1 pcb/3d
+- [x] PCB Layout/Slivers - assets sliver_*, copper_sliver; Board 1 pcb/3d
+- [x] PCB Layout/Solder mask dam - assets dam_*, solder_mask_dam_pitch; Board 1 pcb/3d
+- [x] PCB Layout/Solder mask - assets mask_*, solder_mask_openings; Board 1 pcb/3d
+- [x] PCB Layout/Solid ground plane - assets gndplane_*, solid_plane_loop_inductance; Board 1 pcb/3d
+- [x] PCB Layout/Stackup - assets stackup_*, board1_stackup_roles; Board 1 pcb/3d
+- [x] PCB Layout/Starved thermal relief - assets starved_*, starved_thermal_spokes; Carrier v3 pcb/3d
+- [x] PCB Layout/Teardrop - assets tear_*, teardrop_joint; Board 1 pcb/3d
+- [x] PCB Layout/Tented via - assets tent_*, tented_vs_open_via; Board 1 pcb/3d
+- [x] PCB Layout/Test points - assets tp_*, test_points_board1; Board 1 pcb/3d
+- [x] PCB Layout/Thermal relief - assets thermal_*, thermal_relief_spokes; Board 1 pcb/3d
+- [x] PCB Layout/Track width - assets tw_*, track_width_ipc2221; Board 1 pcb/3d
+- [x] PCB Layout/Via fence - assets fence_*, via_fence_spacing; Board 1 GPS (no fence used) pcb/3d
+- [x] PCB Layout/Via in pad - assets vip_*, via_in_pad_wicking; Board 1 pcb/3d
+- [x] PCB Layout/Via inductance - assets vind_*, via_inductance_length; Board 1 pcb/3d
+- [x] PCB Layout/Via - assets via_*, board1_via_sizes; Board 1 pcb/3d
+- [x] Power/Analog and digital supply split - assets adsplit_*, ferrite_split_impedance; Board 1 pcb/sch/3d
+- [x] Power/BATFET - assets batfet_*, batfet_ocp_fnd004; Board 1 pcb/sch/3d
+- [x] Power/Back-to-back MOSFETs - assets b2b_*, back_to_back_fets; LC1 pcb/sch (no LC1 3D render)
+- [x] Power/Battery charging CC-CV - assets cccv_*, cc_cv_lc1_2s; LC1 pcb/sch
+- [x] Power/Battery protection IC - assets prot_*, s8252_overcurrent; LC1 pcb/sch
+- [x] Power/Battery sag - assets sag_*, battery_sag_fire; LC1 pcb/sch
+- [x] Power/Boost converter - assets boost_*, boost_inductor_current; Board 1 pcb/sch/3d
+- [x] Power/Buck converter - assets buck_*, buck_inductor_current; Board 1 pcb/sch/3d
+- [x] Power/Bulk capacitance - assets bulk_*, bulk_cap_droop; Board 1 pcb/sch/3d
+- [x] Power/Compensation network - assets comp_*, compensation_type2_u9; Board 1 pcb/sch/3d
+- [x] Power/Copper weight - assets cuw_*, copper_weight_chg_sw; Board 1 pcb/sch/3d
+- [x] Power/Current limiting - assets ilim_*, efuse_ilim_tps26636; LC1 pcb/sch + Board 1 pcb/3d
+- [x] Power/Decoupling capacitor - assets decap_*, decoupling_cap_impedance; Board 1 pcb/sch/3d
+- [x] Power/Dropout voltage - assets dropout_*, ldo_dropout_lp2985; Carrier v3 pcb/3d (no Carrier schematic in KiCad 7)
+- [x] Power/Energy budget - assets energy_*, energy_budget_lc1; LC1 pcb/sch
+- [x] Power/Feedback divider - assets fbdiv_*, feedback_divider_buck; Board 1 pcb/sch/3d
+- [x] Power/Forced PWM mode - assets fpwm_*, fpwm_vs_pfm; Board 1 pcb/sch/3d
+- [x] Power/Hold-up capacitor - assets holdup_*, holdup_carrier_c1; Carrier v3 pcb/3d
+- [x] Power/Hot loop - assets hotloop_*, hot_loop_boost; Board 1 pcb/sch/3d
+- [x] Power/IR drop - assets irdrop_*, ir_drop_5v_sys_fnd002; Board 1 pcb/3d
+- [x] Power/Inductor saturation - assets isat_*, inductor_saturation_l1; Board 1 pcb/sch/3d
+- [x] Power/Inrush current - assets inrush_*, inrush_softstart_u9; Board 1 pcb/sch/3d
+- [x] Power/Junction temperature - assets tj_*, junction_temp_theta; LC1 pcb/sch
+- [x] Power/LDO - assets ldo_*, ldo_power_lp2985; Carrier v3 pcb/3d + LC1 pcb/sch
+- [x] Power/Li-ion 2S pack - assets pack2s_*, li_ion_2s_pack_lc1; LC1 pcb/sch
+- [x] Power/LiHV cell - assets lihv_*, lihv_vs_liion; Board 1 pcb/sch/3d
+- [x] Power/Load shedding - assets shed_*, load_shedding_ports; Board 1 pcb/sch/3d
+- [x] Power/Load switch - assets lsw_*, load_switch_limit_u12; Board 1 pcb/sch/3d
+- [x] Power/NTC temperature window - assets ntc_*, ntc_ts_divider_u8; Board 1 pcb/sch/3d
+- [x] Power/PMID capacitor loop - assets pmid_*, pmid_loop_fnd012; Board 1 pcb/sch/3d
+- [x] Power/Power budget - assets pbud_*, power_budget_lc1_peak; LC1 pcb/sch
+- [x] Power/Power path charger - assets ppath_*, power_path_bq25622; Board 1 pcb/sch/3d
+- [x] Power/Power pours - assets ppour_*, pour_vs_track_resistance; Board 1 pcb/3d
+- [x] Power/Right-half-plane zero - assets rhpz_*, rhp_zero_boost_u9; Board 1 pcb/sch/3d
+- [x] Power/Schottky OR diode - assets schor_*, schottky_or_carrier; Carrier v3 pcb/3d
+- [x] Power/Soft start - assets ss_*, soft_start_ramp; Board 1 pcb/sch/3d
+- [x] Power/Switch node - assets swnode_*, switch_node_boost; Board 1 pcb/sch/3d
+- [x] Power/Switching frequency - assets fsw_*, switching_freq_ripple_u9; Board 1 pcb/sch/3d
+- [x] Power/Teensy VIN VUSB pad - assets vusb_*, teensy_vin_vusb; Board 1 pcb/sch/3d
+- [x] Power/Thermal resistance - assets rth_*, thermal_resistance_chain; LC1 pcb/sch
+- [x] Power/Thermal shutdown - assets tsd_*, thermal_shutdown_cycle; LC1 pcb/sch
+- [x] Power/Thermal vias - assets thvia_*, thermal_vias_parallel; LC1 + Board 1 pcb
+- [x] Power/Trace current capacity - assets tcap_*, trace_current_lc1_fire; LC1 pcb/sch
+- [x] Power/Under-voltage lockout - assets uvlo_*, uvlo_divider_lc1; LC1 pcb/sch
+- [x] Power/Vias per amp - assets vpa_*, via_current_estimate; LC1 pcb/sch
+- [x] Power/eFuse - assets efuse_*, efuse_limit_latch; LC1 pcb/sch
+- [x] Pyro and launch safety/All-fire and no-fire current - assets allfire_*, allfire_nofire_currents; LC1 pcb/sch
+- [x] Pyro and launch safety/Arming plug - assets armplug_*, arming_plug_board1; Board 1 pcb/sch/3d
+- [x] Pyro and launch safety/Charger interlock - assets chgint_*, charger_interlock_lc1; LC1 pcb/sch
+- [x] Pyro and launch safety/Continuity sense - assets cont_*, continuity_classes_lc1; LC1 pcb/sch
+- [x] Pyro and launch safety/Cut set - assets cutset_*, cut_sets_lc1_model; LC1 pcb/sch
+- [x] Pyro and launch safety/Dead bus fire path - assets deadbus_*, dead_bus_fire_path; LC1 pcb/sch
+- [x] Pyro and launch safety/Dead-man LAUNCH button - assets deadman_*, deadman_launch_timeline; LC1 pcb/sch
+- [x] Pyro and launch safety/Dummy load - assets dummy_*, dummy_load_pulse_power2; Board 1 pcb/sch/3d
+- [x] Pyro and launch safety/FMEA - assets fmea_*, fmea_single_faults_lc1; LC1 pcb/sch
+- [x] Pyro and launch safety/Fire window one-shot - assets window_*, fire_window_rc_lc1; LC1 pcb/sch
+- [x] Pyro and launch safety/Flyback diode - assets flyback_*, flyback_clamp_pyro; Board 1 + LC1
+- [x] Pyro and launch safety/Formal model checking - assets formal_*, formal_model_states_lc1; LC1 pcb/sch
+- [x] Pyro and launch safety/Hardware sequencer - assets hwseq_*, hardware_sequencer_lc1; LC1 pcb/sch
+- [x] Pyro and launch safety/Key switch and ABORT - assets keyabort_*, key_abort_truth_table; LC1 pcb/sch
+- [x] Pyro and launch safety/Launch controller state machine - assets fsm_*, lc1_state_machine; LC1 pcb/sch
+- [x] Pyro and launch safety/Monte Carlo tolerance analysis - assets mc_*, monte_carlo_count_time; LC1 pcb/sch
+- [x] Pyro and launch safety/Partial power-down Ioff - assets ioff_*, ioff_partial_powerdown; LC1 pcb/sch
+- [x] Pyro and launch safety/Power-on reset - assets por_*, por_rc_lc1; LC1 pcb/sch
+- [x] Pyro and launch safety/Pulse power rating - assets pulse_*, pulse_power_rating; Board 1 pcb/sch/3d
+- [x] Pyro and launch safety/Pyro channel - assets pchan_*, pyro_channel_board1; Board 1 pcb/sch/3d
+- [x] Pyro and launch safety/Pyro current limiting resistor - assets plim_*, pyro_limiter_short_current; Board 1 pcb/sch/3d
+- [x] Pyro and launch safety/Range safety codes - assets range_*, range_safety_lc1_vs_nar; LC1 pcb/sch
+- [x] Pyro and launch safety/Ripple counter timer - assets ripple_*, ripple_counter_4060; LC1 pcb/sch
+- [x] Pyro and launch safety/Separation of measurement and firing - assets sep_*, separation_measure_fire; Carrier v3 + LC1
+- [x] Pyro and launch safety/Shorting plug - assets short_*, shorting_plug_induced; LC1 pcb/sch (shorting clip is procedural)
+- [x] Pyro and launch safety/Static bleed - assets bleed_*, static_bleed_rc; LC1 pcb/sch
+- [x] Pyro and launch safety/TVS diode - assets tvs_*, tvs_iv_smbj10ca; LC1 + Board 1
+- [x] Pyro and launch safety/Window comparator - assets wcomp_*, comparator_not_expired; LC1 pcb/sch
+- [x] Pyro and launch safety/Window watchdog - assets wdog_*, window_watchdog_tps3430; LC1 pcb/sch
+- [x] Pyro and launch safety/igniter - assets ign_*, igniter_energy_time; Board 1 pcb/sch/3d
+- [x] Sensors and measurement/ADS1220 - assets ads_*, ads1220_lsb_by_gain; Carrier v3 pcb/3d (no Carrier schematic)
+- [x] Sensors and measurement/Anti-alias filter - assets aa_*, anti_alias_rc_carrier; Carrier v3 pcb/3d
+- [x] Sensors and measurement/Barometer - assets baro_*, barometer_altitude_bmp581; Board 1 pcb/sch/3d
+- [x] Sensors and measurement/Biot-Savart law - assets biot_*, biot_savart_pyro_to_mag; Board 1 pcb/3d
+- [x] Sensors and measurement/Cold-junction compensation - assets cjc_*, cold_junction_type_k; Carrier v3 pcb/3d
+- [x] Sensors and measurement/Delta-sigma ADC - assets dsig_*, delta_sigma_bitstream; Carrier v3 pcb/3d
+- [x] Sensors and measurement/Hard-iron calibration - assets hardiron_*, hard_iron_offset; Board 1 pcb/sch/3d
+- [x] Sensors and measurement/IMU - assets imu_*, imu_gyro_integration; Board 1 pcb/sch/3d
+- [x] Sensors and measurement/Instrumentation amplifier - assets ina_*, inst_amp_ina333_lc1; LC1 pcb/sch
+- [x] Sensors and measurement/Load cell - assets lcell_*, load_cell_output; Carrier v3 pcb/3d
+- [x] Sensors and measurement/MAX31856 - assets max_*, max31856_carrier_tc; Carrier v3 pcb/3d
+- [x] Sensors and measurement/MEMS package stress - assets mems_*, mems_stress_fnd025; Board 1 pcb/sch/3d
+- [x] Sensors and measurement/Magnetometer - assets mag_*, magnetometer_heading; Board 1 pcb/sch/3d
+- [x] Sensors and measurement/Pressure transducer - assets press_*, pressure_transducer_divider; Carrier v3 pcb/3d
+- [x] Sensors and measurement/Programmable gain amplifier - assets pga_*, pga_range_vs_gain; Carrier v3 pcb/3d
+- [x] Sensors and measurement/Ratiometric measurement - assets ratio_*, ratiometric_load_cell; Carrier v3 pcb/3d
+- [x] Sensors and measurement/Sensor self-heating - assets selfheat_*, self_heating_bridge; Carrier v3 pcb/3d
+- [x] Sensors and measurement/Strain gauge - assets strain_*, strain_gauge_gf; Carrier v3 pcb/3d
+- [x] Sensors and measurement/Tare and calibration - assets tare_*, tare_load_cell; Carrier v3 pcb/3d
+- [x] Sensors and measurement/Thermocouple - assets tc_*, thermocouple_type_k; Carrier v3 pcb/3d
+- [x] Sensors and measurement/Voltage divider - assets div_*, voltage_divider_carrier; Carrier v3 pcb/3d
+- [x] Sensors and measurement/Wheatstone bridge - assets bridge_*, wheatstone_bridge_output; Carrier v3 pcb/3d
+- [x] Signals and isolation/CAN bus termination - assets canterm_*, can_termination_reflection; Board 3B pcb/sch (Board 1 has none by design)
+- [x] Signals and isolation/CAN bus - assets can_*, can_bus_dominant_recessive; Board 1 pcb/sch/3d
+- [x] Signals and isolation/CRC32 - assets crc_*, crc32_bitflip; LC1 pcb/sch
+- [x] Signals and isolation/Chassis bond - assets chassis_*, chassis_bond_j20; Carrier v3 pcb/3d
+- [x] Signals and isolation/Chip select - assets cs_*, spi_chip_select_board1; Board 1 pcb/sch/3d
+- [x] Signals and isolation/Common impedance coupling - assets cic_*, common_impedance_shunt; LC1 pcb/sch
+- [x] Signals and isolation/Common-mode voltage - assets cm_*, common_mode_can; Board 1 pcb/sch/3d
+- [x] Signals and isolation/Countdown dial - assets dial_*, countdown_dial_ladder; LC1 pcb/sch
+- [x] Signals and isolation/Ethernet - assets eth_*, ethernet_magnetics_link; LC1 pcb/sch
+- [x] Signals and isolation/Floating input - assets float_*, floating_input_drift; Board 1 pcb/sch/3d
+- [x] Signals and isolation/GPS antenna feed - assets gpsfeed_*, gps_bias_tee_l3; Board 1 pcb/sch/3d
+- [x] Signals and isolation/Galvanic isolation - assets galv_*, galvanic_isolation_offset; Carrier v3 pcb/3d
+- [x] Signals and isolation/Ground loop - assets gloop_*, ground_loop_emf; Carrier v3 pcb/3d
+- [x] Signals and isolation/I2C - assets i2c_*, i2c_pullup_rise_time; Board 1 pcb/sch/3d
+- [x] Signals and isolation/LC1 UDP link - assets udp_*, lc1_udp_datagram_size; LC1 pcb/sch
+- [x] Signals and isolation/LoRa radio link - assets lora_*, lora_time_on_air; Board 1 pcb/sch/3d
+- [x] Signals and isolation/Memory LCD - assets mlcd_*, memory_lcd_power; LC1 pcb/sch
+- [x] Signals and isolation/Optocoupler - assets opto_*, optocoupler_ctr_sync; Carrier v3 pcb/3d
+- [x] Signals and isolation/Pull-up resistor - assets pullup_*, pullup_rise_compare; Carrier v3 pcb/3d
+- [x] Signals and isolation/Quadrature encoder - assets enc_*, quadrature_encoder_ab; LC1 pcb/sch
+- [x] Signals and isolation/Reflection - assets refl_*, reflection_coefficient; Board 1 pcb/3d
+- [x] Signals and isolation/SPI - assets spi_*, spi_mode0_byte; Board 1 pcb/3d
+- [x] Signals and isolation/SYNC link Board 1 to box - assets sync_*, sync_pulse_timeline; Board 1 pcb/sch/3d
+- [x] Signals and isolation/Static IP addressing - assets sip_*, static_ip_subnet; LC1 pcb/sch
+- [x] Signals and isolation/Status lamps - assets lamps_*, lc1_status_lamps; LC1 pcb/sch

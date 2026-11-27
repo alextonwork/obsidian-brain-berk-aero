@@ -18,6 +18,17 @@ boards:
 > [!abstract] Definition
 > Wide copper areas ([[Copper pour|zones]]) used for power nets instead of traces, to carry amps with little drop and heat.
 
+## On our boards
+
+![[ppour_board1_pcb.png]]
+**Board 1 PCB.** 5V_SYS (green) and VSYS (magenta) are copper pours on F.Cu/B.Cu around U9 (TPS61088), not thin tracks.
+
+![[ppour_board1_3d.png]]
+**Board 1 3D.**
+
+![[pour_vs_track_resistance.gif]]
+**GIF.** $R=R_\square\,L/w$ with $R_\square\approx0.5$ mΩ for 1 oz: width is everything at amps.
+
 ## How it works (3 layers of "how?")
 
 - **How?** A zone fills a region with copper connected to one net.

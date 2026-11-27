@@ -17,6 +17,17 @@ boards:
 > [!abstract] Definition
 > A resistive foil sensor whose resistance changes in proportion to strain: $\Delta R / R = GF\,\varepsilon$.
 
+## On our boards
+
+![[strain_carrier_pcb.png]]
+**Carrier v3 PCB.** The strain gauges sit inside the load cell wired to J8.
+
+![[strain_carrier_3d.png]]
+**Carrier v3 3D.**
+
+![[strain_gauge_gf.gif]]
+**GIF.** Resistance changes are tiny (fractions of an ohm), so a bridge and high gain are needed.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Foil is etched in a long zig-zag so most of its length lies along the strain axis.

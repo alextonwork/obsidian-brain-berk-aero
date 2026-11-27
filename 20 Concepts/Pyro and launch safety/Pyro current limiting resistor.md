@@ -22,6 +22,20 @@ boards:
 > [!abstract] Definition
 > A series resistor in a [[Pyro channel|pyro channel]] that sets the fire current and limits it if the [[igniter]] or wiring is shorted. On [[Board 1]] it is **2× Bourns CRM2512-JW-4R7ELF in parallel per channel (2.35 Ω)**.
 
+## On our boards
+
+![[plim_board1_pcb.png]]
+**Board 1 PCB.** PYRO1_HI (green): the parallel limiter pair feeds J_PYRO1 (DEC-001, 2.35 Ω per channel).
+
+![[plim_board1_sch.png]]
+**Board 1 schematic.**
+
+![[plim_board1_3d.png]]
+**Board 1 3D.**
+
+![[pyro_limiter_short_current.gif]]
+**GIF.** $I=V/(R_{lim}+R_{load})$: the resistor sets the fire current and bounds the short-circuit current.
+
 ## How it works (3 layers of "how?")
 
 - **How?** It turns the pyro pack's low impedance into a defined current source: $I \approx V/R$.

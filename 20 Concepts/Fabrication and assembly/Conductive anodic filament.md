@@ -17,6 +17,14 @@ boards:
 > [!abstract] Definition
 > **CAF**: copper filaments that grow inside the [[FR-4|laminate]] along glass fibres between two conductors at different voltages (usually closely spaced [[Via|vias]]), eventually shorting them.
 
+## On our boards
+
+![[caf_board1_pcb.png]]
+**Board 1 PCB.** Closest via pair on different nets: hole-wall gap 0.47 mm (JLC rule: via hole-to-hole $\ge 0.2$ mm). Both nets highlighted.
+
+![[caf_filament_growth.gif]]
+**GIF.** A CAF filament grows along a glass fibre from cathode via to anode via under bias and humidity until it shorts them.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Drilling cracks the resin-glass bond, leaving a path along a fibre.

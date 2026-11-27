@@ -25,6 +25,17 @@ boards:
 
 ![[board1_in1_gnd_plane.png]]
 
+## On our boards
+
+![[solid_plane_loop_inductance.gif]]
+**GIF.** A plane right under the trace keeps the loop small. Rough $L\approx0.2\,\ell\,\ln(2s/w)$ nH/mm; the numbers are illustrative.
+
+![[gndplane_board1_pcb.png]]
+**Board 1 PCB.** Magenta = GND on the outer layers; In1 under everything is a solid GND plane (DEC-004 stackup).
+
+![[gndplane_board1_3d.png]]
+**Board 1 3D.**
+
 ## How it works (3 layers of "how?")
 
 - **How?** Every signal trace and the plane under it form a transmission line; the [[Return current path|return current]] flows in the plane directly beneath the trace.

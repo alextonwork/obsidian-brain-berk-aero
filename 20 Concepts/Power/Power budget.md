@@ -18,6 +18,17 @@ boards:
 > [!abstract] Definition
 > A table of every load's typical and peak current on each rail, used to size regulators, switches, traces and batteries.
 
+## On our boards
+
+![[pbud_lc1_pcb.png]]
+**LC1 PCB.** The V3V3 net (green) fanning out from U3 (TPS62177) to the consumers in the budget.
+
+![[pbud_lc1_sch.png]]
+**LC1 schematic.**
+
+![[power_budget_lc1_peak.gif]]
+**GIF.** Peak 3.3 V budget from spec/loads.yaml: lamps and buzzer dominate.
+
 ## How it works (3 layers of "how?")
 
 - **How?** List each board/part with typ and peak current.

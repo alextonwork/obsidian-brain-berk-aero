@@ -22,6 +22,17 @@ boards:
 > [!abstract] Definition
 > JLC's web-based design-for-manufacture checker (JLCDFM): upload [[Gerber files|Gerbers]], get a report of "danger" and "warning" items against their process.
 
+## On our boards
+
+![[jlcdfm_board1_pcb.png]]
+**Board 1 PCB.** Fine-pitch U8 (BQ25622) and U4 (BMP581) are where JLCDFM would flag track/pad/mask limits.
+
+![[jlcdfm_board1_3d.png]]
+**Board 1 3D.**
+
+![[jlc_dfm_board1_track_widths.gif]]
+**GIF.** Distribution of Board 1 track widths; the DFM check compares the smallest with the fab limit.
+
 ## How it works (3 layers of "how?")
 
 - **How?** bro uploads the release-candidate zip.

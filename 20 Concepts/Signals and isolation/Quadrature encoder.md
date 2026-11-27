@@ -19,6 +19,17 @@ boards:
 > [!abstract] Definition
 > A rotary knob with two switch outputs (A and B) 90° out of phase. The order in which they change tells the direction; the count of changes tells how far.
 
+## On our boards
+
+![[enc_lc1_pcb.png]]
+**LC1 PCB.** J11 view-knob encoder with 10 kΩ pull-ups (DEC-009).
+
+![[enc_lc1_sch.png]]
+**LC1 schematic.**
+
+![[quadrature_encoder_ab.gif]]
+**GIF.** Read the other channel on each edge of one: the sign gives direction.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Each detent closes and opens A and B in a Gray-code sequence 00→01→11→10.

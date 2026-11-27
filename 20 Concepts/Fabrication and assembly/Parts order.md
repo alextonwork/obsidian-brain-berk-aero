@@ -19,6 +19,17 @@ boards:
 > [!abstract] Definition
 > The non-PCB purchase list for integrating and building: [[Optocoupler|opto]] parts, connectors, caps, SD cards, [[Pyro current limiting resistor|pyro limiter]] resistors. Prepared around $128 (2026-11-10 review), waiting on bro.
 
+## On our boards
+
+![[parts_carrier_pcb.png]]
+**Carrier v3 PCB.** J1/J2 (24-pin sockets) and U2 (PC817C opto) are parts ordered separately from the bare PCB.
+
+![[parts_carrier_3d.png]]
+**Carrier v3 3D.**
+
+![[parts_order_carrier_v3_lines.gif]]
+**GIF.** First lines of the real carrier v3 parts-to-order list.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Collected from each thread's "to order" lists.

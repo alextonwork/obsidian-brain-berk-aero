@@ -19,6 +19,17 @@ boards:
 > [!abstract] Definition
 > Class 1 ceramic (also NP0): capacitance changes less than ±30 ppm/°C, has no DC-bias loss and no ageing. Low [[Dielectric constant|permittivity]], so small values only.
 
+## On our boards
+
+![[c0g_lc1_pcb.png]]
+**LC1 PCB.** C28 (220 nF C0G, 1210) and R59 (9.76 MΩ) form the fire-window RC on net CW (highlighted).
+
+![[c0g_lc1_sch.png]]
+**LC1 schematic.** C28 (220 nF C0G) charges through R59 (9.76 MΩ): $\tau = R C \approx 2.1\,\text{s}$.
+
+![[c0g_dc_bias_vs_x7r.gif]]
+**GIF.** With C0G the window time stays $\tau = RC$ at any voltage; an X7R part would lose capacitance as CW charges (illustrative curve).
+
 ## How it works (3 layers of "how?")
 
 - **How?** Paraelectric (not ferroelectric) ceramic, so no domains to align.

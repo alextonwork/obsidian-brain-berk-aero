@@ -19,6 +19,17 @@ boards:
 > [!abstract] Definition
 > The drop in battery terminal voltage under load because of the cell's internal resistance: $V = V_{oc} - I R_{int}$, worse when cold.
 
+## On our boards
+
+![[sag_lc1_pcb.png]]
+**LC1 PCB.** Fire current from BAT_P through F1 (8 A fuse) toward U5 (TPS26636 eFuse).
+
+![[sag_lc1_sch.png]]
+**LC1 schematic.** Pack input path.
+
+![[battery_sag_fire.gif]]
+**GIF.** $\Delta V=I\,(R_{cells}+R_{FET})$: about 0.23 V at 4.81 A (cell resistance assumed).
+
 ## How it works (3 layers of "how?")
 
 - **How?** Each cell has an internal resistance (LC ledger: 0.04-0.3 Ω for the pack, cold worst).

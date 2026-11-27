@@ -22,6 +22,20 @@ boards:
 > [!abstract] Definition
 > A thermistor (negative temperature coefficient) on the battery, read by the charger's TS pin through a [[Voltage divider|resistor divider]], so charging only happens between a cold and a hot threshold.
 
+## On our boards
+
+![[ntc_board1_pcb.png]]
+**Board 1 PCB.** CHG_TS (green): R4/R5 plus the pack NTC on J_BATT_NTC1.
+
+![[ntc_board1_sch.png]]
+**Board 1 schematic.** TS divider into U8 (BQ25622).
+
+![[ntc_board1_3d.png]]
+**Board 1 3D.**
+
+![[ntc_ts_divider_u8.gif]]
+**GIF.** The charger compares this ratio with fixed thresholds to stop charging when the cell is too cold or hot (thresholds: BQ25622 datasheet).
+
 ## How it works (3 layers of "how?")
 
 - **How?** The NTC resistance falls with temperature: $R(T)=R_{25}\,e^{\beta(1/T-1/T_{25})}$.

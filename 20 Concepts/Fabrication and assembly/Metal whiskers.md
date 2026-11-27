@@ -19,6 +19,17 @@ boards:
 > [!abstract] Definition
 > Hair-like metal crystals (tin, zinc, cadmium) that grow spontaneously from plated surfaces under internal stress and can short adjacent conductors.
 
+## On our boards
+
+![[whisker_carrier_pcb.png]]
+**Carrier v3 PCB.** Board finish is leaded HASL (Pb in Sn slows whiskers); part finishes like U1 (LP2985) are not controlled.
+
+![[whisker_carrier_3d.png]]
+**Carrier v3 3D.**
+
+![[metal_whisker_growth.gif]]
+**GIF.** Whiskers grow slowly on pure tin; lead in the finish suppresses (not removes) them.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Compressive stress in the plating (from intermetallic growth, scratches, bending) is relieved by extruding a filament.

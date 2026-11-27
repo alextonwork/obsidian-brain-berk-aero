@@ -19,6 +19,17 @@ boards:
 > [!abstract] Definition
 > The coloured polymer layer over the copper, with openings only where parts are soldered.
 
+## On our boards
+
+![[mask_board1_pcb.png]]
+**Board 1 PCB.** Pads of C17/C18 (22 µF) are mask openings; tracks and tented vias stay under mask.
+
+![[mask_board1_3d.png]]
+**Board 1 3D.** Green mask with silver pads.
+
+![[solder_mask_openings.gif]]
+**GIF.** Mask keeps solder on the pads and protects the rest of the copper.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Applied as liquid photo-imageable ink, exposed and developed.

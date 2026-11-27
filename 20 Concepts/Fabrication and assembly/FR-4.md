@@ -20,6 +20,17 @@ boards:
 > [!abstract] Definition
 > The standard PCB laminate: woven fibreglass cloth in flame-retardant epoxy resin. $\varepsilon_r \approx 4.2$-4.6, glass transition 130-180 °C.
 
+## On our boards
+
+![[fr4_board1_pcb.png]]
+**Board 1 PCB.** The whole 74 x 140 mm board is 4 layers of FR-4, 1.6 mm thick (JLC04161H-7628 stackup).
+
+![[fr4_board1_3d.png]]
+**Board 1 3D.** Green solder mask over FR-4.
+
+![[fr4_modulus_vs_temperature.gif]]
+**GIF.** FR-4 softens quickly above its glass transition $T_g$; keep reflow time above it short.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Glass cloth (style [[JLC04161H-7628 stackup|7628]], 2116, 1080...) is impregnated with resin.

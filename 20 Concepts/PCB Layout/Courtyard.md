@@ -17,6 +17,17 @@ boards:
 > [!abstract] Definition
 > The [[Keepout rule area|keep-out]] [[Board outline|outline]] around a footprint that no other part's courtyard may overlap.
 
+## On our boards
+
+![[court_board1_pcb.png]]
+**Board 1 PCB.** Yellow outlines show each 2512 resistor R_PYRO3 and R_PYRO4 with space left between their courtyards.
+
+![[court_board1_3d.png]]
+**Board 1 3D.**
+
+![[courtyard_overlap.gif]]
+**GIF.** Move two parts together until their courtyards overlap and the DRC flags it.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Drawn on the F.Courtyard/B.Courtyard layer of each footprint.

@@ -17,6 +17,20 @@ boards:
 > [!abstract] Definition
 > The current spike when a discharged capacitor is suddenly connected to a supply: $i = C\,dv/dt$, limited only by source and wiring resistance.
 
+## On our boards
+
+![[inrush_board1_pcb.png]]
+**Board 1 PCB.** C14 (47 nF) on BOOST_SS sets how fast U9 (TPS61088) ramps its output.
+
+![[inrush_board1_sch.png]]
+**Board 1 schematic.**
+
+![[inrush_board1_3d.png]]
+**Board 1 3D.**
+
+![[inrush_softstart_u9.gif]]
+**GIF.** $I=C\,dV/dt$: a slower ramp means a smaller inrush into the output caps.
+
 ## How it works (3 layers of "how?")
 
 - **How?** At plug-in the cap looks like a short.

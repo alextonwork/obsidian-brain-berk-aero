@@ -21,6 +21,17 @@ boards:
 > [!abstract] Definition
 > [[LC1]]'s twelve front-panel LEDs in one row, in panel order: POWER, CHG, ARMED, HOT, SAFE, CONT green, CONT red, READY, HOLD, COUNTDOWN, [[Key switch and ABORT|ABORT]], FAULT.
 
+## On our boards
+
+![[lamps_lc1_pcb.png]]
+**LC1 PCB.** The 12 lamps sit in one row on the board edge for light pipes (DEC-016).
+
+![[lamps_lc1_sch.png]]
+**LC1 schematic.**
+
+![[lc1_status_lamps.gif]]
+**GIF.** ARMED and HOT are driven by hardware (ARM rail, HS_EN), so they tell the truth even if firmware hangs.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Four are hardware-driven: POWER (MAIN rail), ARMED (ARM rail), HOT (FIRE+ above about 4.5 V) and CHG (charger STAT).

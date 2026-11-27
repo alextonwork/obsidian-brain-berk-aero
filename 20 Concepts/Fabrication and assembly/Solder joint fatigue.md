@@ -17,6 +17,17 @@ boards:
 > [!abstract] Definition
 > Cracking of solder joints from repeated strain: thermal cycling (different expansion of part and board) or vibration (board flex).
 
+## On our boards
+
+![[fatigue_board1_pcb.png]]
+**Board 1 PCB.** R_PYRO3/R_PYRO4 (2512 resistors, 6.3 mm long) have the largest expansion mismatch and the shortest thermal-cycle life on the board.
+
+![[fatigue_board1_3d.png]]
+**Board 1 3D.**
+
+![[solder_joint_fatigue_cycles.gif]]
+**GIF.** $N_f \propto \Delta T^{-2}$: longer parts and bigger swings crack joints sooner.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Each cycle plastically deforms the solder a little.

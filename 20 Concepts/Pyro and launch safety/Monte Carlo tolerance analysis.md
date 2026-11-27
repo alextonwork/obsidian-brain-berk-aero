@@ -20,6 +20,17 @@ boards:
 > [!abstract] Definition
 > Estimating the spread of a circuit's output by simulating it thousands of times with each component value drawn randomly from its tolerance distribution.
 
+## On our boards
+
+![[mc_lc1_pcb.png]]
+**LC1 PCB.** U6 (74HC4060) oscillator parts: their tolerances drive the spread.
+
+![[mc_lc1_sch.png]]
+**LC1 schematic.**
+
+![[monte_carlo_count_time.gif]]
+**GIF.** Random R, C, k and threshold draws (analysis/mc_timers.py): all 10 000 count times land between 8 s and 13 s.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Model the output as a function of component values (e.g. $T = 8192\,k R_t C_t$).

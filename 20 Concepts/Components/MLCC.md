@@ -22,6 +22,26 @@ boards:
 > [!abstract] Definition
 > **Multilayer ceramic capacitor**: dozens to hundreds of thin ceramic dielectric layers interleaved with metal electrodes, sintered into a block. The default [[Decoupling capacitor|decoupling]] and bulk capacitor on all three boards.
 
+## On our boards
+
+![[mlcc_board1_pcb.png]]
+**Board 1 PCB.** MLCCs C17/C18/C19 (22 µF) and C21 (10 µF) around the 5 V rail.
+
+![[mlcc_board1_sch.png]]
+**Board 1 schematic.** The same MLCC bank.
+
+![[mlcc_board1_3d.png]]
+**Board 1 3D.** Brown 1206/0805 chips are MLCCs.
+
+![[mlcc_carrier_pcb.png]]
+**Carrier v3 PCB.** C4 (1 µF) and C5 (4.7 µF): the same multilayer ceramic in a leaded disc package.
+
+![[mlcc_carrier_3d.png]]
+**Carrier v3 3D.** C4 and C5 on the hand-solder board.
+
+![[mlcc_layers_stack.gif]]
+**GIF.** Interleaved electrodes in parallel: $C = N\,\varepsilon_0\varepsilon_r A/d$, so more layers give more capacitance in the same body.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Capacitance $C = \varepsilon_0\varepsilon_r N A/d$ grows with layer count and [[Dielectric constant|permittivity]].

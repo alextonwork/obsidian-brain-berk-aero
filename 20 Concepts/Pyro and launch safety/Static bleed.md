@@ -17,6 +17,17 @@ boards:
 > [!abstract] Definition
 > A high-value resistor (or path) that lets static charge on [[igniter]] leads drain away instead of building up a voltage across the initiator.
 
+## On our boards
+
+![[bleed_lc1_pcb.png]]
+**LC1 PCB.** 100 kΩ bleeds on FIRE_P (green) and FIRE_N (magenta): inside the 10k-100k range of SRC-128 13.3.1.6.
+
+![[bleed_lc1_sch.png]]
+**LC1 schematic.**
+
+![[static_bleed_rc.gif]]
+**GIF.** $\tau=RC$: the bleed drains static in milliseconds while drawing only µA in normal use.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Static on long leads can reach kilovolts.

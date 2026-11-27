@@ -21,6 +21,23 @@ boards:
 > [!abstract] Definition
 > A **low-dropout linear regulator**: a pass transistor in series with the load, controlled by an error amplifier, that drops the extra voltage as heat. "Low dropout" means it keeps regulating with only a small difference between input and output.
 
+## On our boards
+
+![[ldo_carrier_pcb.png]]
+**Carrier v3 PCB.** U1 (LP2985-5.0) for a quiet +5VA rail (magenta).
+
+![[ldo_carrier_3d.png]]
+**Carrier v3 3D.**
+
+![[ldo_lc1_pcb.png]]
+**LC1 PCB.** U4 (TPS70933) makes the 3.3 V ARM rail (green), enabled by ARM_EN.
+
+![[ldo_lc1_sch.png]]
+**LC1 schematic.**
+
+![[ldo_power_lp2985.gif]]
+**GIF.** An LDO burns $(V_{in}-V_{out})I$ as heat; quiet output, poor efficiency at large drop.
+
 ## How it works (3 layers of "how?")
 
 - **How?** An error amplifier compares a divided-down output against an internal reference.

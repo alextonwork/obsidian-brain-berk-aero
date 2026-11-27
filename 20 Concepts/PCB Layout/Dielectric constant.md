@@ -19,6 +19,17 @@ boards:
 > [!abstract] Definition
 > Relative permittivity $\\varepsilon_r$ of the PCB insulation: how much it slows signals and increases capacitance compared with vacuum. [[FR-4]] is about 4.2-4.6.
 
+## On our boards
+
+![[dk_board1_pcb.png]]
+**Board 1 PCB.** GPS_RF_IN (green, 0.36 mm): its 51 Ω design uses $E_r=4.4$ for the 7628 prepreg (DEC-004).
+
+![[dk_board1_3d.png]]
+**Board 1 3D.**
+
+![[dielectric_constant_z0.gif]]
+**GIF.** Higher $E_r$ lowers $Z_0$: the 0.36 mm feed is 51 Ω only if the fab really uses $E_r\approx4.4$ (Hammerstad-Jensen, same as rework/scripts/z.py).
+
 ## How it works (3 layers of "how?")
 
 - **How?** Signal speed $v = c/\sqrt{\varepsilon_{eff}}$.

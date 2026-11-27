@@ -23,6 +23,20 @@ boards:
 > [!abstract] Definition
 > The one-wire time-alignment link from [[Board 1]] ([[VTVL avionics system|VTVL]] flight computer) to the [[Static test measurement box|static test box]]. At the ignition command Board 1 sends a ~10 ms high pulse; the box's [[Teensy 4.1|Teensy]] timestamps the edge with `micros()` and writes a `sync` flag into its CSV, so thrust and flight-computer logs can be lined up.
 
+## On our boards
+
+![[sync_board1_pcb.png]]
+**Board 1 PCB.** SYNC_MCU through R56 (1 kΩ) to J_BOX1; R55 (100 kΩ) keeps it low at reset.
+
+![[sync_board1_sch.png]]
+**Board 1 schematic.**
+
+![[sync_board1_3d.png]]
+**Board 1 3D.**
+
+![[sync_pulse_timeline.gif]]
+**GIF.** One edge timestamps ignition in the box log without joining the grounds (opto U2 on the carrier).
+
 ## How it works (3 layers of "how?")
 
 - **How?** Board 1: SYNC_MCU is Teensy pin 3, 100 kΩ [[Pull-up resistor|pull-down]]. One branch goes through 100 Ω to the J_SIG SYNC bus ([[Board 2 perception board|Boards 2/3]]); a second branch goes through **1 kΩ** to **J_BOX1** (JST-GH 2-pin: 1 = SYNC_BOX, 2 = GND).

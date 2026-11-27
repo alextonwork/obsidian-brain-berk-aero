@@ -20,6 +20,17 @@ boards:
 > [!abstract] Definition
 > The **bill of materials**: every part, its quantity, [[Reference designator|reference designators]], value, footprint and an orderable part number.
 
+## On our boards
+
+![[bom_board1_pcb.png]]
+**Board 1 PCB.** One BOM line groups identical parts: R_PYRO1-R_PYRO4 (4.7 Ω) share a line with qty 4.
+
+![[bom_board1_3d.png]]
+**Board 1 3D.** Same parts in the render.
+
+![[bom_board1_top_lines.gif]]
+**GIF.** Board 1 BOM lines ranked by quantity (counted from the PCB; 100 nF and 10 µF lines lead).
+
 ## How it works (3 layers of "how?")
 
 - **How?** Generated from the schematic symbols' fields.

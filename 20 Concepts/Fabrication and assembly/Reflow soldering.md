@@ -18,6 +18,17 @@ boards:
 > [!abstract] Definition
 > Melting pre-applied [[Solder paste stencil|solder paste]] on all [[Pad size|pads]] at once by heating the whole board through a temperature profile (preheat, soak, reflow peak, cool).
 
+## On our boards
+
+![[reflow_board1_pcb.png]]
+**Board 1 PCB.** Reflowed parts with exposed pads: U8 (BQ25622) and U9 (TPS61088) need enough time above 217 °C for the big pad to melt.
+
+![[reflow_board1_3d.png]]
+**Board 1 3D.**
+
+![[reflow_profile_sac305.gif]]
+**GIF.** The oven ramps the whole board through preheat and soak to a short peak above the solder melting point.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Preheat evaporates solvents and activates flux.

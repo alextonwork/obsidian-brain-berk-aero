@@ -20,6 +20,20 @@ boards:
 > [!abstract] Definition
 > A power resistor (1 Ω here) wired in place of the [[igniter]] for testing, so the [[Dead bus fire path|fire path]] can be exercised at full current with nothing energetic connected.
 
+## On our boards
+
+![[dummy_board1_pcb.png]]
+**Board 1 PCB.** Silk: "PYRO: DUMMY LOAD ONLY UNTIL REVIEWED"; the channel is bench-tested with a dummy resistor instead of an e-match.
+
+![[dummy_board1_sch.png]]
+**Board 1 schematic.**
+
+![[dummy_board1_3d.png]]
+**Board 1 3D.**
+
+![[dummy_load_pulse_power2.gif]]
+**GIF.** At 12.6 V: ~16.6 W per part in the pair vs ~34 W in the old single 2.2 Ω (DEC-001). The board stays dummy-only until the pyro review (FND-016).
+
 ## How it works (3 layers of "how?")
 
 - **How?** Wire a 1 Ω power resistor to the pyro terminals.

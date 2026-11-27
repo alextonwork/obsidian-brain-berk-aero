@@ -17,6 +17,17 @@ boards:
 > [!abstract] Definition
 > Measuring a sensor against the **same** voltage that powers it, so supply changes cancel out of the result.
 
+## On our boards
+
+![[ratio_carrier_pcb.png]]
+**Carrier v3 PCB.** AVDD_SEL (green) is both the load-cell excitation on J8 and the ADC supply chosen on J4.
+
+![[ratio_carrier_3d.png]]
+**Carrier v3 3D.**
+
+![[ratiometric_load_cell.gif]]
+**GIF.** $\text{code}\propto V_{out}/V_{ref}=k$: supply ripple shows up in both and divides out (when the ADC reference is AVDD).
+
 ## How it works (3 layers of "how?")
 
 - **How?** The [[Load cell|load cell]] is excited by AVDD_SEL, and the [[ADS1220]] uses the same AVDD_SEL as its reference (REFP0), with REFN0 = GND.

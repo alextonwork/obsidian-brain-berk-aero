@@ -21,6 +21,17 @@ boards:
 > [!abstract] Definition
 > How much current a PCB trace can carry for a given temperature rise, from IPC-2221 (older) or IPC-2152 (newer, more accurate) charts.
 
+## On our boards
+
+![[tcap_lc1_pcb.png]]
+**LC1 PCB.** FUSED (green) and BAT_P (magenta) carry the fire current; trace_check rates them for 5.15 A, 1.8 s.
+
+![[tcap_lc1_sch.png]]
+**LC1 schematic.**
+
+![[trace_current_lc1_fire.gif]]
+**GIF.** For a steady 10 °C rise 0.8 mm carries ~2 A; the fire pulse is short (1.8 s), which is why trace_check also does a pulse/fusing estimate.
+
 ## How it works (3 layers of "how?")
 
 - **How?** IPC-2221: $I = k\,\Delta T^{0.44}A^{0.725}$ with $A$ in mil² and $k = 0.048$ (outer) or 0.024 (inner).

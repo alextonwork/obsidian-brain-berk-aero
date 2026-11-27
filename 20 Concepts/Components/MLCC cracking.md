@@ -20,6 +20,23 @@ boards:
 > [!abstract] Definition
 > Cracks in a [[MLCC|ceramic capacitor]] body from board flex (flex cracks, at the terminations) or thermal shock (from soldering). A cracked MLCC may work at first, then fail short as moisture and bias grow a conductive path.
 
+## On our boards
+
+![[mlcc_crack_lc1_pcb.png]]
+**LC1 PCB.** C28 (220 nF, 1210) is the longest ceramic chip on the board, so the most flex-sensitive.
+
+![[mlcc_crack_lc1_sch.png]]
+**LC1 schematic.** C28 (220 nF C0G) in the fire-window timer.
+
+![[mlcc_crack_board1_pcb.png]]
+**Board 1 PCB.** C47 (10 µF 1206) near the pyro terminals, the largest MLCC there.
+
+![[mlcc_crack_board1_3d.png]]
+**Board 1 3D.** C47 in the r37 render.
+
+![[mlcc_cracking_flex.gif]]
+**GIF.** As the board bends, the strain across a chip grows with its length, so the 1210 cracks before the 0603.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Ceramic is strong in compression, weak in tension.

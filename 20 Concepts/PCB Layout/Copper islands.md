@@ -17,6 +17,17 @@ boards:
 > [!abstract] Definition
 > Isolated pieces of copper left by a [[Copper pour|pour]] that connect to nothing (or to their net by a single thin neck).
 
+## On our boards
+
+![[island_board1_pcb.png]]
+**Board 1 PCB.** GND pour (dimmed) between tracks near U14 (74LVC1G32); stitching vias keep each piece tied down.
+
+![[island_board1_3d.png]]
+**Board 1 3D.**
+
+![[copper_island_floating.gif]]
+**GIF.** A pour piece connected to nothing floats; remove it or tie it to the net.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Pours flood every gap including tiny ones.

@@ -20,6 +20,17 @@ boards:
 > [!abstract] Definition
 > A [[Thermal relief|thermal relief]] where fewer spokes than required actually connect, because other copper blocks the rest.
 
+## On our boards
+
+![[starved_thermal_spokes.gif]]
+**GIF.** Neighbouring copper cuts off spokes; with fewer than 2 left, Board 1 DRC (min_resolved_spokes = 2) reports a starved thermal.
+
+![[starved_carrier_pcb.png]]
+**Carrier v3 PCB.** THT pins of J8 (load-cell terminal): where a pour meets them, spokes carry the connection. The repo CLAUDE.md notes `min_resolved_spokes 1` syntax in the .kicad_dru.
+
+![[starved_carrier_3d.png]]
+**Carrier v3 3D.**
+
 ## How it works (3 layers of "how?")
 
 - **How?** Tracks or [[Clearance|clearances]] cut the [[Copper pour|pour]] around the pad.

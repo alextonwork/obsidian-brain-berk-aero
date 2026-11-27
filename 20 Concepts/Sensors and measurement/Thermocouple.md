@@ -19,6 +19,17 @@ boards:
 > [!abstract] Definition
 > Two dissimilar metal wires joined at a hot junction. A temperature difference along the wires makes a small voltage (Seebeck effect, about 41 µV/°C for type K).
 
+## On our boards
+
+![[tc_carrier_pcb.png]]
+**Carrier v3 PCB.** TC1 header J14; the probe wires land on the breakout, not on the carrier.
+
+![[tc_carrier_3d.png]]
+**Carrier v3 3D.**
+
+![[thermocouple_type_k.gif]]
+**GIF.** About 41 µV/°C: the two metals make the voltage, set by the temperature difference along the wire.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Each metal has a different Seebeck coefficient; the net EMF depends on the temperature difference between the hot junction and where the wires meet copper (the cold junction).

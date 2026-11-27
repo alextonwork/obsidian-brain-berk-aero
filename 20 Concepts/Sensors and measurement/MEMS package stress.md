@@ -18,6 +18,20 @@ boards:
 > [!abstract] Definition
 > Mechanical stress on a MEMS sensor package (from copper steps, solder, [[Via|vias]] or traces under it, or board flex) that bends the tiny silicon structure and shifts its offset.
 
+## On our boards
+
+![[mems_board1_pcb.png]]
+**Board 1 PCB.** U2 (BMI088): SCK/MISO vias now sit at the east body edge, outside the keepout (FND-025 residual).
+
+![[mems_board1_sch.png]]
+**Board 1 schematic.**
+
+![[mems_board1_3d.png]]
+**Board 1 3D.**
+
+![[mems_stress_fnd025.gif]]
+**GIF.** Copper and vias under an LGA MEMS part stress the die and shift its offset; the datasheet marks the area as a wiring no-go.
+
 ## How it works (3 layers of "how?")
 
 - **How?** A MEMS [[IMU|accelerometer]] or [[Pressure transducer|pressure sensor]] measures µm-scale motion of a proof mass or membrane.

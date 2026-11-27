@@ -20,6 +20,23 @@ boards:
 > [!abstract] Definition
 > Class 2 [[MLCC|MLCCs]] ([[X7R and X5R dielectrics|X5R]]/X7R) lose capacitance as DC voltage is applied, often 50-80 % at rated voltage in small packages, because the ferroelectric dielectric's [[Dielectric constant|permittivity]] falls with field strength.
 
+## On our boards
+
+![[mlcc_bias_board1_pcb.png]]
+**Board 1 PCB.** Three 22 µF caps C17/C18/C19 on 5V_SYS (highlighted): nominal 66 µF, but less once 5 V is applied.
+
+![[mlcc_bias_board1_sch.png]]
+**Board 1 schematic.** C17-C19 (22 µF 16 V X5R) at the boost output.
+
+![[mlcc_bias_board1_3d.png]]
+**Board 1 3D.** The three 1206 output caps.
+
+![[mlcc_bias_lc1_pcb.png]]
+**LC1 PCB.** C8/C9 (22 µF 1206) on CHG_SYS.
+
+![[mlcc_dc_bias_22u.gif]]
+**GIF.** Effective capacitance of a Class 2 MLCC falls as DC bias rises: $C_{eff} = C_0 \cdot f(V)$ (curve illustrative; read the maker curve for exact values).
+
 ## How it works (3 layers of "how?")
 
 - **How?** BaTiO₃-based dielectrics have domains that align with the applied field.

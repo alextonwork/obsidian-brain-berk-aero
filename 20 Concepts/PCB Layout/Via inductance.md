@@ -15,6 +15,17 @@ boards:
 > [!abstract] Definition
 > The small series inductance of a via barrel, roughly $L \approx 0.2\,h[\ln(4h/d)+1]$ nH with $h$ and $d$ in mm.
 
+## On our boards
+
+![[vind_board1_pcb.png]]
+**Board 1 PCB.** Bypass caps drop to the In1 GND plane, so the effective via length is the 0.2104 mm prepreg, not 1.6 mm.
+
+![[vind_board1_3d.png]]
+**Board 1 3D.**
+
+![[via_inductance_length.gif]]
+**GIF.** A 0.3 mm via is ~0.1 nH to In1 but ~1.3 nH through the full 1.6 mm board.
+
 ## How it works (3 layers of "how?")
 
 - **How?** A via is a short wire.

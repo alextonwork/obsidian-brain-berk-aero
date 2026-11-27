@@ -18,6 +18,17 @@ boards:
 > [!abstract] Definition
 > A 120 Ω resistor across [[CAN bus|CAN_H]] and CAN_L at **each of the two physical ends** of the bus, matching the twisted pair's [[Microstrip impedance|characteristic impedance]] so edges are absorbed instead of reflected.
 
+## On our boards
+
+![[canterm2_board3b_pcb.png]]
+**Board 3B PCB.** Split termination: R19 + R20 (60.4 Ω each = 121 Ω) with C46 (4.7 nF) from CAN_MID to GND at this bus end.
+
+![[canterm2_board3b_sch.png]]
+**Board 3B schematic.**
+
+![[can_termination_reflection.gif]]
+**GIF.** Board 1 is mid-bus with no 120 Ω (CAN-001); Boards 2/3 terminate the ends.
+
 ## How it works (3 layers of "how?")
 
 - **How?** A signal edge travelling down a line sees the line's impedance $Z_0$ (about 120 Ω for twisted pair).

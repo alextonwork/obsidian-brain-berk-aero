@@ -16,6 +16,20 @@ boards:
 > [!abstract] Definition
 > A converter or switch feature that ramps its output up slowly at turn-on.
 
+## On our boards
+
+![[ss_board1_pcb.png]]
+**Board 1 PCB.** C14 (47 nF) on the soft-start pin of U9 (TPS61088).
+
+![[ss_board1_sch.png]]
+**Board 1 schematic.**
+
+![[ss_board1_3d.png]]
+**Board 1 3D.**
+
+![[soft_start_ramp.gif]]
+**GIF.** The SS cap charges from a small current, so the reference and the output ramp up slowly.
+
 ## How it works (3 layers of "how?")
 
 - **How?** A capacitor on the SS pin is charged by a small current source.

@@ -20,6 +20,14 @@ boards:
 > [!abstract] Definition
 > JLCPCB's published manufacturing limits for standard orders: minimum track/space, drill, [[Annular ring|annular ring]], via-to-via, copper-to-edge, silkscreen size and slot widths.
 
+## On our boards
+
+![[jlccap_lc1_pcb.png]]
+**LC1 PCB.** U13 (STM32G071, 0.5 mm pitch) is the densest area; tracks and gaps must stay above JLC limits (track/gap $\ge 0.09$ mm).
+
+![[jlc_capabilities_board1_vs_limits.gif]]
+**GIF.** Board 1 smallest track, via pad, drill and ring beside the JLC published minimums.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Published as a capabilities table on their website.

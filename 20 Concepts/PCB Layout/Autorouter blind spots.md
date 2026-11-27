@@ -21,6 +21,17 @@ boards:
 > [!abstract] Definition
 > What an autorouter ([[Freerouting]] here) does not know: [[Hot loop|hot loops]], [[Return current path|return paths]], analog criticality, current capacity, thermal, mechanical stress.
 
+## On our boards
+
+![[autorouter_board1_pcb.png]]
+**Board 1 PCB.** The boost hot loop (U9, L_BOOST1 (1 µH), C17 (22 µF)) was kept small by hand; an autorouter does not rank loop area.
+
+![[autorouter_board1_3d.png]]
+**Board 1 3D.**
+
+![[autorouter_loop_area.gif]]
+**GIF.** A DRC-clean autorouted path can still enclose a large current loop.
+
 ## How it works (3 layers of "how?")
 
 - **How?** It sees nets and clearance rules only.

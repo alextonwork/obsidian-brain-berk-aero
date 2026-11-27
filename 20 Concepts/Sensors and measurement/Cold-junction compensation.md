@@ -18,6 +18,17 @@ boards:
 > [!abstract] Definition
 > Correcting a thermocouple reading for the temperature of the point where its wires join the copper circuit, which is measured separately.
 
+## On our boards
+
+![[cjc2_carrier_pcb.png]]
+**Carrier v3 PCB.** TC1 header J14, one of four MAX31856 breakouts (J14-J17); the carrier keeps each module's cold-junction sensor at an even temperature (DEC-06).
+
+![[cjc2_carrier_3d.png]]
+**Carrier v3 3D.**
+
+![[cold_junction_type_k.gif]]
+**GIF.** The chip adds back the measured cold-junction temperature, so a hot spot on the module is a direct error.
+
 ## How it works (3 layers of "how?")
 
 - **How?** The TC voltage only tells the *difference* between hot and cold junction.

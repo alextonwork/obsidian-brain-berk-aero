@@ -19,6 +19,20 @@ boards:
 > [!abstract] Definition
 > A two-wire bus (SDA data, SCL clock), open-drain with [[Pull-up resistor|pull-ups]], where each device has a 7-bit address.
 
+## On our boards
+
+![[i2c2_board1_pcb.png]]
+**Board 1 PCB.** R25/R26 (2.2 kΩ) pull up I2C_SDA/SCL near A1 (Teensy 4.1); the bus runs to U4 (BMP581), U5 (MMC5983MA) and U8 (BQ25622).
+
+![[i2c2_board1_sch.png]]
+**Board 1 schematic.**
+
+![[i2c2_board1_3d.png]]
+**Board 1 3D.**
+
+![[i2c_pullup_rise_time.gif]]
+**GIF.** Open-drain lines rise only through the pull-up: smaller R = faster edge, more sink current.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Lines are pulled high by resistors; any device can pull low.

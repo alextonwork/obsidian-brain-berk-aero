@@ -16,6 +16,17 @@ boards:
 > [!abstract] Definition
 > Noise injected from one conductor into a nearby one through their mutual capacitance: $i = C_m\,dV/dt$.
 
+## On our boards
+
+![[capc_board1_pcb.png]]
+**Board 1 PCB.** SPI0_SCK (magenta) and BMI088_GYR_CS (green) near U2 (BMI088): neighbours couple through $C_m$.
+
+![[capc_board1_3d.png]]
+**Board 1 3D.**
+
+![[capacitive_coupling_current.gif]]
+**GIF.** $i=C_m\,dV/dt$: faster edges inject more current into a neighbour.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Two traces form a tiny capacitor.

@@ -19,6 +19,17 @@ boards:
 > [!abstract] Definition
 > A deliberate connection between a circuit's ground and the metal enclosure or frame (chassis). It sets where the enclosure's potential sits and gives fault and RF currents a defined path.
 
+## On our boards
+
+![[chassis_carrier_pcb.png]]
+**Carrier v3 PCB.** SHIELD (green) and CHASSIS (magenta): J20 bonds the shield to GND or to the tray through H3.
+
+![[chassis_carrier_3d.png]]
+**Carrier v3 3D.**
+
+![[chassis_bond_j20.gif]]
+**GIF.** The jumper lets the shield drain to the enclosure without forcing a second ground path.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Pick one point where circuit ground meets the chassis.

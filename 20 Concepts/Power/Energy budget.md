@@ -20,6 +20,17 @@ boards:
 > [!abstract] Definition
 > How long a battery runs the system: usable energy divided by average power, with margins for cold and ageing.
 
+## On our boards
+
+![[energy_lc1_pcb.png]]
+**LC1 PCB.** U3 (TPS62177) feeds V3V3 (green), which carries the loads in the budget.
+
+![[energy_lc1_sch.png]]
+**LC1 schematic.** Main 3.3 V buck.
+
+![[energy_budget_lc1.gif]]
+**GIF.** $t=C_{usable}/I_{bat}$, $I_{bat}=I_{3V3}\cdot3.3/(7.2\,\eta)$; load numbers from spec/loads.yaml.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Start from the datasheet minimum capacity, not typical.

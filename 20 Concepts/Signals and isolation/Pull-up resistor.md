@@ -23,6 +23,17 @@ boards:
 > [!abstract] Definition
 > A resistor from a signal to the supply that sets a defined **high** level when nothing drives the line; a **pull-down** goes to ground and sets a defined low.
 
+## On our boards
+
+![[pullup_carrier_pcb.png]]
+**Carrier v3 PCB.** R9 (10 kΩ) sets SYNC_IN high until the opto pulls it low.
+
+![[pullup_carrier_3d.png]]
+**Carrier v3 3D.**
+
+![[pullup_rise_compare.gif]]
+**GIF.** $\tau=RC$: the pull-up value is a trade between edge speed and current. Board 1 I2C uses 2.2k (R25/R26).
+
 ## How it works (3 layers of "how?")
 
 - **How?** An open-drain or open-collector output can only pull low; the pull-up provides the high.

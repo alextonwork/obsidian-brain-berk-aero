@@ -17,6 +17,17 @@ boards:
 > [!abstract] Definition
 > A circuit that keeps a device off until its supply is above a threshold, and turns it off if the supply falls below.
 
+## On our boards
+
+![[uvlo_lc1_pcb.png]]
+**LC1 PCB.** EF_UVLO (green) divider R25/R26 keeps U5 off below ~5.5 V.
+
+![[uvlo_lc1_sch.png]]
+**LC1 schematic.**
+
+![[uvlo_divider_lc1.gif]]
+**GIF.** Below the UVLO point the eFuse stays off, so a flat 2S pack (cutoff 6.0 V) cannot half-fire.
+
 ## How it works (3 layers of "how?")
 
 - **How?** A comparator watches the supply (often through an external divider on a UVLO/EN pin).

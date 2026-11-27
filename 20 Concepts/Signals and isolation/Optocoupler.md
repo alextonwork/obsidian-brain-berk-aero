@@ -23,6 +23,17 @@ boards:
 > [!abstract] Definition
 > An **optocoupler** (opto-isolator) is an LED and a phototransistor in one package, facing each other across a clear insulating gap. Current through the LED makes light, the light makes the transistor conduct. The figure of merit is the **current transfer ratio**, $CTR = I_C/I_F$.
 
+## On our boards
+
+![[opto_carrier_pcb.png]]
+**Carrier v3 PCB.** U2 (PC817C): LED side from J19 (SYNC_BOX), transistor pulls SYNC_IN (green) low against R9 (10 kΩ).
+
+![[opto_carrier_3d.png]]
+**Carrier v3 3D.**
+
+![[optocoupler_ctr_sync.gif]]
+**GIF.** With ~6× more transistor current than needed, the output saturates cleanly even as CTR ages.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Drive the LED with a forward current $I_F$ through a series resistor; it drops about 1.2 V.

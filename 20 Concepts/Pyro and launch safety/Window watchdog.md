@@ -21,6 +21,17 @@ boards:
 > [!abstract] Definition
 > A supervisor that expects a "kick" pulse inside a time **window**: too late *or too early* means the processor is not running correctly, and it asserts reset/fault. [[LC1]] uses a TI TPS3430 (WDOG_OK open-drain on MAIN).
 
+## On our boards
+
+![[wdog_lc1_pcb.png]]
+**LC1 PCB.** U11 (TPS3430): WDOG_OK feeds both AND gates and resets U13 via D12.
+
+![[wdog_lc1_sch.png]]
+**LC1 schematic.** "BLOCK: watchdog".
+
+![[window_watchdog_tps3430.gif]]
+**GIF.** A crashed loop that kicks too fast is caught as well as one that stops; both drop HS_EN and LS_GATE.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Firmware kicks every 50 ms, only after a full checked pass of the 1 ms [[Launch controller state machine|super-loop]].

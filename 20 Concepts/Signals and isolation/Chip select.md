@@ -19,6 +19,20 @@ boards:
 > [!abstract] Definition
 > The active-low line that tells one [[SPI]] device "you are being addressed". Every other device on the bus must ignore the clock and release MISO.
 
+## On our boards
+
+![[cs_board1_pcb.png]]
+**Board 1 PCB.** Separate CS lines (green/magenta) for U2 (BMI088) and U3 (ADXL375) on the shared SPI0.
+
+![[cs_board1_sch.png]]
+**Board 1 schematic.**
+
+![[cs_board1_3d.png]]
+**Board 1 3D.**
+
+![[spi_chip_select_board1.gif]]
+**GIF.** Clock runs to everyone; only the device whose CS is low listens and drives MISO.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Each device has its own CS GPIO.

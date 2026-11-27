@@ -23,6 +23,26 @@ boards:
 > [!abstract] Definition
 > A voltage-controlled transistor: gate voltage above threshold forms a channel between drain and source with resistance $R_{DS(on)}$. N-channel low-side switches are used on both pyro boards.
 
+## On our boards
+
+![[mosfet_board1_pcb.png]]
+**Board 1 PCB.** Pyro channel 1: Q11 (AO3400A ARM) and Q12 (AO3400A FIRE) in series; gate and mid-point nets highlighted.
+
+![[mosfet_board1_sch.png]]
+**Board 1 schematic.** Two N-MOSFETs in series: both must be on for current to flow.
+
+![[mosfet_board1_3d.png]]
+**Board 1 3D.** Q11/Q12 (SOT-23).
+
+![[mosfet_lc1_pcb.png]]
+**LC1 PCB.** Q4/Q5 (AO3400A) switch the igniter return; gate nets LS_G/LS_G2 highlighted.
+
+![[mosfet_lc1_sch.png]]
+**LC1 schematic.** Low-side fire MOSFETs Q4/Q5 with shunt R33 (10 mΩ).
+
+![[mosfet_transfer_curve.gif]]
+**GIF.** Below $V_{th}$ nothing flows; above it $I_D \propto (V_{gs}-V_{th})^2$ until the part is fully enhanced (curve illustrative).
+
 ## How it works (3 layers of "how?")
 
 - **How?** Gate is a capacitor; no DC gate current.

@@ -20,6 +20,20 @@ boards:
 > [!abstract] Definition
 > The RF trace from [[Board 1]]'s u.FL connector (J_GPS1) to the MAX-M10S GPS module's RF_IN pin, plus the antenna bias network (L3/R8/C14) that powers an active antenna through the same coax.
 
+## On our boards
+
+![[gpsfeed_board1_pcb.png]]
+**Board 1 PCB.** GPS_RF_IN (green, 0.36 mm, 6.1 mm) and the bias network L3/R32/C45 feeding antenna DC (magenta).
+
+![[gpsfeed_board1_sch.png]]
+**Board 1 schematic.**
+
+![[gpsfeed_board1_3d.png]]
+**Board 1 3D.**
+
+![[gps_bias_tee_l3.gif]]
+**GIF.** $X_L=2\pi fL\approx267$ Ω at 1.575 GHz: high next to 50 Ω, so little RF leaks into the bias path.
+
 ## How it works (3 layers of "how?")
 
 - **How?** The 1.575 GHz signal must see a constant 50 Ω from connector to pin, or part of it reflects ([[Reflection]]).

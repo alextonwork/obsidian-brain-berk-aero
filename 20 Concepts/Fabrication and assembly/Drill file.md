@@ -20,6 +20,17 @@ boards:
 > [!abstract] Definition
 > The Excellon file listing every hole: position, diameter and whether it is plated ([[NPTH and PTH|PTH]]) or not (NPTH).
 
+## On our boards
+
+![[drill_board1_pcb.png]]
+**Board 1 PCB.** MH4 (M3 mounting hole) is non-plated; vias and pads like TP10 are plated, so they go in different drill sections.
+
+![[drill_board1_3d.png]]
+**Board 1 3D.** MH4 and TP10.
+
+![[drill_file_via_sizes.gif]]
+**GIF.** The drill file groups holes by diameter and plating; this is the via part for Board 1.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Exported alongside the [[Gerber files|Gerbers]].

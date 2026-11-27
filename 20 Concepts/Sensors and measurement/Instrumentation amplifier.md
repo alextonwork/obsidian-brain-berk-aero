@@ -19,6 +19,17 @@ boards:
 > [!abstract] Definition
 > A precision [[Differential signal|differential]] amplifier with very high input impedance and common-mode rejection, whose gain is set by one resistor. [[LC1]] uses a TI INA333 at gain 100 to read the [[igniter]] loop resistance.
 
+## On our boards
+
+![[ina_lc1_pcb.png]]
+**LC1 PCB.** U12 (INA333) reads the igniter loop through 100 kΩ input resistors (spec D26).
+
+![[ina_lc1_sch.png]]
+**LC1 schematic.** RG on INA_RG1/RG2.
+
+![[inst_amp_ina333_lc1.gif]]
+**GIF.** Only $V_+-V_-$ is amplified; the volts of common-mode are rejected.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Two input buffers present high impedance to the source.

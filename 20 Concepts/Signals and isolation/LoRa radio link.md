@@ -20,6 +20,20 @@ boards:
 > [!abstract] Definition
 > [[Board 1]]'s telemetry radio: an [[RFM96W]] (Semtech SX1276 LoRa) breakout at 433 MHz on [[SPI|SPI1]], sending to a ground station that bridges to the laptop on 127.0.0.1:9002.
 
+## On our boards
+
+![[lora_board1_pcb.png]]
+**Board 1 PCB.** J_RADIO1 (RFM96W breakout) on SPI1: RADIO_SCK and RADIO_NSS highlighted.
+
+![[lora_board1_sch.png]]
+**Board 1 schematic.**
+
+![[lora_board1_3d.png]]
+**Board 1 3D.**
+
+![[lora_time_on_air.gif]]
+**GIF.** LoRa trades data rate for sensitivity: each SF step roughly doubles the time on air.
+
 ## How it works (3 layers of "how?")
 
 - **How?** LoRa spreads each symbol over a chirp, trading data rate for sensitivity, so it works at low power over long range.

@@ -17,6 +17,17 @@ boards:
 > [!abstract] Definition
 > The minimum input-to-output difference at which an [[LDO]] still regulates. Below it the pass element is fully on and the output just follows the input minus $I \cdot R_{on}$.
 
+## On our boards
+
+![[dropout_carrier_pcb.png]]
+**Carrier v3 PCB.** U1 (LP2985-5.0) makes +5VA (magenta) from VBAT (green) for the analog side.
+
+![[dropout_carrier_3d.png]]
+**Carrier v3 3D.**
+
+![[ldo_dropout_lp2985.gif]]
+**GIF.** Below $V_{out}+V_{DO}$ the LDO stops regulating and the output follows the input.
+
 ## How it works (3 layers of "how?")
 
 - **How?** The pass FET is a resistor at full gate drive; at the regulated current that resistance makes a minimum drop.

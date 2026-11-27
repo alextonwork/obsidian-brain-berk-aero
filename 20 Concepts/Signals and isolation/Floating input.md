@@ -20,6 +20,20 @@ boards:
 > [!abstract] Definition
 > A logic or ADC input that is connected to nothing (or to a high-impedance source that is off). Its voltage drifts with leakage and coupled noise, so it reads garbage.
 
+## On our boards
+
+![[float_board1_pcb.png]]
+**Board 1 PCB.** R55 (100 kΩ) holds SYNC_MCU low while the Teensy pin is still an input.
+
+![[float_board1_sch.png]]
+**Board 1 schematic.**
+
+![[float_board1_3d.png]]
+**Board 1 3D.**
+
+![[floating_input_drift.gif]]
+**GIF.** With nothing driving it, the pin wanders across the threshold; a pull resistor fixes the level. LC1 puts 100 kΩ pull-downs on every ARM-domain gate.
+
 ## How it works (3 layers of "how?")
 
 - **How?** A CMOS input is a capacitor to the gate oxide with almost no DC current.

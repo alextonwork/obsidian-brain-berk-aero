@@ -22,6 +22,17 @@ boards:
 > [!abstract] Definition
 > The two mechanical controls in series with the fire current. The **key** (NO contact) must be in ARM; **ABORT** (a latching turn-to-release mushroom, ZB5AS844, NC contact) must be released. The node after them, VINT, also feeds the [[TPS70933|ARM LDO]].
 
+## On our boards
+
+![[keyabort2_lc1_pcb.png]]
+**LC1 PCB.** J5 and J6 carry the fire supply; J10 (elsewhere on the board) brings the spare contacts so firmware can check that each switch agrees with itself.
+
+![[keyabort2_lc1_sch.png]]
+**LC1 schematic.**
+
+![[key_abort_truth_table.gif]]
+**GIF.** Only key ARM with ABORT released connects the bus; contact disagreement is a FAULT.
+
 ## How it works (3 layers of "how?")
 
 - **How?** POWER → F1 8 A fuse → KEY (NO) → KEY_SENSE tap → ABORT (NC) → VINT → [[eFuse]] and ARM LDO.

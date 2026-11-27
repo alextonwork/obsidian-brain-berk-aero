@@ -20,6 +20,14 @@ boards:
 > [!abstract] Definition
 > The small A*/maze router written for [[Carrier v3|carrier v3]] (`tools_routing/router3.py`) with line-of-sight smoothing, used instead of [[Freerouting]].
 
+## On our boards
+
+![[grid_router_wavefront.gif]]
+**GIF.** Lee/A*-style search on a grid. Board 1 used a small A* grid script (rework/scripts/route1.py) for the nets Freerouting left over.
+
+![[grid_board1_pcb.png]]
+**Board 1 PCB.** Around A1 (Teensy 4.1), where the leftover nets were finished by the grid path-finder.
+
 ## How it works (3 layers of "how?")
 
 - **How?** A grid over the board marks blocked cells ([[Pad size|pads]], keepouts, the analog B.Cu [[Copper pour|zones]]).

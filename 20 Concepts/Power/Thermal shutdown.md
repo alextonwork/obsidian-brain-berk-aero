@@ -17,6 +17,17 @@ boards:
 > [!abstract] Definition
 > A built-in temperature sensor that turns an IC off near its junction limit (TPS2663x: about 154 °C).
 
+## On our boards
+
+![[tsd_lc1_pcb.png]]
+**LC1 PCB.** U5 (TPS26636) protects the FIRE_P path (green); its thermal shutdown is a last-line limit.
+
+![[tsd_lc1_sch.png]]
+**LC1 schematic.**
+
+![[thermal_shutdown_cycle.gif]]
+**GIF.** A die that keeps overheating cycles off and on; LC1 sets latch-off (MODE open, DEC-002) for faults.
+
 ## How it works (3 layers of "how?")
 
 - **How?** A diode-based sensor on the die.

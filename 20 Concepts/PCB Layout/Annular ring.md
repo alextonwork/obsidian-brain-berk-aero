@@ -19,6 +19,23 @@ boards:
 > [!abstract] Definition
 > The copper ring left around a drilled hole: $(D_{pad} - D_{hole})/2$.
 
+## On our boards
+
+![[ring_carrier_pcb.png]]
+**Carrier v3 PCB.** J8 (load-cell terminal): through-hole pads with a generous ring for hand soldering.
+
+![[ring_carrier_3d.png]]
+**Carrier v3 3D.**
+
+![[ring_board1_pcb.png]]
+**Board 1 PCB.** Small vias near U9 (TPS61088): ring 0.125-0.15 mm.
+
+![[ring_board1_3d.png]]
+**Board 1 3D.**
+
+![[annular_ring_formula.gif]]
+**GIF.** $\text{ring}=(D_{pad}-D_{hole})/2$: a bigger hole needs a bigger pad for the same ring.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Drills wander a little and the layers misregister.

@@ -20,6 +20,23 @@ boards:
 > [!abstract] Definition
 > The project-wide rule that the system that **measures** ([[Static test measurement box|static test box]]) never fires anything, and the system that **fires** ([[Board 1]], [[LC1]]) shares no conductor with it.
 
+## On our boards
+
+![[sep_carrier_pcb.png]]
+**Carrier v3 PCB.** U2 (PC817C optocoupler) keeps Board 1 ground (B1_GND) off the box ground.
+
+![[sep_carrier_3d.png]]
+**Carrier v3 3D.**
+
+![[sep_lc1_pcb.png]]
+**LC1 PCB.** J14 to the WIZ850io Ethernet module: LC1 talks to the box over Ethernet only (DEC-007, DEC-014).
+
+![[sep_lc1_sch.png]]
+**LC1 schematic.**
+
+![[separation_measure_fire.gif]]
+**GIF.** The measuring system cannot fire, and fire current cannot flow in the measurement grounds.
+
 ## How it works (3 layers of "how?")
 
 - **How?** The box is passive: it has no output that any fire logic acts on.

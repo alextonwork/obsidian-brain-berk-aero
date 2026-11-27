@@ -22,6 +22,17 @@ boards:
 > [!abstract] Definition
 > A long, repeatable delay made from an RC oscillator and a binary counter: the counter divides the oscillator by $2^{n}$, so a fast, small-capacitor oscillator makes a seconds-long time. [[LC1]] uses a CD74HC4060 (14 stages), taking Q14 (÷8192 to first rise).
 
+## On our boards
+
+![[ripple_lc1_pcb.png]]
+**LC1 PCB.** U6 (74HC4060) with its Rt (57.6 kΩ) and Ct (10 nF C0G) oscillator.
+
+![[ripple_lc1_sch.png]]
+**LC1 schematic.** Q14 = COUNT_OK; D7 stops the oscillator once it is high.
+
+![[ripple_counter_4060.gif]]
+**GIF.** Each stage halves the frequency; a 790 Hz RC oscillator gives ~10.4 s at Q14.
+
 ## How it works (3 layers of "how?")
 
 - **How?** The 4060's internal inverters plus external $R_t$, $C_t$ form an oscillator with $f \approx 1/(k R_t C_t)$, $k \approx 2.2$.

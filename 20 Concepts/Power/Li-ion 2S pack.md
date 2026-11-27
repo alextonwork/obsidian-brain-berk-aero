@@ -20,6 +20,17 @@ boards:
 > [!abstract] Definition
 > Two lithium-ion cells in series (2S), 6.0-8.4 V, nominal 7.2-7.4 V. [[LC1]] uses a 2S1P 18650 pack (assumed 2.9 Ah minimum).
 
+## On our boards
+
+![[pack2s_lc1_pcb.png]]
+**LC1 PCB.** J1 (XT30) brings in the 2S pack: BAT_P (green) through F1 (8 A fuse), BATN (magenta) to the protection FETs.
+
+![[pack2s_lc1_sch.png]]
+**LC1 schematic.** Pack input.
+
+![[li_ion_2s_pack_lc1.gif]]
+**GIF.** 2S: 8.4 V full, 7.2 V nominal, 6.0 V cutoff (3.0 V/cell); 2.9 Ah minimum capacity.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Series doubles voltage, same capacity.

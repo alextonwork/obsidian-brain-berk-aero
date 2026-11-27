@@ -22,6 +22,20 @@ boards:
 > [!abstract] Definition
 > A capacitor placed right at an IC's supply pin that supplies the fast current pulses the IC draws, so they do not have to travel from the regulator through the inductance of the supply traces.
 
+## On our boards
+
+![[decap_board1_pcb.png]]
+**Board 1 PCB.** VSYS (green) at U9 (TPS61088): C11 (100 nF) for high frequency, C9/C10 (10 µF) for bulk.
+
+![[decap_board1_sch.png]]
+**Board 1 schematic.** VSYS decoupling.
+
+![[decap_board1_3d.png]]
+**Board 1 3D.**
+
+![[decoupling_cap_impedance.gif]]
+**GIF.** Each cap is low impedance only near its self-resonance $1/(2\pi\sqrt{LC})$, so values are mixed.
+
 ## How it works (3 layers of "how?")
 
 - **How?** When a chip switches it draws a short current pulse.

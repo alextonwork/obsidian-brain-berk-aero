@@ -20,6 +20,17 @@ boards:
 > [!abstract] Definition
 > A **ground loop** forms when two pieces of equipment are joined by more than one ground path (for example a signal cable's ground and a USB or mains ground). The loop has area and resistance, so any current or changing magnetic field through it makes a voltage *between the two grounds*, which then appears in series with the signal.
 
+## On our boards
+
+![[gloop_carrier_pcb.png]]
+**Carrier v3 PCB.** Bonding the shield at one point (J20) avoids a second ground path through the load-cell cable.
+
+![[gloop_carrier_3d.png]]
+**Carrier v3 3D.**
+
+![[ground_loop_emf.gif]]
+**GIF.** Faraday: a loop of area A in a changing field sees $V=A\,dB/dt$; break the loop or shrink it.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Two boards each have a ground. Connect a sensor wire and its ground between them, and also connect both to a laptop by USB: now there are two ground paths in parallel, a closed loop.

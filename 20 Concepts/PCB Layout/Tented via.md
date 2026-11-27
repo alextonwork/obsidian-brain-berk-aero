@@ -18,6 +18,17 @@ boards:
 > [!abstract] Definition
 > A via covered by [[Solder mask|solder mask]] instead of left with exposed copper.
 
+## On our boards
+
+![[tent_board1_pcb.png]]
+**Board 1 PCB.** Every Board 1 via is tented (r37 fab README, "Via covering: Tented"), including the residual via by C28.
+
+![[tent_board1_3d.png]]
+**Board 1 3D.** Tented vias show as bumps under green mask.
+
+![[tented_vs_open_via.gif]]
+**GIF.** Mask over a via keeps solder and contamination out of the hole.
+
 ## How it works (3 layers of "how?")
 
 - **How?** The mask layer simply has no opening over the via.

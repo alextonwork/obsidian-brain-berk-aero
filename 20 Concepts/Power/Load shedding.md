@@ -18,6 +18,20 @@ boards:
 > [!abstract] Definition
 > Turning off non-essential loads when the battery runs low, to keep the essential ones (and the battery current) within limits.
 
+## On our boards
+
+![[shed_board1_pcb.png]]
+**Board 1 PCB.** LSW1_EN/LSW2_EN from A1 (Teensy 4.1) switch the Board 2/3 ports, so firmware can shed them.
+
+![[shed_board1_sch.png]]
+**Board 1 schematic.** EN pins with R20 (100k) pull-downs.
+
+![[shed_board1_3d.png]]
+**Board 1 3D.**
+
+![[load_shedding_ports.gif]]
+**GIF.** Turning off non-critical loads first keeps the flight computer alive longer.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Firmware reads the cell voltage.

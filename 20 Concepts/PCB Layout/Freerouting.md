@@ -19,6 +19,23 @@ boards:
 > [!abstract] Definition
 > An open-source Java autorouter that reads a Specctra DSN file exported from [[KiCad 7 versus KiCad 10|KiCad]] and writes a SES session file back.
 
+## On our boards
+
+![[freer_board1_pcb.png]]
+**Board 1 PCB.** Signal tracks around A1 (Teensy 4.1) came from Freerouting 1.9 via vtvl_board1.dsn; power paths were done by hand.
+
+![[freer_board1_3d.png]]
+**Board 1 3D.**
+
+![[freer_carrier_pcb.png]]
+**Carrier v3 PCB.** Tracks from the Teensy socket J1 were autorouted with Freerouting v2.5.0.
+
+![[freer_carrier_3d.png]]
+**Carrier v3 3D.**
+
+![[freerouting_versions.gif]]
+**GIF.** Which Freerouting version routed which board (from the board READMEs).
+
 ## How it works (3 layers of "how?")
 
 - **How?** Export DSN (pcb_prep.py sets classes and plane).

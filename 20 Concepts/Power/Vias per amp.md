@@ -17,6 +17,17 @@ boards:
 > [!abstract] Definition
 > A rule of thumb (TI SLVA773): use about one standard via per amp when a high current changes layers.
 
+## On our boards
+
+![[vpa_lc1_pcb.png]]
+**LC1 PCB.** FIRE netclass vias are 1.0 / 0.5 mm (DEC-012); several in parallel at each layer change.
+
+![[vpa_lc1_sch.png]]
+**LC1 schematic.**
+
+![[via_current_estimate.gif]]
+**GIF.** Rough sizing: count vias so each carries ≤ its estimate, then add margin.
+
 ## How it works (3 layers of "how?")
 
 - **How?** A 0.3 mm [[Via|plated via]] has a few mΩ and limited current capacity.

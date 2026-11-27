@@ -18,6 +18,17 @@ boards:
 > [!abstract] Definition
 > A trace with ground copper on both sides on the same layer (CPWG when there is also a plane below), often with via fences.
 
+## On our boards
+
+![[cpwg_board1_pcb.png]]
+**Board 1 PCB.** GPS_RF_IN (green) from J_GPS1 (U.FL) to U6 (MAX-M10S): the 0.36 mm RF trace with ground copper beside it.
+
+![[cpwg_board1_3d.png]]
+**Board 1 3D.**
+
+![[coplanar_waveguide_gap.gif]]
+**GIF.** Pulling side ground closer lowers $Z_0$, so the trace width must be re-tuned (curve illustrative).
+
 ## How it works (3 layers of "how?")
 
 - **How?** The side grounds add capacitance, lowering $Z_0$ for a given width.

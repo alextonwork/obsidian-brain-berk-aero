@@ -22,6 +22,17 @@ boards:
 > [!abstract] Definition
 > Two resistors in series across a voltage; the midpoint is a fixed fraction of it: $V_{out} = V_{in} R_2/(R_1+R_2)$.
 
+## On our boards
+
+![[div_carrier_pcb.png]]
+**Carrier v3 PCB.** Two dividers at the Teensy end: R1/R2 for PRESS_A0 (green), R3/R4 for the +5 V monitor on A1 (magenta, 5 V → 1.67 V).
+
+![[div_carrier_3d.png]]
+**Carrier v3 3D.**
+
+![[voltage_divider_carrier.gif]]
+**GIF.** Ratio sets the scale; the parallel resistance sets the source impedance the ADC sees.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Current through both resistors is the same.

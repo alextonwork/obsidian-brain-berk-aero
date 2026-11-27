@@ -19,6 +19,20 @@ boards:
 > [!abstract] Definition
 > The resistor-capacitor network on a converter's COMP pin that shapes the control loop's gain and phase so it responds fast but does not oscillate.
 
+## On our boards
+
+![[comp_board1_pcb.png]]
+**Board 1 PCB.** The U9 (TPS61088) COMP network: R13 (13 kΩ), C15 (2.7 nF), C16 (15 pF).
+
+![[comp_board1_sch.png]]
+**Board 1 schematic.** Type II network, designed for $f_c\approx20$ kHz.
+
+![[comp_board1_3d.png]]
+**Board 1 3D.**
+
+![[compensation_type2_u9.gif]]
+**GIF.** $f_z=1/(2\pi R_{13}C_{15})$, $f_p=1/(2\pi R_{13}C_{16})$ shape the loop around 20 kHz.
+
 ## How it works (3 layers of "how?")
 
 - **How?** The power stage plus error amplifier form a feedback loop with a crossover frequency $f_c$ where loop gain = 1.

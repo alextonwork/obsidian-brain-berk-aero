@@ -19,6 +19,17 @@ boards:
 > [!abstract] Definition
 > The minimum distance between copper of different nets.
 
+## On our boards
+
+![[clear_board1_pcb.png]]
+**Board 1 PCB.** 12 V armed net (green) next to GND (magenta) kept at the 0.15-0.20 mm class clearance or more.
+
+![[clear_board1_3d.png]]
+**Board 1 3D.**
+
+![[clearance_netclasses_board1.gif]]
+**GIF.** Netclass clearances in the Board 1 project against the fab minimum.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Set per board, per netclass and by custom rules.

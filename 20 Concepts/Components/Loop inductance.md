@@ -20,6 +20,23 @@ boards:
 > [!abstract] Definition
 > The inductance of a closed current path, proportional to the area it encloses. It sets the voltage spike $L\,di/dt$ when current changes fast, and how much the loop radiates or picks up.
 
+## On our boards
+
+![[loop_l_board1_pcb.png]]
+**Board 1 PCB.** Boost hot loop: U9 (TPS61088), L_BOOST1 (1 µH) and output caps C17-C19 (22 µF); 5V_SYS and BOOST_SW highlighted. Loop area sets $L$.
+
+![[loop_l_board1_sch.png]]
+**Board 1 schematic.** The loop U9 (TPS61088) - L_BOOST1 - C17/C18/C19 carries the switching edge.
+
+![[loop_l_board1_3d.png]]
+**Board 1 3D.** Boost block in the r37 render.
+
+![[loop_l_lc1_pcb.png]]
+**LC1 PCB.** Fire-path return loop: Q4/Q5 (AO3400A), shunt R33 (10 mΩ) and FIRE_N; its area sets the $L\,di/dt$ spike on the fire pulse.
+
+![[loop_inductance_ringing.gif]]
+**GIF.** $V_{spike} = L\,\frac{di}{dt}$: ringing amplitude $\approx I\sqrt{L/C_{oss}}$ grows with loop inductance (values illustrative).
+
 ## How it works (3 layers of "how?")
 
 - **How?** Current around a loop makes flux through it; $L = \Phi/I$.

@@ -19,6 +19,17 @@ boards:
 > [!abstract] Definition
 > A temperature or [[Pressure transducer|pressure sensor]] reading high because nearby parts (or its own dissipation) warm it above the air it is meant to measure.
 
+## On our boards
+
+![[selfheat_carrier_pcb.png]]
+**Carrier v3 PCB.** J4 picks the excitation, which sets the bridge self-heating.
+
+![[selfheat_carrier_3d.png]]
+**Carrier v3 3D.**
+
+![[self_heating_bridge.gif]]
+**GIF.** $P=V^2/R$: higher excitation means more signal but more heat in the gauges.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Heat flows from regulators, resistors and the MCU through copper and [[FR-4]].

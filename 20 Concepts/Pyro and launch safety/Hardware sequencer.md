@@ -24,6 +24,17 @@ boards:
 > [!abstract] Definition
 > The ARM-domain logic on the [[LC1|launch controller]] that decides, without firmware, when fire current may flow. Signals: PRESSED/RELEASED, COUNT_OK, USED, NOT_EXPIRED, [[Power-on reset|POR_N]], [[Window watchdog|WDOG_OK]], combined in two separate SN74LV21A 4-input AND packages into HS_EN and LS_GATE.
 
+## On our boards
+
+![[hwseq_lc1_pcb.png]]
+**LC1 PCB.** The ARM-domain sequencer cluster: U6, U7, U8, U9.
+
+![[hwseq_lc1_sch.png]]
+**LC1 schematic.** "BLOCK: sequencer".
+
+![[hardware_sequencer_lc1.gif]]
+**GIF.** Logic without software decides when the high side may close: only after ~10.4 s of continuous press, once, for ~1.5 s.
+
 ## How it works (3 layers of "how?")
 
 - **How?** **COUNT_OK** (CD74HC4060): an RC oscillator and 14-stage counter held in reset by RELEASED. After 8192 cycles of continuous press (nominal 10.4 s, 8.3-12.5 s) Q14 rises and a diode from Q14 to the oscillator node stops the count, latching COUNT_OK until release ([[Ripple counter timer]]).

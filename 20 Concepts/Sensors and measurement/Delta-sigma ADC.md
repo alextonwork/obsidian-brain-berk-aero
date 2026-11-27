@@ -17,6 +17,17 @@ boards:
 > [!abstract] Definition
 > An ADC that samples very fast with a 1-bit (or few-bit) quantiser in a feedback loop and gets resolution by digital filtering and decimation.
 
+## On our boards
+
+![[dsig2_carrier_pcb.png]]
+**Carrier v3 PCB.** ADS1220 #2 sockets J9/J10; #1 sits at J6/J7 by the load cell.
+
+![[dsig2_carrier_3d.png]]
+**Carrier v3 3D.**
+
+![[delta_sigma_bitstream.gif]]
+**GIF.** Oversample fast with a crude quantizer, then a digital filter averages: noise is pushed out of the band.
+
 ## How it works (3 layers of "how?")
 
 - **How?** The modulator integrates the error between input and its 1-bit output and feeds it back.

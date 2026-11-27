@@ -18,6 +18,17 @@ boards:
 > [!abstract] Definition
 > The strip of [[Solder mask|solder mask]] left between two adjacent openings (also called a web or bridge).
 
+## On our boards
+
+![[dam_board1_pcb.png]]
+**Board 1 PCB.** U2 (BMI088) pads leave 0.25 mm between them; the mask dam is that gap minus the mask expansion. The r36 DFM flagged 3 mask bridges at 0.01 mm elsewhere (FND-031).
+
+![[dam_board1_3d.png]]
+**Board 1 3D.**
+
+![[solder_mask_dam_pitch.gif]]
+**GIF.** Fine pitch shrinks the dam; below the fab minimum (0.10 mm at JLC) the dam is dropped and pads may bridge.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Needs a minimum width (JLC green 1 oz: about 0.1 mm).

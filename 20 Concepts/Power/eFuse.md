@@ -20,6 +20,17 @@ boards:
 > [!abstract] Definition
 > An "electronic fuse": an integrated high-side [[MOSFET]] with a precise, fast **active [[Current limiting|current limit]]**, [[Under-voltage lockout|under-voltage lockout]], enable/shutdown pin and [[Thermal shutdown|thermal shutdown]]. Unlike a fuse it does not blow; it limits, and then either retries or latches off.
 
+## On our boards
+
+![[efuse_lc1_pcb.png]]
+**LC1 PCB.** U5 (TPS26636) on the fire path, with R27 (ILIM) and R28 (IMON current monitor).
+
+![[efuse_lc1_sch.png]]
+**LC1 schematic.** SHDN driven by HS_EN; MODE open → latch-off (DEC-002).
+
+![[efuse_limit_latch.gif]]
+**GIF.** The eFuse clamps current at $I_{LIM}$ instead of letting a short pull the pack down, then latches off.
+
 ## How it works (3 layers of "how?")
 
 - **How?** A sense element measures load current; above $I_{LIM}$ (set by R_ILIM) the gate is throttled so current stays at the limit.

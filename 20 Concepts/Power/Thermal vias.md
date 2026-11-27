@@ -19,6 +19,23 @@ boards:
 > [!abstract] Definition
 > An array of plated holes under a part's exposed pad that conducts heat into inner and bottom copper.
 
+## On our boards
+
+![[thvia_lc1_pcb.png]]
+**LC1 PCB.** Via array under the U5 (TPS26636) exposed pad.
+
+![[thvia_lc1_sch.png]]
+**LC1 schematic.**
+
+![[thvia_board1_pcb.png]]
+**Board 1 PCB.** GND vias around U9 (TPS61088) carry heat into the In1 plane.
+
+![[thvia_board1_3d.png]]
+**Board 1 3D.**
+
+![[thermal_vias_parallel.gif]]
+**GIF.** $\theta_{total}\approx\theta_{via}/N$ (via estimate from $\theta=L/(kA)$ of the copper barrel).
+
 ## How it works (3 layers of "how?")
 
 - **How?** Each plated barrel is a small copper tube.

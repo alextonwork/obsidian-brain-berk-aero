@@ -19,6 +19,17 @@ boards:
 > [!abstract] Definition
 > **Tare** subtracts the zero-load reading; **calibration** finds the slope (counts per newton) from known weights. Together: $F = (\text{counts} - \text{tare})/k$.
 
+## On our boards
+
+![[tare_carrier_pcb.png]]
+**Carrier v3 PCB.** Load cell to ADS1220 #1: tare removes the cell and stand offset before a static fire.
+
+![[tare_carrier_3d.png]]
+**Carrier v3 3D.**
+
+![[tare_load_cell.gif]]
+**GIF.** $F=k\,(c-c_0)$: tare finds $c_0$, a known mass finds $k$.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Warm up 10-15 min so offsets stop drifting.

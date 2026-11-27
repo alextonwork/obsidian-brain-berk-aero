@@ -19,6 +19,17 @@ boards:
 > [!abstract] Definition
 > The width of a copper trace; sets resistance, current capacity and (on RF) impedance.
 
+## On our boards
+
+![[tw_board1_pcb.png]]
+**Board 1 PCB.** FND-001: rev A ran ~5 A boost current on 0.2-0.5 mm tracks; REV-B uses a copper bar/pour at U9 (TPS61088) VOUT.
+
+![[tw_board1_3d.png]]
+**Board 1 3D.**
+
+![[track_width_ipc2221.gif]]
+**GIF.** $I=0.048\,\Delta T^{0.44}A^{0.725}$ (A in mil²): 5 A needs a few mm of 1 oz copper or a pour.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Default signals 0.2 mm on these boards.

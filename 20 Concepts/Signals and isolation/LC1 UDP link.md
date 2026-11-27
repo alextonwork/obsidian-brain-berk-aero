@@ -23,6 +23,17 @@ boards:
 > [!abstract] Definition
 > The [[Ethernet]]/UDP protocol between the [[Static test measurement box|static test box]] and the launch controller [[LC1]] (draft v0.2, 2026-11-12). The box broadcasts thrust and pressure on **port 9000**; LC1 sends **log-only** FIRE events to the box on **port 9001**. LC1 acts on nothing it receives.
 
+## On our boards
+
+![[udp2_lc1_pcb.png]]
+**LC1 PCB.** Box data arrives on UDP 9000 via J14; LC1 sends log-only FIRE events on UDP 9001 (DEC-007).
+
+![[udp2_lc1_sch.png]]
+**LC1 schematic.**
+
+![[lc1_udp_datagram_size.gif]]
+**GIF.** Layout from protocol draft v0.2; LC1 shows NO DATA after 0.5 s of silence.
+
 ## How it works (3 layers of "how?")
 
 - **How?** [[Static IP addressing|Static IPs]] on 192.168.50.0/24: laptop .1, box .2, LC1 .30 (WIZ850io W5500 module). No DHCP. Little-endian integers.

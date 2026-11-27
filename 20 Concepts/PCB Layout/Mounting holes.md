@@ -19,6 +19,17 @@ boards:
 > [!abstract] Definition
 > Holes for screws/standoffs (M3 here), with keepouts so screw heads cannot touch copper.
 
+## On our boards
+
+![[mh_board1_pcb.png]]
+**Board 1 PCB.** Corner with MH1 (M3 hole, 3.2 mm NPTH; MH2-MH4 match it): copper stays clear around them.
+
+![[mh_board1_3d.png]]
+**Board 1 3D.**
+
+![[mounting_hole_sizes.gif]]
+**GIF.** A 3.2 mm hole gives an M3 screw 0.2 mm of play; the head needs a ~5.5 mm copper-free circle.
+
 ## How it works (3 layers of "how?")
 
 - **How?** 3.2 mm hole for M3.

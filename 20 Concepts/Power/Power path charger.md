@@ -20,6 +20,20 @@ boards:
 > [!abstract] Definition
 > A battery charger IC that sits **between** the input (USB), the system rail and the battery, so the system can run from USB while the battery charges, or from the battery when USB is unplugged, with an internal switch (the [[BATFET]]) controlling battery current.
 
+## On our boards
+
+![[ppath_board1_pcb.png]]
+**Board 1 PCB.** VBUS_USB (magenta) in, VSYS (green) out from U8 (BQ25622).
+
+![[ppath_board1_sch.png]]
+**Board 1 schematic.**
+
+![[ppath_board1_3d.png]]
+**Board 1 3D.**
+
+![[power_path_bq25622.gif]]
+**GIF.** The system runs from USB while charging, and from the battery when USB is absent.
+
 ## How it works (3 layers of "how?")
 
 - **How?** A switching stage converts USB 5 V down to the system/charge voltage (BQ25622 is a buck-boost family charger; on [[Board 1]] it bucks from 5 V).

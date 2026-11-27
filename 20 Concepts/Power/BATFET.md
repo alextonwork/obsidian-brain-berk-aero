@@ -18,6 +18,20 @@ boards:
 > [!abstract] Definition
 > The internal [[MOSFET]] in a power-path charger that connects the battery to the system rail. Its over-current protection (OCP) shuts it off if battery discharge current is too high.
 
+## On our boards
+
+![[batfet_board1_pcb.png]]
+**Board 1 PCB.** U8 (BQ25622) internal BATFET connects LIHV_BAT_POS (green) to VSYS (magenta).
+
+![[batfet_board1_sch.png]]
+**Board 1 schematic.** U8 (BQ25622) BAT and SYS pins.
+
+![[batfet_board1_3d.png]]
+**Board 1 3D.**
+
+![[batfet_ocp_fnd004.gif]]
+**GIF.** Two port limits of 2.16-2.68 A plus the system could pull ~9 A, above the 6 A BATFET OCP (FND-004).
+
 ## How it works (3 layers of "how?")
 
 - **How?** The charger measures current through the BATFET.

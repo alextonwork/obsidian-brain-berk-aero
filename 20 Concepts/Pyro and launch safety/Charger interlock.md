@@ -19,6 +19,17 @@ boards:
 > [!abstract] Definition
 > On [[LC1]] the ARM rail cannot exist while USB charging power (VBUS) is present: a 2N7002 pulls the [[TPS70933|ARM LDO]]'s EN low when VBUS is detected (D48).
 
+## On our boards
+
+![[chgint_lc1_pcb.png]]
+**LC1 PCB.** Q3 (2N7002) pulls ARM_EN (green) low whenever VBUS_G is high.
+
+![[chgint_lc1_sch.png]]
+**LC1 schematic.** ARM LDO enable with the charger interlock (spec D48).
+
+![[charger_interlock_lc1.gif]]
+**GIF.** No ARM rail while charging, so the sequencer and fire switches cannot work with USB plugged in.
+
 ## How it works (3 layers of "how?")
 
 - **How?** ARM LDO EN is pulled up from MAIN 3.3 V.

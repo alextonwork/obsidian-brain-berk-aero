@@ -19,6 +19,20 @@ boards:
 > [!abstract] Definition
 > A switching regulator that makes an output voltage **higher** than its input by storing energy in an inductor while a [[MOSFET|low-side switch]] is on, then releasing it into the output (through a diode or a synchronous switch) when the switch turns off.
 
+## On our boards
+
+![[boost_board1_pcb.png]]
+**Board 1 PCB.** VSYS → L_BOOST1 (1 µH) → U9 (TPS61088) → 5V_SYS (magenta); BOOST_SW in green.
+
+![[boost_board1_sch.png]]
+**Board 1 schematic.** U9 (TPS61088) with R12 (270k, 600 kHz) and R11 (56.2k, 8.2 A ILIM).
+
+![[boost_board1_3d.png]]
+**Board 1 3D.**
+
+![[boost_inductor_current.gif]]
+**GIF.** $D=1-V_{in}/V_{out}$; the inductor ramps up while the switch is on, then dumps into the output.
+
 ## How it works (3 layers of "how?")
 
 - **How?** The low-side switch closes: the input voltage sits across the inductor, so its current ramps up ($di/dt = V_{in}/L$) and energy $\tfrac12 L i^2$ builds in the magnetic field.

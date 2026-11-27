@@ -18,6 +18,20 @@ boards:
 > [!abstract] Definition
 > On the [[Teensy 4.1]], VIN and VUSB are joined by a small cuttable pad. Unless it is cut, whatever is on VIN is also on the USB 5 V line.
 
+## On our boards
+
+![[vusb_board1_pcb.png]]
+**Board 1 PCB.** A1 (Teensy 4.1) VIN pin on 5V_SYS (green).
+
+![[vusb_board1_sch.png]]
+**Board 1 schematic.**
+
+![[vusb_board1_3d.png]]
+**Board 1 3D.**
+
+![[teensy_vin_vusb.gif]]
+**GIF.** FND-030: do not plug the Teensy USB while 5V_SYS is powered unless the VUSB-VIN pad is cut.
+
 ## How it works (3 layers of "how?")
 
 - **How?** USB 5 V enters at VUSB and flows to VIN through the pad.

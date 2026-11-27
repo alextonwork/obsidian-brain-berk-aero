@@ -19,6 +19,17 @@ boards:
 > [!abstract] Definition
 > Bonding heavy or tall parts and wires to the board with RTV or epoxy so vibration loads go through the adhesive, not the solder joints.
 
+## On our boards
+
+![[staking_board1_pcb.png]]
+**Board 1 PCB.** A1 (Teensy 4.1) and BZ1 (buzzer) are the heavy parts; staking sends vibration load through adhesive, not the solder.
+
+![[staking_board1_3d.png]]
+**Board 1 3D.**
+
+![[staking_force_vs_g.gif]]
+**GIF.** Joint load grows linearly with part mass and vibration level; parts above about 5 g get staked.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Apply adhesive between the part body and the board, or around a wire at the board edge.

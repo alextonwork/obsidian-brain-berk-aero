@@ -22,6 +22,20 @@ boards:
 > [!abstract] Definition
 > A switched circuit that delivers a controlled current pulse to an [[igniter]]. On [[Board 1]] each of two channels is: armed 13 V pyro rail (PYRO_ARMED_12V) → limiter resistor → e-match → [[MOSFET|low-side MOSFET]] (AO3400A) → ground, with a [[Flyback diode|flyback Schottky]] and a supply [[TVS diode|TVS]].
 
+## On our boards
+
+![[pchan_board1_pcb.png]]
+**Board 1 PCB.** PYRO1_LO (green) and PYRO1_FETMID (magenta): both Q11 and Q12 (AO3400A) must be on to fire.
+
+![[pchan_board1_sch.png]]
+**Board 1 schematic.** e-match → Q_ARM → Q_FIRE → GND.
+
+![[pchan_board1_3d.png]]
+**Board 1 3D.**
+
+![[pyro_channel_board1.gif]]
+**GIF.** $I=12.6/(2.35+1.0)\approx3.8$ A with a 1.0 Ω e-match; two series FETs need two separate commands.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Arming: the XT30 arm plug connects the pyro pack to the pyro rail; without it there is no energy on the channel at all ([[Arming plug]]).

@@ -22,6 +22,20 @@ boards:
 > [!abstract] Definition
 > The **average** voltage of a [[Differential signal|differential pair]] relative to ground, $V_{CM} = (V_+ + V_-)/2$, as opposed to the **difference** $V_+ - V_-$ that carries the signal.
 
+## On our boards
+
+![[cm_board1_pcb.png]]
+**Board 1 PCB.** U10 (TJA1051T/3) reads only $V_H-V_L$ within its common-mode range.
+
+![[cm_board1_sch.png]]
+**Board 1 schematic.**
+
+![[cm_board1_3d.png]]
+**Board 1 3D.**
+
+![[common_mode_can.gif]]
+**GIF.** $V_{CM}=(V_++V_-)/2$ can wander with ground offset; the receiver ignores it within range.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Noise coupling onto both wires of a tightly twisted or closely routed pair raises both equally: that is common-mode.

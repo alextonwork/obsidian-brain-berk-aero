@@ -19,6 +19,17 @@ boards:
 > [!abstract] Definition
 > A low-pass filter in front of an ADC that removes frequencies above half the sample rate, which would otherwise fold back as false low-frequency signals.
 
+## On our boards
+
+![[aa2_carrier_pcb.png]]
+**Carrier v3 PCB.** C8 (10 nF C0G, DEC-13) filters the load-cell pair; C6 (10 nF, elsewhere) sits on the divided pressure input at the Teensy end (DEC-07).
+
+![[aa2_carrier_3d.png]]
+**Carrier v3 3D.**
+
+![[anti_alias_rc_carrier.gif]]
+**GIF.** $f_c=1/(2\pi RC)$; the ADS1220 digital filter does the rest of the anti-aliasing.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Sampling at $f_s$ cannot tell $f$ from $f_s - f$.

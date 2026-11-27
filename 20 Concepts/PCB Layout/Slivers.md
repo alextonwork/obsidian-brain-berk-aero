@@ -17,6 +17,17 @@ boards:
 > [!abstract] Definition
 > Very thin copper or solder-mask features that can peel or break off during fabrication.
 
+## On our boards
+
+![[copper_sliver.gif]]
+**GIF.** A thin copper neck between two clearances is a sliver. The pour minimum width removes the thinnest ones.
+
+![[sliver_board1_pcb.png]]
+**Board 1 PCB.** Narrow pour fingers around U9 (TPS61088). The r36 JLC DFM danger list (FND-031) had no copper-sliver rows.
+
+![[sliver_board1_3d.png]]
+**Board 1 3D.**
+
 ## How it works (3 layers of "how?")
 
 - **How?** Created where pours squeeze between [[Pad size|pads]].

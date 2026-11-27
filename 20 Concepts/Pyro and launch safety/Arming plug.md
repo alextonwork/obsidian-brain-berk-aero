@@ -19,6 +19,20 @@ boards:
 > [!abstract] Definition
 > A removable connector that physically completes the pyro energy path. Unplugged, the fire circuit has no energy no matter what the electronics do.
 
+## On our boards
+
+![[armplug_board1_pcb.png]]
+**Board 1 PCB.** PYRO_BATT_RAW_12V (magenta) only reaches PYRO_ARMED_12V (green) through the plug on J_PYRO_ARM1.
+
+![[armplug_board1_sch.png]]
+**Board 1 schematic.**
+
+![[armplug_board1_3d.png]]
+**Board 1 3D.** "ARM PLUG" silk by the pads.
+
+![[arming_plug_board1.gif]]
+**GIF.** The plug is a mechanical interlock that firmware cannot override.
+
 ## How it works (3 layers of "how?")
 
 - **How?** The pyro pack connects to the board through an XT30.

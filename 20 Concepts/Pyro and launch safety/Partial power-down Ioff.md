@@ -20,6 +20,17 @@ boards:
 > [!abstract] Definition
 > A logic family feature (LV-A, LVC) where an input or output that is unpowered presents high impedance instead of conducting through its ESD diodes. Lets one domain stay off while a powered domain drives its inputs.
 
+## On our boards
+
+![[ioff_lc1_pcb.png]]
+**LC1 PCB.** FIRE_REQ_A/FIRE_CMD_A enter LVC/LV-A parts with Ioff, through 1 kΩ series resistors.
+
+![[ioff_lc1_sch.png]]
+**LC1 schematic.**
+
+![[ioff_partial_powerdown.gif]]
+**GIF.** Without Ioff, a high MCU pin could half-power the ARM logic through its protection diodes.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Normal CMOS inputs have a diode to VCC; drive an unpowered chip and you power it through that diode.

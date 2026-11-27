@@ -18,6 +18,17 @@ boards:
 > [!abstract] Definition
 > The unique label of each part (R21, U9, C5...).
 
+## On our boards
+
+![[refdes_board1_pcb.png]]
+**Board 1 PCB.** Silk labels U9 (TPS61088), C17 (22 µF), L_BOOST1 (1 µH) match the BOM and schematic.
+
+![[refdes_board1_3d.png]]
+**Board 1 3D.**
+
+![[refdes_prefix_counts_board1.gif]]
+**GIF.** Board 1 part count per prefix (R, C, U, Q, D, J, TP...).
+
 ## How it works (3 layers of "how?")
 
 - **How?** Assigned in the schematic.

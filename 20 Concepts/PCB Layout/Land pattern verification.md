@@ -16,6 +16,17 @@ boards:
 > [!abstract] Definition
 > Checking a footprint's [[Pad size|pads]] against the manufacturer's drawing: positions, sizes, pitch, pin 1, exposed pad.
 
+## On our boards
+
+![[landpat_board1_pcb.png]]
+**Board 1 PCB.** U2 (BMI088) LGA-16 land pattern: 0.25 x 0.675 mm pads to check against the Bosch drawing.
+
+![[landpat_board1_3d.png]]
+**Board 1 3D.**
+
+![[land_pattern_check_u2.gif]]
+**GIF.** Real U2 (BMI088) pad positions from the PCB with the 4.5 x 3.0 mm body drawn over them.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Read the mechanical drawing and recommended [[Footprint|land pattern]].

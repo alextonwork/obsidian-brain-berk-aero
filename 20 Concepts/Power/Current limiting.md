@@ -19,6 +19,23 @@ boards:
 > [!abstract] Definition
 > Deliberately capping the current a source can deliver, so a fault (short, stall, low-resistance load) cannot draw destructive current.
 
+## On our boards
+
+![[ilim_lc1_pcb.png]]
+**LC1 PCB.** R27 (3.74 kΩ) on EF_ILIM sets the U5 (TPS26636) fire-path limit (DEC-002).
+
+![[ilim_lc1_sch.png]]
+**LC1 schematic.** U5 (TPS26636) with ILIM, UVLO (360k/100k ≈ 5.5 V) and IMON.
+
+![[ilim_board1_pcb.png]]
+**Board 1 PCB.** U12 (TPS2557) limits the Board 2 port 5V_B2 (green) to 1.80-2.28 A via R21 (53.6 kΩ).
+
+![[ilim_board1_3d.png]]
+**Board 1 3D.**
+
+![[efuse_ilim_tps26636.gif]]
+**GIF.** Limit current scales as $1/R_{ILIM}$ (inverse-law fit through the LC1 design point; see the datasheet table for the exact constant).
+
 ## How it works (3 layers of "how?")
 
 - **How?** Passive: a series resistor ($I = V/R$) — [[Board 1]] [[Pyro current limiting resistor|pyro limiter]].

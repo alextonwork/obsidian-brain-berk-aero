@@ -18,6 +18,26 @@ boards:
 > [!abstract] Definition
 > A diode across an inductive load (or from a [[Switch node|switch node]] back to the supply) that gives the inductor's current somewhere to go when the switch opens, clamping the voltage spike.
 
+## On our boards
+
+![[flyback_board1_pcb.png]]
+**Board 1 PCB.** D3/D4 (SS14 flyback clamps) return lead energy from the low-side node to PYRO_ARMED_12V (FND-009).
+
+![[flyback_board1_sch.png]]
+**Board 1 schematic.**
+
+![[flyback_board1_3d.png]]
+**Board 1 3D.**
+
+![[flyback_lc1_pcb.png]]
+**LC1 PCB.** D22 (PMEG4030ER, 40 V 3 A Schottky) stops FIRE_P swinging below GND at U5 OUT (DEC-026).
+
+![[flyback_lc1_sch.png]]
+**LC1 schematic.**
+
+![[flyback_clamp_pyro.gif]]
+**GIF.** $V=L\,di/dt$: without a path the lead inductance drives the node far past the rail; the diode gives the current a loop.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Current in an inductance cannot stop instantly: $V = L\,di/dt$.

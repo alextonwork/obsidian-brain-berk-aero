@@ -23,6 +23,17 @@ boards:
 
 ![[plot_microstrip_z0.png]]
 
+## On our boards
+
+![[mstrip_board1_pcb.png]]
+**Board 1 PCB.** GPS_RF_IN: 0.36 mm on F.Cu over the In1 GND plane, $Z_0\approx51$ Ω calculated.
+
+![[mstrip_board1_3d.png]]
+**Board 1 3D.**
+
+![[microstrip_z0_vs_width.gif]]
+**GIF.** Hammerstad-Jensen $Z_0$ (same formula as rework/scripts/z.py): widening 0.2 → 0.36 mm drops 68 → 51 Ω.
+
 ## How it works (3 layers of "how?")
 
 - **How?** A trace and its plane are a transmission line with capacitance and inductance per unit length.

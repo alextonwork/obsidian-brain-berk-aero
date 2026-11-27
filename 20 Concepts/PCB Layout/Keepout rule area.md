@@ -18,6 +18,17 @@ boards:
 > [!abstract] Definition
 > A [[KiCad 7 versus KiCad 10|KiCad]] rule area that forbids tracks, [[Via|vias]], copper or [[Pad size|pads]] on chosen layers inside a region.
 
+## On our boards
+
+![[keepout_board1_pcb.png]]
+**Board 1 PCB.** Two F.Cu rule areas (tracks not allowed) under U2 (BMI088) and U4 (BMP581), plus a third on all copper at the right edge (x ≈ 71 mm).
+
+![[keepout_board1_3d.png]]
+**Board 1 3D.**
+
+![[keepout_rule_area.gif]]
+**GIF.** A keepout makes the DRC reject any track inside it, so routing goes around.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Drawn like a [[Copper pour|zone]] with "keepout" rules.

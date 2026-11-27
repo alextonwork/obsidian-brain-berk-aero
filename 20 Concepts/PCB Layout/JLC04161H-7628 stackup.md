@@ -19,6 +19,17 @@ boards:
 > [!abstract] Definition
 > JLCPCB's standard 4-layer 1.6 mm stackup using 7628 glass [[Prepreg and core|prepreg]]: outer prepreg about 0.2104 mm, εr about 4.4.
 
+## On our boards
+
+![[stack_board1_pcb.png]]
+**Board 1 PCB.** The GPS feed by J_GPS1 (U.FL) is sized for this stackup: 0.36 mm → 51 Ω (DEC-004; UNK-003 open until chosen at order).
+
+![[stack_board1_3d.png]]
+**Board 1 3D.**
+
+![[jlc04161h_7628_stackup.gif]]
+**GIF.** Layer order of the JLC04161H-7628 stack used for the Board 1 impedance numbers ($h=0.2104$ mm, $E_r=4.4$).
+
 ## How it works (3 layers of "how?")
 
 - **How?** Top copper → 0.2104 mm 7628 prepreg → In1 → core → In2 → prepreg → bottom.

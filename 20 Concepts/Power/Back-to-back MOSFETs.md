@@ -16,6 +16,17 @@ boards:
 > [!abstract] Definition
 > Two N-channel [[MOSFET|MOSFETs]] in series with their drains (or sources) joined, so their body diodes point opposite ways and the pair can block current in **both** directions.
 
+## On our boards
+
+![[b2b_lc1_pcb.png]]
+**LC1 PCB.** Q1 and Q2 (CSD17577Q3A) share PROT_DRAIN (green); U1 (S-8252) drives their gates.
+
+![[b2b_lc1_sch.png]]
+**LC1 schematic.** Common-drain pair in the pack minus lead, driven by U1 (S-8252).
+
+![[back_to_back_fets.gif]]
+**GIF.** Opposed body diodes let U1 (S-8252) block charge and discharge separately.
+
 ## How it works (3 layers of "how?")
 
 - **How?** A single MOSFET always conducts through its body diode in one direction.

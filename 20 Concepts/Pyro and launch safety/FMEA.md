@@ -20,6 +20,17 @@ boards:
 > [!abstract] Definition
 > **Failure modes and effects analysis**: for each part and each way it can fail, write down the effect, how it is detected and what limits it.
 
+## On our boards
+
+![[fmea_lc1_pcb.png]]
+**LC1 PCB.** Detection parts listed in the FMEA: U11 (TPS3430) watches U13 (STM32G071) through KICK/WDOG_OK.
+
+![[fmea_lc1_sch.png]]
+**LC1 schematic.**
+
+![[fmea_single_faults_lc1.gif]]
+**GIF.** Failure modes from the spec scope, grouped by what the formal model says each one breaks.
+
 ## How it works (3 layers of "how?")
 
 - **How?** List components and their failure modes (open, short, stuck, drift).

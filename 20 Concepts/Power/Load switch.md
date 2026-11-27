@@ -18,6 +18,20 @@ boards:
 > [!abstract] Definition
 > A small IC that switches a power rail on and off under logic control and limits the current through it, so a downstream short does not drag the source down.
 
+## On our boards
+
+![[lsw_board1_pcb.png]]
+**Board 1 PCB.** 5V_SYS (magenta) in, 5V_B2 (green) out to J_PWR1 (Board 2).
+
+![[lsw_board1_sch.png]]
+**Board 1 schematic.** U12 (TPS2557) with ILIM, EN and FLT.
+
+![[lsw_board1_3d.png]]
+**Board 1 3D.**
+
+![[load_switch_limit_u12.gif]]
+**GIF.** A load switch adds on/off control and a current limit to a rail (limit knee simplified).
+
 ## How it works (3 layers of "how?")
 
 - **How?** An internal [[MOSFET]] passes the rail when EN is high.

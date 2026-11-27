@@ -19,6 +19,17 @@ boards:
 > [!abstract] Definition
 > A short narrow section where a wide track must enter a small pad at fine pitch.
 
+## On our boards
+
+![[neck_board1_pcb.png]]
+**Board 1 PCB.** PYRO_ARMED_12V (green) runs 1.0 mm, then necks down to 0.3 mm for the low-current branch to R34 (330 kΩ sense divider) and TP17.
+
+![[neck_board1_3d.png]]
+**Board 1 3D.**
+
+![[neckdown_current_capacity.gif]]
+**GIF.** $I=0.048\,\Delta T^{0.44}A^{0.725}$ (A in mil², 1 oz): the 0.3 mm neck only carries the µA sense current.
+
 ## How it works (3 layers of "how?")
 
 - **How?** A 0.8 mm fire track cannot enter a 0.4 mm pad at 0.65 mm pitch.

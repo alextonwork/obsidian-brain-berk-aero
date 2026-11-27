@@ -20,6 +20,17 @@ boards:
 > [!abstract] Definition
 > [[LC1]]'s 12-position selector that sets the firmware countdown: positions 1-6 are 10, 15, 20, 30, 45 and 60 s, read as an analog voltage from a resistor ladder; positions 7-12 and an open wiper read INVALID and firmware refuses to arm.
 
+## On our boards
+
+![[dial_lc1_pcb.png]]
+**LC1 PCB.** J12 brings the dial wiper and taps to DIAL_ADC.
+
+![[dial_lc1_sch.png]]
+**LC1 schematic.**
+
+![[countdown_dial_ladder.gif]]
+**GIF.** One ADC pin reads 12 positions; out-of-range voltages are refused, not guessed.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Seven 4.7 kΩ resistors in series form a ladder; the dial's wiper picks a tap, giving one of several distinct voltages on DIAL_ADC ([[Voltage divider]]).

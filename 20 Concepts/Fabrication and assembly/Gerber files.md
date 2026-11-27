@@ -20,6 +20,14 @@ boards:
 > [!abstract] Definition
 > The industry file format (RS-274X / X2) that describes each PCB layer as 2D artwork: copper, [[Solder mask|solder mask]], silkscreen, paste and [[Board outline|outline]]. The fab plots them directly.
 
+## On our boards
+
+![[gerber_board1_pcb.png]]
+**Board 1 PCB.** All layers shown together; each one becomes its own Gerber file (F_Cu, B_Cu, F_Silkscreen, Edge_Cuts...).
+
+![[gerber_layers_stack_u9.gif]]
+**GIF.** Real Board 1 layers around U9 (TPS61088) added one Gerber file at a time.
+
 ## How it works (3 layers of "how?")
 
 - **How?** [[KiCad 7 versus KiCad 10|KiCad]] (or `kicad-cli pcb export gerbers`) writes one file per layer.

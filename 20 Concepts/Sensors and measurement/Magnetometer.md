@@ -18,6 +18,20 @@ boards:
 > [!abstract] Definition
 > [[Board 1]]'s MEMSIC MMC5983MA 3-axis magnetometer (±8 G = ±800 µT range), [[I2C]] address 0x30, axes rotated 90° on the board (handled in firmware).
 
+## On our boards
+
+![[mag_board1_pcb.png]]
+**Board 1 PCB.** U5 (MMC5983MA) with its MAG_CAP set/reset capacitor (green), kept away from pyro current (FND-005).
+
+![[mag_board1_sch.png]]
+**Board 1 schematic.**
+
+![[mag_board1_3d.png]]
+**Board 1 3D.**
+
+![[magnetometer_heading.gif]]
+**GIF.** Heading comes from the field direction in the board frame (after hard/soft-iron calibration).
+
 ## How it works (3 layers of "how?")
 
 - **How?** Anisotropic magnetoresistive elements change resistance with field direction.

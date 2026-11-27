@@ -18,6 +18,17 @@ boards:
 > [!abstract] Definition
 > Four resistors in a diamond, excited across one diagonal and read across the other. When balanced the output is zero; any small change in one arm gives an output proportional to the change.
 
+## On our boards
+
+![[bridge_carrier_pcb.png]]
+**Carrier v3 PCB.** Bridge excitation AVDD_SEL and outputs LC_SIG± at J8.
+
+![[bridge_carrier_3d.png]]
+**Carrier v3 3D.**
+
+![[wheatstone_bridge_output.gif]]
+**GIF.** The balanced bridge reads 0 V at no load; only the imbalance shows, doubling as temperature compensation.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Two voltage dividers share the excitation.

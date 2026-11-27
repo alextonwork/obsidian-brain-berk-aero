@@ -21,6 +21,17 @@ boards:
 > [!abstract] Definition
 > **Galvanic isolation** means two circuits exchange a signal or power with **no conductive path** between them: the information crosses as light (optocoupler), a magnetic field (transformer) or an electric field (capacitive isolator).
 
+## On our boards
+
+![[galv_carrier_pcb.png]]
+**Carrier v3 PCB.** J19 brings SYNC_BOX and B1_GND (magenta) only to the LED side of U2 (PC817C).
+
+![[galv_carrier_3d.png]]
+**Carrier v3 3D.**
+
+![[galvanic_isolation_offset.gif]]
+**GIF.** With no conductor between the grounds, an offset makes no current; only light crosses.
+
 ## How it works (3 layers of "how?")
 
 - **How?** An isolator has an input side and an output side with an insulating barrier between them, rated in volts it can withstand.

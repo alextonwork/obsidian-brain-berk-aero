@@ -19,6 +19,17 @@ boards:
 > [!abstract] Definition
 > Soldering parts one at a time with an iron. [[Carrier v3|The carrier]] boards are designed for it: through-hole wherever possible, only three SMD parts ([[LP2985]] [[Package types|SOT-23]]-5, [[Schottky diode|BAT54S]] SOT-23, JST-GH).
 
+## On our boards
+
+![[handsolder_carrier_pcb.png]]
+**Carrier v3 PCB.** J8 (load-cell terminal) and J11 (pressure terminal): all through-hole, made to be hand-soldered.
+
+![[handsolder_carrier_3d.png]]
+**Carrier v3 3D.** J8 and J11.
+
+![[hand_solder_joint_temperature.gif]]
+**GIF.** The pad passes the solder melting point in about a second; hold time should stay near 3 s.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Heat the pad and lead together, feed solder to the joint, not the iron.

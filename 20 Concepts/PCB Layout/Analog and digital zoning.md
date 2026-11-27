@@ -21,6 +21,23 @@ boards:
 
 ![[carrier_v3_routing_plot.png]]
 
+## On our boards
+
+![[zoning_board1_pcb.png]]
+**Board 1 PCB.** Sensors U5 (MMC5983MA) and U4 (BMP581) sit away from the Teensy A1; 3V3_A (magenta) and 3V3_D (green) are separate pours.
+
+![[zoning_board1_3d.png]]
+**Board 1 3D.** Sensor zone in the render.
+
+![[zoning_carrier_pcb.png]]
+**Carrier v3 PCB.** ADC sockets J6/J7 sit with the +5VA analog net, away from the Teensy sockets J1/J2.
+
+![[zoning_carrier_3d.png]]
+**Carrier v3 3D.**
+
+![[zoning_noise_vs_distance.gif]]
+**GIF.** Separating by placement: noise coupled into the analog block falls with distance from the digital block.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Put analog parts and their connectors in one [[Copper pour|zone]], digital in another.

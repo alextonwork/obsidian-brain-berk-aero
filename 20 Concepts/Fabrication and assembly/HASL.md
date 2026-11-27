@@ -18,6 +18,17 @@ boards:
 > [!abstract] Definition
 > Hot-air solder levelling: the board is dipped in molten (lead-free) solder and excess blown off with hot air knives.
 
+## On our boards
+
+![[hasl_carrier_pcb.png]]
+**Carrier v3 PCB.** J6 (2.54 mm pitch socket): big pads and holes that suit leaded HASL.
+
+![[hasl_carrier_3d.png]]
+**Carrier v3 3D.** J6 and its neighbours.
+
+![[hasl_vs_enig_pad_profile.gif]]
+**GIF.** A HASL pad is domed, ENIG is flat: HASL is fine for through-hole and coarse pitch, not for fine-pitch parts.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Solder wets all exposed copper.

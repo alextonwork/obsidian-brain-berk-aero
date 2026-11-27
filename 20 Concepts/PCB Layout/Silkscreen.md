@@ -20,6 +20,17 @@ boards:
 > [!abstract] Definition
 > The printed ink layer with [[Reference designator|reference designators]], polarity marks, labels and logos.
 
+## On our boards
+
+![[silk_board1_pcb.png]]
+**Board 1 PCB.** Silk (yellow) near R_PYRO3/R_PYRO4 (4.7 Ω): ref labels plus the board-level warning text added for FND-029.
+
+![[silk_board1_3d.png]]
+**Board 1 3D.** The same silk as white ink.
+
+![[silkscreen_fnd020_fixes.gif]]
+**GIF.** Counts from FND-020 and FND-031: labels were moved off pads; the remaining silk-to-hole flags are the logo and labels near NPTH.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Printed after the [[Solder mask|mask]].

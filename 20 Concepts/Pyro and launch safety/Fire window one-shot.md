@@ -22,6 +22,17 @@ boards:
 > [!abstract] Definition
 > The analog timer that closes the fire window: when USED sets, it charges a capacitor C_W through R_W; a comparator drops [[Hardware sequencer|NOT_EXPIRED]] when C_W passes half the ARM rail. The window can open only once per ARM power cycle.
 
+## On our boards
+
+![[window_lc1_pcb.png]]
+**LC1 PCB.** CW copper (green) kept short beside U8 (TLV7031), ~13-17 mm after DEC-028, to limit leakage.
+
+![[window_lc1_sch.png]]
+**LC1 schematic.** RC one-shot: window 1.49 s nominal, 1.37-1.73 s worst case (DEC-018).
+
+![[fire_window_rc_lc1.gif]]
+**GIF.** $t=RC\ln2$; leakage on CW would lengthen the window, the unsafe direction (DEC-028).
+
 ## How it works (3 layers of "how?")
 
 - **How?** USED going high drives R_W into C_W; $V_C = V_{ARM}(1-e^{-t/RC})$.

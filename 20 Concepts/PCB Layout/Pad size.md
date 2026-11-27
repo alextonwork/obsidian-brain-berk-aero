@@ -17,6 +17,17 @@ boards:
 > [!abstract] Definition
 > The copper land diameter or shape for a component lead or SMD terminal.
 
+## On our boards
+
+![[pad_board1_pcb.png]]
+**Board 1 PCB.** Pad sizes side by side: R_PYRO1 (4.7 Ω 2512) vs a nearby 0603 part.
+
+![[pad_board1_3d.png]]
+**Board 1 3D.**
+
+![[pad_sizes_board1.gif]]
+**GIF.** Pad areas taken from the real Board 1 footprints.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Through-hole: pad diameter = hole + [[Annular ring|ring]].

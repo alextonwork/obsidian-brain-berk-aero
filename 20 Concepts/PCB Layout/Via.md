@@ -20,6 +20,17 @@ boards:
 > [!abstract] Definition
 > A plated hole that connects copper on different layers. Described by drill (hole) diameter and pad (ring) diameter, e.g. 0.6/0.3 mm.
 
+## On our boards
+
+![[via_board1_pcb.png]]
+**Board 1 PCB.** Vias of three sizes; the HiCurrent netclass uses 0.8 / 0.4 mm on the pyro nets.
+
+![[via_board1_3d.png]]
+**Board 1 3D.**
+
+![[board1_via_sizes.gif]]
+**GIF.** Via size mix counted from the Board 1 PCB file.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Drilled, then the barrel is copper plated.

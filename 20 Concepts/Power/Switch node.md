@@ -20,6 +20,20 @@ boards:
 > [!abstract] Definition
 > The node between a converter's switch(es) and its inductor (SW). It swings between ground and the input/output voltage at the [[Switching frequency|switching frequency]] with very fast edges.
 
+## On our boards
+
+![[swnode_board1_pcb.png]]
+**Board 1 PCB.** BOOST_SW (green) kept short: a big, fast-switching copper area is an antenna.
+
+![[swnode_board1_sch.png]]
+**Board 1 schematic.**
+
+![[swnode_board1_3d.png]]
+**Board 1 3D.**
+
+![[switch_node_boost.gif]]
+**GIF.** Large $dV/dt$ on the SW node couples noise capacitively, so its copper area stays small.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Each edge moves the node by several volts in nanoseconds (high dv/dt).

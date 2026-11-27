@@ -25,6 +25,14 @@ boards:
 > [!abstract] Definition
 > The physical part bodies used on the boards and what they mean for assembly: through-hole (THT), SOT-23, SOD-123, 0603/0805/1206/1210/2512 chips, SOIC, TSSOP/HTSSOP, QFN/SON, LGA, LQFP.
 
+## On our boards
+
+![[packages_board1_pcb.png]]
+**Board 1 PCB.** Same board, very different bodies: R_PYRO1 (2512), C17 (1206), Q11 (SOT-23), U9 (VQFN-20), R3 (0603).
+
+![[package_footprint_areas.gif]]
+**GIF.** Package body areas used on Board 1, 0603 to 2512.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Chip sizes are imperial codes: 0603 = 0.06 × 0.03 in (1.6 × 0.8 mm), 2512 = 6.3 × 3.2 mm.

@@ -21,6 +21,17 @@ boards:
 > [!abstract] Definition
 > Dedicated [[Pad size|pads]] (or hooks) for probing a net with a meter or scope.
 
+## On our boards
+
+![[tp_board1_pcb.png]]
+**Board 1 PCB.** Probe pads TP21 (CAN_H), TP22 (CAN_L), TP23 (SYNC), TP24 (FAULT_N) near the top edge.
+
+![[tp_board1_3d.png]]
+**Board 1 3D.** Gold 1.0 mm pads.
+
+![[test_points_board1.gif]]
+**GIF.** What the 25 Board 1 test points cover.
+
 ## How it works (3 layers of "how?")
 
 - **How?** A pad or hole separate from component pads (ECSS 14.3.3g).

@@ -23,6 +23,20 @@ boards:
 
 ![[board1_power_audit.png]]
 
+## On our boards
+
+![[hotloop_board1_pcb.png]]
+**Board 1 PCB.** The REV-B boost hot loop: U9 (TPS61088) SW/VOUT/PGND with C17 (22 µF) 1.8 mm away (FND-001).
+
+![[hotloop_board1_sch.png]]
+**Board 1 schematic.**
+
+![[hotloop_board1_3d.png]]
+**Board 1 3D.**
+
+![[hot_loop_boost.gif]]
+**GIF.** In a boost the output-cap loop carries the chopped current, so it must be the smallest loop.
+
 ## How it works (3 layers of "how?")
 
 - **How?** In a boost, the switched current flows switch → output capacitor → ground → back to the switch; in a buck, input cap → high-side switch → [[MOSFET|low-side switch]] → ground → input cap.

@@ -19,6 +19,17 @@ boards:
 > [!abstract] Definition
 > The PCB land pattern of a part: [[Pad size|pads]], holes, [[Silkscreen|silk]], courtyard and fab [[Board outline|outline]].
 
+## On our boards
+
+![[fp_board1_pcb.png]]
+**Board 1 PCB.** The U9 (TPS61088) footprint: copper pads, silk and courtyard (yellow box).
+
+![[fp_board1_3d.png]]
+**Board 1 3D.** The package on those pads.
+
+![[footprint_pads_u9.gif]]
+**GIF.** Real U9 (TPS61088) pad positions from the Board 1 PCB, drawn pad by pad.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Drawn from the datasheet\'s recommended land pattern.

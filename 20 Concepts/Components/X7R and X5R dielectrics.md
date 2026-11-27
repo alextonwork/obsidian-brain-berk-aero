@@ -21,6 +21,26 @@ boards:
 > [!abstract] Definition
 > Class 2 ceramics. X7R: −55 to +125 °C, ±15 %. X5R: −55 to +85 °C, ±15 %. High [[Dielectric constant|permittivity]], but lose capacitance with [[MLCC DC bias derating|DC bias]] and age logarithmically.
 
+## On our boards
+
+![[x7r_board1_pcb.png]]
+**Board 1 PCB.** X5R bulk cap C17 (22 µF) next to X7R C15 (2.7 nF) on the boost block.
+
+![[x7r_board1_sch.png]]
+**Board 1 schematic.** The same X5R/X7R parts.
+
+![[x7r_board1_3d.png]]
+**Board 1 3D.** C17, C41, C2.
+
+![[x7r_carrier_pcb.png]]
+**Carrier v3 PCB.** X7R 10 nF C0G C8 on the load-cell signal (the other 10 nF caps are X7R).
+
+![[x7r_carrier_3d.png]]
+**Carrier v3 3D.** The disc ceramics.
+
+![[x7r_x5r_temperature.gif]]
+**GIF.** Class 2 temperature swing: X7R stays within ±15 % to 125 °C, X5R only to 85 °C.
+
 ## How it works (3 layers of "how?")
 
 - **How?** The code is (low temp)(high temp)(tolerance over that range).

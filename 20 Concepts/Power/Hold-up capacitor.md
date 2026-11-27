@@ -17,6 +17,17 @@ boards:
 > [!abstract] Definition
 > A large capacitor meant to keep a system alive briefly through a supply drop (e.g. while writing a file before shutdown).
 
+## On our boards
+
+![[holdup_carrier_pcb.png]]
+**Carrier v3 PCB.** C1 (2200 µF, footprint fitted but DNP) on +5V (green) after D1 (Schottky): a hold-up option.
+
+![[holdup_carrier_3d.png]]
+**Carrier v3 3D.**
+
+![[holdup_carrier_c1.gif]]
+**GIF.** The diode stops the cap back-feeding the source; the cap rides through short dropouts.
+
 ## How it works (3 layers of "how?")
 
 - **How?** It stores $E = \\tfrac12 CV^2$.

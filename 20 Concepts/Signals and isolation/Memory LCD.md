@@ -18,6 +18,17 @@ boards:
 > [!abstract] Definition
 > A Sharp memory-in-pixel LCD: each pixel holds its state in a tiny SRAM cell, so the display is reflective, needs no backlight and draws microwatts while static.
 
+## On our boards
+
+![[mlcd_lc1_pcb.png]]
+**LC1 PCB.** J13 (JST-XH) cables to the Sharp memory LCD: SPI plus DISP_CS and DISP_EXTCOM (DEC-006).
+
+![[mlcd_lc1_sch.png]]
+**LC1 schematic.**
+
+![[memory_lcd_power.gif]]
+**GIF.** EXTCOM toggles the liquid-crystal polarity about once a second; nothing else draws power while static.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Firmware writes lines over [[SPI]].

@@ -19,6 +19,17 @@ boards:
 > [!abstract] Definition
 > Gaps or slots that divide a ground (or power) plane into separate regions.
 
+## On our boards
+
+![[plane_split_return.gif]]
+**GIF.** A gap in the reference plane forces the return current around it.
+
+![[split_board1_pcb.png]]
+**Board 1 PCB.** Board 1 keeps In1 as one GND plane and splits only the supply copper: 3V3_A (magenta) and 3V3_D (green) joined through FB1 (600 Ω bead).
+
+![[split_board1_3d.png]]
+**Board 1 3D.**
+
 ## How it works (3 layers of "how?")
 
 - **How?** A signal crossing a split has no plane under it for that stretch.

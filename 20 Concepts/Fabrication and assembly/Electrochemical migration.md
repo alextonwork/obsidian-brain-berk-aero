@@ -19,6 +19,17 @@ boards:
 > [!abstract] Definition
 > **ECM**: metal ions dissolving at one conductor and depositing as dendrites toward another across a board *surface*, in the presence of moisture, bias and ionic contamination (often flux residue).
 
+## On our boards
+
+![[ecm_board1_pcb.png]]
+**Board 1 PCB.** The 12 V armed pyro net (green) runs close to GND (magenta): the highest-voltage surface gap on the board.
+
+![[ecm_board1_3d.png]]
+**Board 1 3D.** Same area in the render.
+
+![[ecm_dendrite_growth.gif]]
+**GIF.** Dendrites grow from cathode to anode across a contaminated, damp surface and can bridge the gap.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Moisture plus ionic residue forms an electrolyte film.

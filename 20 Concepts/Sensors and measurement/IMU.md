@@ -19,6 +19,20 @@ boards:
 > [!abstract] Definition
 > An **inertial measurement unit**: accelerometers and gyroscopes in one package. [[Board 1]] has a Bosch BMI088 (±24 g accel, ±2000 °/s gyro) plus an ADXL375 (±200 g high-g accelerometer).
 
+## On our boards
+
+![[imu_board1_pcb.png]]
+**Board 1 PCB.** U2 (BMI088) for attitude and U3 (ADXL375) for high-g events.
+
+![[imu_board1_sch.png]]
+**Board 1 schematic.**
+
+![[imu_board1_3d.png]]
+**Board 1 3D.**
+
+![[imu_gyro_integration.gif]]
+**GIF.** $\theta=\int\omega\,dt$: any gyro bias integrates into drift, so attitude filters blend in the accelerometer.
+
 ## How it works (3 layers of "how?")
 
 - **How?** MEMS proof masses deflect under acceleration; capacitive combs measure the deflection.

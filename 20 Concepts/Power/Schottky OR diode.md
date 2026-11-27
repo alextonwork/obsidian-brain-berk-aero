@@ -17,6 +17,17 @@ boards:
 > [!abstract] Definition
 > A [[Schottky diode]] in series with an alternative supply so that it can feed a rail without being back-fed (a "diode-OR").
 
+## On our boards
+
+![[schor_carrier_pcb.png]]
+**Carrier v3 PCB.** D1 (Schottky) feeds +5V (green) and blocks back-feed into its source.
+
+![[schor_carrier_3d.png]]
+**Carrier v3 3D.**
+
+![[schottky_or_carrier.gif]]
+**GIF.** Whichever input is higher supplies the rail; a Schottky keeps the loss small.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Current flows only from anode to cathode.

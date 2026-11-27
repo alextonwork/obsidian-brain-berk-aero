@@ -20,6 +20,17 @@ boards:
 > [!abstract] Definition
 > Interference that happens because two circuits **share a conductor** (a ground wire, a plane neck, a via): one circuit's current through that shared impedance becomes a voltage in the other.
 
+## On our boards
+
+![[cic_lc1_pcb.png]]
+**LC1 PCB.** DEC-027: R34 taps R33 pad 1 by its own 0.2 mm track, so no fire current shares the sense copper.
+
+![[cic_lc1_sch.png]]
+**LC1 schematic.**
+
+![[common_impedance_shunt.gif]]
+**GIF.** $V_{err}=I\,R_{shared}$: 1 mΩ of shared copper is already a 10 % error on a 10 mΩ shunt.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Circuit A's [[Return current path|return current]] $I_A$ flows through a shared impedance $Z$.

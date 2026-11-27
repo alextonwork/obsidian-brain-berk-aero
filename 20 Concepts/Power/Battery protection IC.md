@@ -19,6 +19,17 @@ boards:
 > [!abstract] Definition
 > A small IC on a lithium pack that watches each cell and the pack current, and opens two [[Back-to-back MOSFETs|back-to-back MOSFETs]] on over-charge, over-discharge or over-current.
 
+## On our boards
+
+![[prot_lc1_pcb.png]]
+**LC1 PCB.** U1 (S-8252) senses the pack through R3 (2 kΩ) on VM and drives PROT_DO/PROT_CO.
+
+![[prot_lc1_sch.png]]
+**LC1 schematic.** U1 (S-8252) with R1/R2 (470 Ω) and C1/C2 (100 nF) supply filters.
+
+![[s8252_overcurrent.gif]]
+**GIF.** $I_{trip}=V_{OCD}/R_{FETs}=0.200/0.0086\approx23$ A (paper-design FET values; LC1 uses CSD17577Q3A).
+
 ## How it works (3 layers of "how?")
 
 - **How?** It measures each cell voltage (2 cells for [[S-8252]]) and the voltage across the FETs (as a current sense).

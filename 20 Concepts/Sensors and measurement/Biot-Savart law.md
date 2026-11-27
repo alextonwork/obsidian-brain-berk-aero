@@ -19,6 +19,17 @@ boards:
 > [!abstract] Definition
 > The law giving the magnetic field produced by a current-carrying conductor: each small piece of current $I\,d\vec l$ contributes $d\vec B = \frac{\mu_0}{4\pi}\frac{I\,d\vec l\times\hat r}{r^2}$.
 
+## On our boards
+
+![[biot_board1_pcb.png]]
+**Board 1 PCB.** FND-005: the pyro limiter sat 10.6 mm from U5 (MMC5983MA); a fire pulse there exceeds Earth's field.
+
+![[biot_board1_3d.png]]
+**Board 1 3D.**
+
+![[biot_savart_pyro_to_mag.gif]]
+**GIF.** Long straight wire: $B=\mu_0I/(2\pi r)$; 3.8 A at 10.6 mm ≈ 72 µT.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Break the copper path into short segments.

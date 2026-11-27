@@ -18,6 +18,11 @@ boards:
 > [!abstract] Definition
 > Pours made of a crosshatch grid instead of solid copper.
 
+## On our boards
+
+![[hatched_vs_solid_pour.gif]]
+**GIF.** Hatched pours trade copper for flex/weight. Not on our boards: every zone on Board 1, LC1 and Carrier v3 is solid fill.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Copper lines in a mesh.

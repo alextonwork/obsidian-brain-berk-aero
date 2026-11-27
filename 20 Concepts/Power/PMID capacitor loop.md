@@ -20,6 +20,20 @@ boards:
 
 ![[board1_charger_after.png]]
 
+## On our boards
+
+![[pmid_board1_pcb.png]]
+**Board 1 PCB.** CHG_PMID (green) caps C4/C5 return to U8 (BQ25622) pin 15 on F.Cu after DEC-006.
+
+![[pmid_board1_sch.png]]
+**Board 1 schematic.** PMID decoupling.
+
+![[pmid_board1_3d.png]]
+**Board 1 3D.**
+
+![[pmid_loop_fnd012.gif]]
+**GIF.** The PMID cap is the input hot-loop cap of the charger buck; its ground must reach the IC without vias (datasheet §11.1).
+
 ## How it works (3 layers of "how?")
 
 - **How?** TI §11.1 step 1: put the PMID caps closest, with their ground "close to the GND pin using the shortest copper trace or [[Solid ground plane|GND plane]] on the same layer as the IC".

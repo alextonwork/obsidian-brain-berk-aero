@@ -17,6 +17,20 @@ boards:
 > [!abstract] Definition
 > Removing a constant magnetic offset (from magnets, steel or steady currents on the board) from a magnetometer by rotating it through all orientations and finding the centre of the measured sphere.
 
+## On our boards
+
+![[hardiron_board1_pcb.png]]
+**Board 1 PCB.** U5 (MMC5983MA): nearby steel and steady currents add a fixed offset that calibration removes.
+
+![[hardiron_board1_sch.png]]
+**Board 1 schematic.**
+
+![[hardiron_board1_3d.png]]
+**Board 1 3D.**
+
+![[hard_iron_offset.gif]]
+**GIF.** Rotate the board; the readings trace a sphere whose centre is the hard-iron offset.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Rotate the installed board through many orientations.

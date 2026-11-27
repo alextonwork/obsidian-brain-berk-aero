@@ -20,6 +20,17 @@ boards:
 > [!abstract] Definition
 > The [[LC1]] [[LC paper design|paper design]]'s thesis: **the fire path is a dead bus except inside one hardware-bounded window that only a continuous human press can open.** "Hardware owns energy and time; firmware owns information."
 
+## On our boards
+
+![[deadbus_lc1_pcb.png]]
+**LC1 PCB.** KEY_SENSE (green, one 1.5 mm track, DEC-025) joins J5 (KEY NO) to J6 (ABORT NC); VINT (magenta) feeds the eFuse and ARM LDO.
+
+![[deadbus_lc1_sch.png]]
+**LC1 schematic.**
+
+![[dead_bus_fire_path.gif]]
+**GIF.** Contacts carry the fire current itself, so no logic can energise the bus with the key out.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Energy: the key's NO contact and ABORT's NC contact are in series with the fire current, ahead of the [[eFuse]], so key out or ABORT pressed removes energy mechanically ([[Key switch and ABORT]]).

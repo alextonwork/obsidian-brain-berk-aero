@@ -21,6 +21,26 @@ boards:
 > [!abstract] Definition
 > A ferrite sleeve or chip that acts as a frequency-dependent resistor: near zero at DC, hundreds of ohms (mostly resistive) at tens to hundreds of MHz. Used to keep HF noise off a branch.
 
+## On our boards
+
+![[ferrite_board1_pcb.png]]
+**Board 1 PCB.** FB1 (600 Ω ferrite bead) between 3V3_D (green) and 3V3_A (magenta).
+
+![[ferrite_board1_sch.png]]
+**Board 1 schematic.** FB1 feeds the analog rail 3V3_A from 3V3_D.
+
+![[ferrite_board1_3d.png]]
+**Board 1 3D.** FB1 (0603) next to TP10.
+
+![[ferrite_lc1_pcb.png]]
+**LC1 PCB.** FB1 and FB2 (12 A ferrite beads) in the pad lead path; FIRE_P/PAD_P and FIRE_N/PAD_N highlighted.
+
+![[ferrite_lc1_sch.png]]
+**LC1 schematic.** FB1/FB2 (12 A beads) block RF pickup on the igniter leads.
+
+![[ferrite_bead_impedance.gif]]
+**GIF.** $|Z|$ of a 600 Ω @ 100 MHz bead: near 0 Ω at 600 kHz (boost switching), ~600 Ω at 100 MHz where noise is turned to heat.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Current makes flux in the ferrite; at high frequency the ferrite's losses turn that flux into heat.

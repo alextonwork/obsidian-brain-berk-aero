@@ -23,6 +23,17 @@ boards:
 
 ![[board1_r35_layers.png]]
 
+## On our boards
+
+![[board1_stackup_roles.gif]]
+**GIF.** Board 1 4-layer stack (JLC04161H-7628, DEC-004): signal / GND / power / signal. Layer roles come from the pour nets in the PCB file.
+
+![[stackup_board1_pcb.png]]
+**Board 1 PCB.** CHG_SW (green) around U8 (BQ25622) partly runs on In2 so the PMID cap GND can stay on F.Cu (DEC-006).
+
+![[stackup_board1_3d.png]]
+**Board 1 3D.**
+
 ## How it works (3 layers of "how?")
 
 - **How?** Copper layers are separated by [[Prepreg and core|core]] (cured [[FR-4|laminate]]) and prepreg (glass cloth with resin that bonds the layers).

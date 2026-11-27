@@ -17,6 +17,20 @@ boards:
 > [!abstract] Definition
 > How many times per second a converter switches. Set on the [[TPS61088]] by R_FREQ (270k → about 600 kHz).
 
+## On our boards
+
+![[fsw_board1_pcb.png]]
+**Board 1 PCB.** R12 (270 kΩ) on BOOST_FSW sets the boost frequency.
+
+![[fsw_board1_sch.png]]
+**Board 1 schematic.**
+
+![[fsw_board1_3d.png]]
+**Board 1 3D.**
+
+![[switching_freq_ripple_u9.gif]]
+**GIF.** $\Delta I=V_{in}D/(f_{sw}L)$: higher frequency, less ripple, more switching loss.
+
 ## How it works (3 layers of "how?")
 
 - **How?** An internal oscillator charges a cap with a current set by R_FREQ.

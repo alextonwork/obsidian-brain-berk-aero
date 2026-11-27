@@ -18,6 +18,20 @@ boards:
 > [!abstract] Definition
 > PCB copper thickness given as ounces per square foot: 1 oz ≈ 35 µm, 0.5 oz ≈ 17.5 µm.
 
+## On our boards
+
+![[cuw_board1_pcb.png]]
+**Board 1 PCB.** CHG_SW (green) between U8 (BQ25622) and L1 (1 µH); part of it runs on In2, where copper weight sets its resistance (UNK-011).
+
+![[cuw_board1_sch.png]]
+**Board 1 schematic.**
+
+![[cuw_board1_3d.png]]
+**Board 1 3D.**
+
+![[copper_weight_chg_sw.gif]]
+**GIF.** Halving copper thickness doubles $R=\rho L/(wt)$; 1 oz ≈ 35 µm.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Outer layers start thin and are plated up.

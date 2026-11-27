@@ -19,6 +19,17 @@ boards:
 > [!abstract] Definition
 > A named set of nets that share routing rules ([[Track width|track width]], clearance, via size).
 
+## On our boards
+
+![[netcls_board1_pcb.png]]
+**Board 1 PCB.** PYRO_ARMED_12V (green, HiCurrent class) and 5V_SYS (magenta, Power class) get wider default tracks than signals.
+
+![[netcls_board1_3d.png]]
+**Board 1 3D.**
+
+![[netclass_board1_widths.gif]]
+**GIF.** The three Board 1 netclasses and their track widths (clearance 0.15/0.15/0.20 mm).
+
 ## How it works (3 layers of "how?")
 
 - **How?** Assign nets to a class in the project.

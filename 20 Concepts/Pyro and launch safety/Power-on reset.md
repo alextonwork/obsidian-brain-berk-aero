@@ -18,6 +18,17 @@ boards:
 > [!abstract] Definition
 > A circuit that holds logic in a known state for a moment after power comes up. [[LC1]]'s POR_N is an RC (100 kΩ, 1 µF) from the ARM rail, holding USED cleared for the first ~100 ms of each ARM power-up, with a diode to discharge it when the rail falls.
 
+## On our boards
+
+![[por_lc1_pcb.png]]
+**LC1 PCB.** POR_N (green) RC on U7 (74LVC1G74) clear.
+
+![[por_lc1_sch.png]]
+**LC1 schematic.**
+
+![[por_rc_lc1.gif]]
+**GIF.** ~70 ms below threshold after power-up, so USED always starts cleared; D9 empties C26 when ARM drops.
+
 ## How it works (3 layers of "how?")
 
 - **How?** The cap starts at 0 V when ARM appears, so POR_N is low (clear active).

@@ -19,6 +19,17 @@ boards:
 > [!abstract] Definition
 > The temperature of the silicon die inside a package. It is what limits a part, and it is higher than the board temperature by $P\,\theta$.
 
+## On our boards
+
+![[tj_lc1_pcb.png]]
+**LC1 PCB.** U5 (TPS26636) sits on copper that spreads heat from its thermal pad (DEC-002).
+
+![[tj_lc1_sch.png]]
+**LC1 schematic.**
+
+![[junction_temp_theta.gif]]
+**GIF.** Every watt raises $T_j$ by $\theta_{JA}$; 154 °C is where the paper-design eFuse shuts down.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Heat flows from the die through the package to the board and air.

@@ -22,6 +22,17 @@ boards:
 > [!abstract] Definition
 > **Serial Peripheral Interface**: a synchronous bus with a clock (SCK), data out (MOSI/SDO), data in (MISO/SDI) and one [[Chip select|chip-select]] per device. The master clocks bits; the selected slave answers on MISO.
 
+## On our boards
+
+![[spi2_board1_pcb.png]]
+**Board 1 PCB.** SPI0 SCK/MOSI from A1 (Teensy 4.1) to U2 (BMI088) and U3 (ADXL375); the radio uses SPI1.
+
+![[spi2_board1_3d.png]]
+**Board 1 3D.**
+
+![[spi_mode0_byte.gif]]
+**GIF.** Full duplex: one bit out on MOSI and one in on MISO per clock.
+
 ## How it works (3 layers of "how?")
 
 - **How?** The master pulls one CS low to select a device.

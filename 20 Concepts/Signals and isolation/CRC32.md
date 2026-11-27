@@ -19,6 +19,17 @@ boards:
 > [!abstract] Definition
 > A 32-bit **cyclic redundancy check**: the remainder of dividing the message (as a polynomial over GF(2)) by a fixed generator polynomial. The receiver recomputes it; any mismatch means the data changed in transit.
 
+## On our boards
+
+![[crc_lc1_pcb.png]]
+**LC1 PCB.** J14: datagrams arrive through the W5500 module; firmware checks magic, version and CRC32.
+
+![[crc_lc1_sch.png]]
+**LC1 schematic.**
+
+![[crc32_bitflip.gif]]
+**GIF.** zlib CRC32 (poly 0xEDB88320) of a test datagram; one flipped bit changes the whole remainder.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Treat the bytes as a long binary polynomial $M(x)$.

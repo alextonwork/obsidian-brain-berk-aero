@@ -19,6 +19,17 @@ boards:
 > [!abstract] Definition
 > A metal beam with four **[[Strain gauge|strain gauges]]** bonded to it and wired as a [[Wheatstone bridge]]. Force bends the beam, the gauges stretch or compress, their resistance changes by a tiny fraction, and the bridge turns that into a millivolt-level [[Differential signal|differential]] voltage proportional to force.
 
+## On our boards
+
+![[lcell_carrier_pcb.png]]
+**Carrier v3 PCB.** J8 (load cell) gets AVDD_SEL as excitation; J4 picks 3.3 V or +5VA.
+
+![[lcell_carrier_3d.png]]
+**Carrier v3 3D.**
+
+![[load_cell_output.gif]]
+**GIF.** Output is mV per volt of excitation; full scale is only millivolts, hence gain 128.
+
 ## How it works (3 layers of "how?")
 
 - **How?** A strain gauge is a zig-zag foil resistor. Stretching it makes the foil longer and thinner, raising resistance: $\Delta R/R = GF \cdot \varepsilon$, with gauge factor $GF \approx 2$.

@@ -23,6 +23,20 @@ boards:
 > [!abstract] Definition
 > The **initiator** (e-match, igniter) is a small bridgewire coated in pyrogenic compound. Enough current heats the wire past the compound's ignition temperature and it flashes, lighting the motor. Its two key ratings are the **[[All-fire and no-fire current|all-fire current]]** (always fires) and the **no-fire current** (never fires, however long applied).
 
+## On our boards
+
+![[ign_board1_pcb.png]]
+**Board 1 PCB.** The two e-match terminals J_PYRO1/J_PYRO2 (1.0 Ω assumed in the schematic value).
+
+![[ign_board1_sch.png]]
+**Board 1 schematic.**
+
+![[ign_board1_3d.png]]
+**Board 1 3D.**
+
+![[igniter_energy_time.gif]]
+**GIF.** $E=I^2Rt$: at 3.8 A the assumed 15 mJ arrives in ~1 ms; below no-fire, heat leaks away faster than it builds.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Current through the bridgewire's resistance (about 0.65-2.0 Ω assumed for [[LC1]]) dissipates $I^2R$ as heat.

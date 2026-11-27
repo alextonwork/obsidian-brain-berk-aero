@@ -17,6 +17,20 @@ boards:
 > [!abstract] Definition
 > [[Board 1]]'s Bosch BMP581 [[Pressure transducer|pressure sensor]], used for altitude. Address 0x46 on [[I2C]]; SPI_CS tied to VDDIO; INT tied to GND so `int_en` must stay off.
 
+## On our boards
+
+![[baro_board1_pcb.png]]
+**Board 1 PCB.** U4 (BMP581) on I2C (green/magenta), with an F.Cu keepout under it (FND-026).
+
+![[baro_board1_sch.png]]
+**Board 1 schematic.**
+
+![[baro_board1_3d.png]]
+**Board 1 3D.**
+
+![[barometer_altitude_bmp581.gif]]
+**GIF.** $h=44330\,(1-(p/p_0)^{1/5.255})$ m.
+
 ## How it works (3 layers of "how?")
 
 - **How?** A MEMS membrane over a sealed cavity bends with air pressure; piezoresistors measure the bend.

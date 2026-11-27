@@ -22,6 +22,20 @@ boards:
 > [!abstract] Definition
 > Using a part below its maximum rating (voltage, current, power, temperature) by a defined factor, so it lives longer and survives variation. NASA-STD-8739.10 requires a derating rule for every part type; NASA EEE-INST-002 gives the numbers.
 
+## On our boards
+
+![[derating_board1_pcb.png]]
+**Board 1 PCB.** Voltage derating on C47 (10 µF 25 V), C21 (10 µF 16 V), C22 (22 µF 10 V) and TVS D1 (SMAJ14A). Highlighted: the 12 V armed pyro net.
+
+![[derating_board1_sch.png]]
+**Board 1 schematic.** Parts chosen with $V_{applied}/V_{rated} \le 0.5$.
+
+![[derating_board1_3d.png]]
+**Board 1 3D.** Same parts in the r37 render.
+
+![[derating_stress_ratio_board1.gif]]
+**GIF.** Stress ratio $V_{applied}/V_{rated}$ for Board 1 parts (pack 3S max 12.6 V, rails 5.0 V and 3.3 V).
+
 ## How it works (3 layers of "how?")
 
 - **How?** Pick a stress ratio: applied / rated.

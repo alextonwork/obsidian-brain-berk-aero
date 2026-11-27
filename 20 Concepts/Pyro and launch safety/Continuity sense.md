@@ -23,6 +23,17 @@ boards:
 > [!abstract] Definition
 > [[LC1]]'s measurement of the [[igniter]] loop resistance before firing, using a tiny current that cannot fire it. Source: ARM 3.3 V → R_S 1.0 kΩ → [[Schottky diode|Schottky]] → FIRE+; return: FIRE− → R_R 1.0 kΩ → GND. [[Instrumentation amplifier|INA333]] (gain 100) reads FIRE+ − FIRE−.
 
+## On our boards
+
+![[cont_lc1_pcb.png]]
+**LC1 PCB.** Continuity source through D6 (BAT54W) and the U12 (INA333) differential reading of the loop.
+
+![[cont_lc1_sch.png]]
+**LC1 schematic.** Sense source on ARM, measurement on MAIN.
+
+![[continuity_classes_lc1.gif]]
+**GIF.** $R=V_{diff}/I$ with I measured; PRESENT needs 0.6-2.6 Ω and 10 agreeing reads.
+
 ## How it works (3 layers of "how?")
 
 - **How?** The loop current is **measured**, not assumed: $I = V(FIRE^-)/R_R$. Resistance is $R = V_{diff}/I$, which removes the diode drop and rail tolerance.

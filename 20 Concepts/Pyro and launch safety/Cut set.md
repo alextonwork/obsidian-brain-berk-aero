@@ -22,6 +22,17 @@ boards:
 > [!abstract] Definition
 > A set of component faults that together are enough to cause the top event (here: unintended fire current). A **minimal** cut set has no smaller subset that also works; its size is its **order**.
 
+## On our boards
+
+![[cutset_lc1_pcb.png]]
+**LC1 PCB.** Two separate AND-gate packages, U9 and U10 (SN74LV21A), so one package fault cannot enable both switches.
+
+![[cutset_lc1_sch.png]]
+**LC1 schematic.**
+
+![[cut_sets_lc1_model.gif]]
+**GIF.** From analysis/model/results.json: no single fault causes a launch; 8 pairs and 10 triples can.
+
 ## How it works (3 layers of "how?")
 
 - **How?** List every fault mode.

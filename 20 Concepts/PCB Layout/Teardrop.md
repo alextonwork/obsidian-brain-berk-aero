@@ -19,6 +19,17 @@ boards:
 
 ![[board1_teardrops.png]]
 
+## On our boards
+
+![[tear_board1_pcb.png]]
+**Board 1 PCB.** Teardrops added by script as KiCad teardrop zones (DEC-005, fixing FND-010); GND and GPS_RF_IN were skipped.
+
+![[tear_board1_3d.png]]
+**Board 1 3D.**
+
+![[teardrop_joint.gif]]
+**GIF.** A teardrop widens the track where it meets a pad or via.
+
 ## How it works (3 layers of "how?")
 
 - **How?** A small [[Copper pour|zone]] joins the track edge smoothly to the pad.

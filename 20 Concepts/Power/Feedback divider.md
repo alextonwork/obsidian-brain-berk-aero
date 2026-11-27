@@ -17,6 +17,20 @@ boards:
 > [!abstract] Definition
 > Two resistors that scale a regulator's output down to its internal reference voltage; their ratio sets the output voltage.
 
+## On our boards
+
+![[fbdiv_board1_pcb.png]]
+**Board 1 PCB.** BUCK_FB (green) divider R18/R19 at U11 (TLV62569).
+
+![[fbdiv_board1_sch.png]]
+**Board 1 schematic.** Divider sets 3.32 V; the boost uses R14/R15 (178k/56.2k) for 5.02 V.
+
+![[fbdiv_board1_3d.png]]
+**Board 1 3D.**
+
+![[feedback_divider_buck.gif]]
+**GIF.** $V_{out}=V_{ref}(1+R_{top}/R_{bot})$ with $V_{ref}=0.6$ V.
+
 ## How it works (3 layers of "how?")
 
 - **How?** The regulator servos its FB pin to $V_{ref}$.

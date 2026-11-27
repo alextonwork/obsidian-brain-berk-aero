@@ -20,6 +20,17 @@ boards:
 > [!abstract] Definition
 > Wired 10/100 Mbit networking over twisted pairs, with a transformer ("magnetics") at each end of every link.
 
+## On our boards
+
+![[eth_lc1_pcb.png]]
+**LC1 PCB.** J14 cables to a WIZ850io (W5500) module, which carries its own magnetics (DEC-006).
+
+![[eth_lc1_sch.png]]
+**LC1 schematic.**
+
+![[ethernet_magnetics_link.gif]]
+**GIF.** The pulse transformers pass the signal but block DC, so the two grounds stay separate.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Each pair carries a differential signal; the receiver looks only at the difference ([[Differential signal]]).

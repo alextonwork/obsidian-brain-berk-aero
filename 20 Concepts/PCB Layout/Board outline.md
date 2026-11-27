@@ -19,6 +19,17 @@ boards:
 > [!abstract] Definition
 > The Edge.Cuts shape of the PCB: what the fab routes out.
 
+## On our boards
+
+![[outline_board1_pcb.png]]
+**Board 1 PCB.** 74.1 x 140.1 mm outline with M3 holes MH1 (top-left) and MH4 (bottom-right).
+
+![[outline_board1_3d.png]]
+**Board 1 3D.**
+
+![[board_outline_sizes.gif]]
+**GIF.** Outline areas of the project boards from the Edge.Cuts bounding boxes.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Drawn on Edge.Cuts as a closed outline.

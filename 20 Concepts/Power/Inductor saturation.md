@@ -19,6 +19,20 @@ boards:
 > [!abstract] Definition
 > When the current through an inductor gets so high that its [[Prepreg and core|core]] cannot store more magnetic flux, its inductance collapses and current rises very steeply.
 
+## On our boards
+
+![[isat_board1_pcb.png]]
+**Board 1 PCB.** L1 on CHG_SW (green) at U8 (BQ25622).
+
+![[isat_board1_sch.png]]
+**Board 1 schematic.** L1 value note: "TI app circuit; Isat ≥ 3.5 A".
+
+![[isat_board1_3d.png]]
+**Board 1 3D.**
+
+![[inductor_saturation_l1.gif]]
+**GIF.** Past $I_{sat}$ the core saturates, L drops and ripple current spikes.
+
 ## How it works (3 layers of "how?")
 
 - **How?** The core material has a maximum flux density $B_{sat}$.

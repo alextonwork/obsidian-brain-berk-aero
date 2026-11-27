@@ -19,6 +19,17 @@ boards:
 > [!abstract] Definition
 > Each device is given a fixed IP address by hand instead of asking a DHCP server. On the test stand there is no router, so a static scheme is the only one that always works.
 
+## On our boards
+
+![[sip_lc1_pcb.png]]
+**LC1 PCB.** Its address is fixed in firmware (DEC-007).
+
+![[sip_lc1_sch.png]]
+**LC1 schematic.**
+
+![[static_ip_subnet.gif]]
+**GIF.** Every device has a hand-set address in one /24, so the link works with no infrastructure.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Pick a private subnet: 192.168.50.0/24 (netmask 255.255.255.0).

@@ -21,6 +21,17 @@ boards:
 > [!abstract] Definition
 > Exhaustively exploring every reachable state of a model of a system to prove properties hold in all of them, instead of testing a few cases. The [[LC paper design]]'s `analysis/model/fsm.py` is an explicit-state model of the [[Hardware sequencer|hardware sequencer]], [[Dead bus fire path|fire path]] and firmware [[Launch controller state machine|FSM]], with an optional **adversarial MCU** that may output anything.
 
+## On our boards
+
+![[formal_lc1_pcb.png]]
+**LC1 PCB.** The gates the model checks: HS_EN needs USED, NOT_EXPIRED, COUNT_OK and WDOG_OK (property P1).
+
+![[formal_lc1_sch.png]]
+**LC1 schematic.**
+
+![[formal_model_states_lc1.gif]]
+**GIF.** Exhaustive search over hardware + firmware states (analysis/model/fsm.py, results.json): property checks are proofs over the model, not over the real board.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Time is discrete (0.2 s ticks). Each tick: firmware sees inputs and last tick's hardware readbacks, writes FIRE_REQ/FIRE_CMD/kick; hardware settles; the unintended-launch predicate U is evaluated.

@@ -19,6 +19,17 @@ boards:
 > [!abstract] Definition
 > Distance from copper to the board edge.
 
+## On our boards
+
+![[edge_board1_pcb.png]]
+**Board 1 PCB.** Top-left corner by MH1 (M3 hole): copper pulls back from Edge.Cuts (white line).
+
+![[edge_board1_3d.png]]
+**Board 1 3D.**
+
+![[edge_clearance_board1.gif]]
+**GIF.** Closest Board 1 track to the edge (~1.7 mm, from the PCB file) vs the 0.2 mm JLC limit.
+
 ## How it works (3 layers of "how?")
 
 - **How?** Routing and depanelling tolerances need margin.

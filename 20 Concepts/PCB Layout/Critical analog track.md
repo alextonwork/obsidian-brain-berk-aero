@@ -18,6 +18,17 @@ boards:
 > [!abstract] Definition
 > A trace carrying a low-amplitude, high-resolution analog signal. ECSS 70-12C calls these "highly critical": [[Solid ground plane|ground plane]], minimum length, one layer, minimal [[Via|vias]], and priority in [[Placement by noise and function|placement]].
 
+## On our boards
+
+![[critan_carrier_pcb.png]]
+**Carrier v3 PCB.** LC_SIG+ (green) and LC_SIG- (magenta) run as a close pair from J8 (load-cell terminal) to the ADC socket, with C8 (10 nF C0G) across them.
+
+![[critan_carrier_3d.png]]
+**Carrier v3 3D.**
+
+![[critical_analog_noise_counts.gif]]
+**GIF.** At gain 128 one count is about 2.3 nV, so microvolts of pickup are hundreds of counts.
+
 ## How it works (3 layers of "how?")
 
 - **How?** [[Load cell]] full scale ≈ 2 mV/V × 3.3 V = 6.6 mV.

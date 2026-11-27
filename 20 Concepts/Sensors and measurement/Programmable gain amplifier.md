@@ -17,6 +17,17 @@ boards:
 > [!abstract] Definition
 > An amplifier inside an ADC whose gain is set by a register ([[ADS1220]]: 1 to 128), used to stretch a small signal over the ADC's full range.
 
+## On our boards
+
+![[pga_carrier_pcb.png]]
+**Carrier v3 PCB.** The load-cell pair enters ADS1220 #1 (J6), whose PGA sets the gain.
+
+![[pga_carrier_3d.png]]
+**Carrier v3 3D.**
+
+![[pga_range_vs_gain.gif]]
+**GIF.** Gain shrinks the input range so a mV signal spans more codes, until noise or headroom limits it.
+
 ## How it works (3 layers of "how?")
 
 - **How?** A [[Differential signal|differential]] input stage amplifies $V_{AIN1}-V_{AIN2}$ by G.

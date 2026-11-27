@@ -22,6 +22,17 @@ boards:
 > [!abstract] Definition
 > The two currents that bound an [[igniter|initiator]]: **all-fire** is the lowest current that fires 99.9 % (at a stated confidence) within a stated time; **no-fire** is the highest current it can carry indefinitely without firing.
 
+## On our boards
+
+![[allfire_lc1_pcb.png]]
+**LC1 PCB.** PAD_P/PAD_N (green/magenta) to J7 (PAD LEADS), where the igniter sees either ~1.5 mA (test) or ~4.8 A (fire).
+
+![[allfire_lc1_sch.png]]
+**LC1 schematic.** Pad output with D3 (SMBJ10CA).
+
+![[allfire_nofire_currents.gif]]
+**GIF.** Test current must sit far below no-fire; fire current far above all-fire. Spec values are hobby-source assumptions (spec/design.yaml).
+
 ## How it works (3 layers of "how?")
 
 - **How?** Makers test lots of initiators at stepped currents (Bruceton or similar up-down tests).
