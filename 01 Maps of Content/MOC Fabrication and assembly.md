@@ -12,13 +12,16 @@ cssclasses:
 
 > [!tip] Files to the fab, finishes, assembly and reliability mechanisms.
 
-21 notes.
+26 notes.
 
 | Note | What it is |
 |---|---|
+| [[Board flex]] | Bending of a PCB under a load that springs back when the load is removed. Also called board flexure. The capacitor damage it causes is a flex crack (MLCC cracki |
 | [[BOM]] | The **bill of materials**: every part, its quantity, [[Reference designator\|reference designators]], value, footprint and an orderable part number. |
 | [[Black pad]] | An ENIG defect: during immersion gold, the nickel is over-corroded, leaving a dark, phosphorus-rich layer that solder wets poorly. Joints look fine but fracture |
+| [[Breakaway tabs]] | Small bridges of board that hold a PCB in its panel, usually perforated with a row of small holes (mouse bites) so they snap off cleanly. Used when the board is |
 | [[Conductive anodic filament]] | **CAF**: copper filaments that grow inside the laminate along glass fibres between two conductors at different voltages (usually closely spaced [[Via\|vias]]), eventuall |
+| [[Depanelization]] | Separating individual boards from the production panel after assembly: snapping V-score lines, breaking breakaway tabs, or cutting with a router, saw or laser. |
 | [[Drill file]] | The Excellon file listing every hole: position, diameter and whether it is plated ([[NPTH and PTH\|PTH]]) or not (NPTH). |
 | [[ENIG]] | Electroless nickel / immersion gold surface finish: about 3-6 µm Ni under 0.05-0.1 µm Au. Flat, solderable, good shelf life. |
 | [[Electrochemical migration]] | **ECM**: metal ions dissolving at one conductor and depositing as dendrites toward another across a board *surface*, in the presence of moisture, bias and ionic |
@@ -37,3 +40,5 @@ cssclasses:
 | [[Solder paste stencil]] | A laser-cut steel sheet with openings matching the SMD pads. Paste is squeegeed through it so every pad gets the right amount before parts are placed and reflow |
 | [[Staking]] | Bonding heavy or tall parts and wires to the board with RTV or epoxy so vibration loads go through the adhesive, not the solder joints. |
 | [[Surface finish]] | The coating on exposed copper pads that protects them until soldering. Options here: **HASL** (lead-free hot-air solder level, JLC default) and **ENIG** (electr |
+| [[V-score]] | A V-shaped groove cut partway through the top and bottom of a PCB panel along a straight line, so the boards can be snapped apart after assembly. Also called a  |
+| [[Warpage]] | A board that stays bowed or twisted with no load on it. IPC calls it bow and twist. Different from Board flex, which springs back when the load goes away. |

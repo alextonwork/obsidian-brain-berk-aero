@@ -150,11 +150,29 @@ sources=['NASA-STD-8739.10 EEE parts assurance', 'Teverovsky Cracking problems i
 see=['MLCC', 'Derating', 'X7R and X5R dielectrics', 'Boost converter'], tags=['component', 'derating'], aliases=['DC bias', 'DC-bias derating', 'capacitance loss with voltage'], boards=[B1, LC])
 
 C('MLCC cracking', FC, r'''Cracks in a ceramic capacitor body from board flex (flex cracks, at the terminations) or thermal shock (from soldering). A cracked MLCC may work at first, then fail short as moisture and bias grow a conductive path.''',
-how=['Ceramic is strong in compression, weak in tension.', 'Board bending or a fast temperature change puts the body in tension at the termination edge.', 'A crack between electrodes of opposite polarity becomes a leakage path, then a short: on a power rail, a fire.'],
+how=['Ceramic is strong in compression, weak in tension ([[Ceramic compression vs tension]]).', 'Board bending or a fast temperature change puts the body in tension at the termination edge.', 'A crack between electrodes of opposite polarity becomes a leakage path, then a short: on a power rail, a fire.'],
 why=['Teverovsky\'s NASA papers show bigger cases (1210+) and high-CV parts crack more easily.', 'Board 1 rule: no MLCC 1210 or larger; LC1 avoids maximum-CV parts.', 'Assembly rules: preheat, cool naturally, iron on the pad, no prying the board.'],
 used='Board 1 FND-022 rules; LC1 DEC-022 (SRC-024).',
 sources=['Teverovsky Cracking problems in low-voltage chip ceramic capacitors', 'Teverovsky Cracking failures in ceramic capacitors and screening'],
-see=['MLCC', 'Hand soldering', 'Reflow soldering', 'Solder joint fatigue'], tags=['reliability', 'component'], aliases=['flex crack', 'cracked capacitor', 'capacitor cracking'], boards=[B1, LC])
+math=r'''Bending a board of thickness $t$ to radius $R$ stretches its surface by a strain $\varepsilon \approx \dfrac{t}{2R}$. A chip of length $L$ on that surface has its terminations pulled apart by about $$\Delta L \approx \varepsilon L = \frac{t\,L}{2R}$$ so at the same bend a 1210 ($L \approx 3.2$ mm) gets about twice the stretch of an 0603 ($L \approx 1.6$ mm). Ceramic takes roughly ten times more compression than tension, $\sigma_{comp} \approx 10\,\sigma_{tens}$, so the stretched side is where it breaks.''',
+extra=r'''## Flex cracks in plain words
+- **What a [[Flex crack|flex crack]] is.** A crack caused by the board bending ([[Board flex]]), as opposed to a thermal-shock crack from soldering.
+- **Length matters, not surface area.** When the board bends, the chip's two ends get pulled apart. A longer chip spans more of the curve, so its ends move further. That is why a 1210 cracks before an 0603.
+- **Thicker is worse, not thinner.** A thick, stiff body can't bend with the board, so it takes the strain instead. Thin chips are not the problem.
+- **Which side breaks.** The outside of the curve stretches and the inside squeezes. A cap on the stretched side gets pulled, and ceramic is weak when pulled ([[Ceramic compression vs tension]]).
+- **Where it starts.** At the edge of a [[MLCC terminations|termination]] (the metal end cap that gets soldered), under the solder, running diagonally at about 45° into the ceramic.
+- **Why it's dangerous.** You often can't see it. It can cross the internal plates and short the cap, which shorts whatever rail it sits on. Sometimes that only shows up later, with heat or vibration.
+
+## Where to put big MLCCs
+Short version of [[MLCC placement for board flex]]:
+- Big MLCCs go **away from edges, toward the middle**. "Small parts in the middle, big parts at the edges" is backwards.
+- Keep them clear of board edges, [[V-score]] and [[Breakaway tabs|breakaway]] lines, [[Mounting holes|mounting holes]] and connectors, where strain is highest.
+- Turn the long axis **parallel** to any nearby bend or snap line, so both ends sit at the same point on the curve.
+- If a big cap has to sit somewhere risky, use a soft-termination ("flex-term") part or split it into several smaller caps.
+
+## Flex versus warpage
+[[Board flex]] (board flexure) is bending that springs back. [[Warpage]] is a board that stays bowed. A warped board screwed down flat is being flexed the whole time.''',
+see=['MLCC', 'Hand soldering', 'Reflow soldering', 'Solder joint fatigue', 'Board flex', 'Warpage', 'MLCC terminations', 'Ceramic compression vs tension', 'MLCC placement for board flex', 'Flex crack', 'V-score'], tags=['reliability', 'component'], aliases=['cracked capacitor', 'capacitor cracking'], boards=[B1, LC])
 
 C('C0G dielectric', FC, r'''Class 1 ceramic (also NP0): capacitance changes less than ±30 ppm/°C, has no DC-bias loss and no ageing. Low permittivity, so small values only.''',
 how=['Paraelectric (not ferroelectric) ceramic, so no domains to align.', 'Capacitance is nearly independent of voltage, temperature and time.', 'Available up to about 100 nF-1 µF in larger packages.'],
@@ -210,3 +228,57 @@ C('Package types', FC, r'''The physical part bodies used on the boards and what 
 how=['Chip sizes are imperial codes: 0603 = 0.06 × 0.03 in (1.6 × 0.8 mm), 2512 = 6.3 × 3.2 mm.', 'Leaded (SOT, SOIC, TSSOP, LQFP) can be inspected and reworked by hand; leadless (QFN, SON, LGA) hide joints underneath.', 'Exposed thermal pads need vias to a plane and paste windowing.'],
 why=['The carrier is THT-first so bro can hand-solder it; only three SMD parts.', 'Board 1 has fine-pitch LGA sensors, hence stencil and ENIG.', 'LC1 swapped some parts for packages with verified KiCad footprints (TPS26636 HTSSOP-20, AO3400A SOT-23, CSD17577Q3A SON).'],
 see=['Footprint', 'Land pattern verification', 'Hand soldering', 'Solder paste stencil'], tags=['component'], aliases=['package', 'packages', 'SOT-23', 'QFN', 'LGA', '0603', '1206', '2512'], boards=[B1, CV, LC])
+
+# ---- added 2026-12-03: MLCC flex cracking study notes ----
+C('Ceramic compression vs tension', FC, r'''Ceramics like the BaTiO₃ inside an [[MLCC]] are brittle: they hold up well when squeezed (compression) but break easily when pulled apart (tension). Rule of thumb: about **10×** stronger in compression.''',
+how=['Every ceramic body has tiny built-in flaws: pores, grain boundaries, micro-cracks from firing.', 'Pulling (tension) opens a flaw and concentrates stress at its tip, so it grows into a crack with nothing to stop it. Squeezing (compression) pushes flaws shut instead.', 'Metals survive this by bending (yielding) first. Ceramic cannot yield, so it goes straight from fine to broken.'],
+why=['A bent board stretches on the outside of the curve and squeezes on the inside ([[Board flex]]).', 'A capacitor on the outside of the curve gets pulled, which is the load ceramic handles worst.', 'So flex cracks come from the stretched side, and the layout rules aim to keep MLCCs from ever being pulled hard ([[MLCC placement for board flex]]).'],
+math=r'''$$\sigma_{comp} \approx 10\,\sigma_{tens}$$ Technical ceramics typically have compressive strength in the thousands of MPa and tensile strength in the low hundreds. The exact ratio depends on the material; 10× is the rule of thumb.''',
+used=r'''This is why [[Board 1]] bans MLCCs 1210 and larger, and why the assembly rules say never pry or flex the board.''',
+see=['MLCC cracking', 'MLCC', 'Board flex', 'MLCC terminations'], tags=['component', 'reliability', 'mechanical'], aliases=['strong in compression', 'weak in tension', 'brittle ceramic', 'compressive vs tensile strength'], img='ceramic_compression_vs_tension.gif', boards=[B1, LC])
+
+C('MLCC terminations', FC, r'''The metal end caps on each end of a chip capacitor. They connect the internal plates and are the part that gets soldered to the pads.''',
+how=['Inside, the plates alternate: every other plate reaches the left end cap, the rest reach the right one.', 'Each end cap is built in layers: a fired copper or silver base, a nickel barrier, then tin plating that takes the solder.', 'Soft-termination ("flex-term") parts add a conductive polymer layer that can give a little when the board bends.'],
+why=['The edge of the termination, under the solder fillet, is where board strain concentrates, so [[Flex crack|flex cracks]] start there.', 'From there the crack runs diagonally (about 45°) into the ceramic and can cut across plates of opposite polarity, shorting the cap.', 'Soft terminations absorb some of that strain, which is why they are the fix when a big MLCC has to sit near an edge, hole or connector.'],
+used=r'''Standard tin-plated terminations on all boards so far. Soft termination is the option to reach for if a big MLCC has to go somewhere the board flexes ([[MLCC placement for board flex]]).''',
+see=['MLCC', 'MLCC cracking', 'MLCC placement for board flex', 'Board flex'], tags=['component', 'reliability'], aliases=['MLCC termination', 'end caps', 'end terminations', 'soft termination', 'flex termination', 'flex-term', 'flexible termination'], img='mlcc_terminations_layers.gif', boards=[B1, LC])
+
+C('Board flex', F, r'''Bending of a PCB under a load that springs back when the load is removed. Also called **board flexure**. The capacitor damage it causes is a **[[Flex crack|flex crack]]** ([[MLCC cracking]]).''',
+how=['Bending stretches the outside of the curve and squeezes the inside; the middle of the board (the neutral axis) does neither.', 'Surface strain grows as the bend gets tighter: $\\varepsilon \\approx t/(2R)$ for board thickness $t$ and bend radius $R$.', 'Strain is highest where the board is held, snapped or pushed: edges, [[V-score]] and [[Breakaway tabs|breakaway]] lines, screw holes and connectors.'],
+why=['Common causes: snapping boards out of a panel ([[Depanelization]]), screwing a board onto uneven standoffs, pushing connectors in, test fixtures pressing on it, and prying during rework.', 'Parts that cannot bend with the board (ceramic chips, big solder joints) take the strain instead.', 'The result is [[Flex crack|flex cracks]] in capacitors and cracked [[Solder joint fatigue|solder joints]], often invisible until later.'],
+math=r'''Surface strain for a board of thickness $t$ bent to radius $R$: $$\varepsilon \approx \frac{t}{2R}$$ A 1.6 mm board bent to $R = 500$ mm gives $\varepsilon \approx 0.0016$ (0.16 %). The stretch across a chip of length $L$ is $\Delta L \approx \varepsilon L$, so longer chips get stretched more.''',
+used=r'''[[Board 1]]: no MLCC 1210 or larger, and no prying the board during assembly. Placement rules are in [[MLCC placement for board flex]].''',
+fails=r'''Flex cracks in MLCCs, cracked solder joints, lifted pads. The board usually still works on the bench, which is what makes it dangerous.''',
+see=['Warpage', 'MLCC cracking', 'MLCC placement for board flex', 'Ceramic compression vs tension', 'Mounting holes', 'Staking'], tags=['mechanical', 'reliability'], aliases=['board flexure', 'PCB flex', 'PCB flexure', 'PCB bending', 'board bending'], img='board_flex_strain.gif', boards=[B1, LC])
+
+C('Warpage', F, r'''A board that stays bowed or twisted with no load on it. IPC calls it **bow and twist**. Different from [[Board flex]], which springs back when the load goes away.''',
+how=['Bow: the board curves like part of a cylinder. Twist: one corner lifts off a flat surface.', 'Common causes: copper spread unevenly between layers, an unbalanced [[Stackup|stackup]], and heat from reflow or hot-plate assembly.', 'The board settles into whatever shape relieves its internal stresses.'],
+why=['A warped board can lift parts off their paste during reflow, giving open or weak joints.', 'Screwing a warped board down flat flexes it the whole time, a steady load on every MLCC ([[MLCC cracking]]).', 'So balanced copper and a symmetric stackup matter mechanically, not just electrically.'],
+math=r'''Bow and twist is given as a percentage of board length: $$\text{bow} = \frac{h_{max}}{L} \times 100\,\%$$ IPC-6012 allows 0.75 % for boards with surface-mount parts (1.5 % otherwise). For a 140 mm board that is about 1 mm.''',
+used=r'''[[Board 1]] is 74 × 140 mm, so about 1 mm of bow along its length is the IPC limit.''',
+see=['Board flex', 'MLCC cracking', 'Stackup', 'Reflow soldering', 'Copper pour'], tags=['mechanical', 'fab'], aliases=['warp', 'board warp', 'bow and twist', 'PCB warpage'], img='warpage_bow.gif', boards=[B1, LC])
+
+
+C('Flex crack', FC, r'''A crack in a [[MLCC|ceramic chip capacitor]] caused by the board bending ([[Board flex]]), as opposed to a thermal-shock crack from soldering. It starts at the edge of a [[MLCC terminations|termination]] and runs diagonally into the ceramic.''',
+how=['Bending pulls the two ends of the chip apart, and the strain piles up at the termination edge under the solder fillet.', 'Ceramic is weak in tension ([[Ceramic compression vs tension]]), so a crack starts there and runs at about 45° into the body.', 'If it crosses plates of opposite polarity, moisture and voltage slowly grow a conductive path through it.'],
+why=['You often cannot see it: it hides under the solder and the end cap.', 'The cap may test fine, then short weeks later with heat or vibration, shorting whatever rail it sits on.', 'So prevention (chip size, placement, handling) matters more than inspection ([[MLCC placement for board flex]]).'],
+math=r'''The stretch across a chip of length $L$ on a board of thickness $t$ bent to radius $R$: $$\Delta L \approx \frac{t\,L}{2R}$$ Double the length (0603 → 1210) and the stretch doubles.''',
+used=r'''[[Board 1]] rule: no MLCC 1210 or larger. [[LC1]] C28 (220 nF C0G capacitor) is a 1210, the most flex-sensitive chip on that board.''',
+see=['MLCC cracking', 'Board flex', 'MLCC terminations', 'Ceramic compression vs tension', 'MLCC placement for board flex', 'V-score'], tags=['reliability', 'component'], aliases=['flex crack', 'flex cracks', 'flex cracking'], img='flex_crack_45deg.gif', boards=[B1, LC])
+
+C('V-score', F, r'''A V-shaped groove cut partway through the top and bottom of a PCB panel along a straight line, so the boards can be snapped apart after assembly. Also called a **V-cut** or **V-groove**.''',
+how=['The fab cuts a groove from each side, leaving a thin web of board (roughly a third of the thickness) in the middle.', 'After assembly the panel is snapped along the line by hand, or run through a wheel-type depaneler.', 'Grooves can only run in straight lines, edge to edge across the whole panel.'],
+why=['Snapping bends the board right at the line, the highest strain it will likely ever see ([[Board flex]]).', 'Chips near the line, especially big MLCCs lying across it, can get [[Flex crack|flex cracks]] during the snap.', 'So keep big MLCCs back from V-score lines and turn their long axis parallel to the line ([[MLCC placement for board flex]]).'],
+used=r'''Matters whenever a board is ordered panelised with V-cuts: leave parts clear of the score line ([[Edge clearance]]).''',
+fails=r'''Parts too close to the score line get cracked or knocked off, and the snapped edge is left rough.''',
+see=['Depanelization', 'Breakaway tabs', 'Board flex', 'Flex crack', 'MLCC placement for board flex', 'Edge clearance'], tags=['fab', 'mechanical'], aliases=['V-cut', 'V-groove', 'V score', 'V-scoring', 'score line'], img='v_score_snap.gif', boards=[B1, LC])
+
+C('Breakaway tabs', F, r'''Small bridges of board that hold a PCB in its panel, usually perforated with a row of small holes (**mouse bites**) so they snap off cleanly. Used when the board is not rectangular or [[V-score]] lines will not fit.''',
+how=['The fab routes around the board outline, leaving a few short tabs joining it to the panel frame.', 'A row of small drilled holes across each tab weakens it, like perforated paper.', 'After assembly the tabs are snapped or cut, leaving small bumps on the edge that can be sanded off.'],
+why=['Snapping a tab bends the board locally around it, so the area next to each tab sees high strain ([[Board flex]]).', 'MLCCs near a tab can get [[Flex crack|flex cracks]] during depanelling.', 'So keep big MLCCs away from tab locations, and cut tabs rather than snap them when parts are close.'],
+see=['V-score', 'Depanelization', 'Board flex', 'Flex crack', 'Board outline'], tags=['fab', 'mechanical'], aliases=['breakaway tab', 'mouse bites', 'mouse bite', 'tab routing', 'perforated tabs'], img='breakaway_tabs.gif', boards=[B1, LC])
+
+C('Depanelization', F, r'''Separating individual boards from the production panel after assembly: snapping [[V-score]] lines, breaking [[Breakaway tabs|breakaway tabs]], or cutting with a router, saw or laser.''',
+how=['Hand snapping is fast and free but bends the board the hardest.', 'Wheel ("pizza cutter") depanelers roll along V-score lines and bend the board much less.', 'Router or laser depaneling cuts the tabs with almost no bending, the gentlest option.'],
+why=["It is often the single biggest flex event in a board's life ([[Board flex]]).", 'Hand-snapping near big MLCCs is a classic way to get [[Flex crack|flex cracks]].', 'So either keep big caps away from separation lines or use a low-stress method.'],
+see=['V-score', 'Breakaway tabs', 'Board flex', 'Flex crack', 'MLCC placement for board flex'], tags=['fab', 'mechanical'], aliases=['depanelling', 'depaneling', 'depanelisation', 'depanel', 'panel separation'], img='depanelization_methods.gif', boards=[B1, LC])
