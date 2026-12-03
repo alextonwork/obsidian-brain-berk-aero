@@ -3,10 +3,6 @@ aliases:
   - "MLCC termination"
   - "end caps"
   - "end terminations"
-  - "soft termination"
-  - "flex termination"
-  - "flex-term"
-  - "flexible termination"
 tags:
   - component
   - reliability
