@@ -20,7 +20,7 @@ boards:
 |---|---|
 | Severity | should (process) |
 | Audit item | - |
-| Finding | Assembly can crack [[MLCC\|MLCCs]] (board flex, thermal shock) and flux residue drives [[Electrochemical migration\|electrochemical migration]]; bro hand-assembles on a hot plate |
+| Finding | Assembly can crack [[MLCC\|MLCCs]] ([[Board flex\|board flex]], thermal shock) and flux residue drives [[Electrochemical migration\|electrochemical migration]]; bro hand-assembles on a hot plate |
 | Source / rule | [[Teverovsky Cracking problems in low-voltage chip ceramic capacitors\|SRC-024]] sec. 8.1, [[Teverovsky Cracking failures in ceramic capacitors and screening\|SRC-025]], [[Sood Building reliable PCBs lessons learned\|SRC-022]] (ECM) |
 | Requirements | [[B1 PWR-003 5V_SYS supplies 3.13 A peak 1.58 A typical (estimated\|PWR-003]],[[B1 PYRO-004 FET self-test 330k pull-up from PYRO_ARMED_12V to FET\|PYRO-004]] |
 | Change made | assembly rules for [[Bring-up procedure\|bring-up]]: preheat with the board, cool naturally (no fan, <=2-3 C/s), iron <=30 W on the pad not the cap, no board flex (standoffs, no prying), clean flux with IPA after soldering |

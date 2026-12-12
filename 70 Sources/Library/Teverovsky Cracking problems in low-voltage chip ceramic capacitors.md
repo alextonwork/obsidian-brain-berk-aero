@@ -16,6 +16,7 @@ boards:
   - "[[Board 2 perception board]]"
   - "[[Board 3 gimbal board]]"
   - "[[Board 3 rev B servo board]]"
+  - "[[Board 2 rev B perception board]]"
 ---
 
 # Teverovsky Cracking problems in low-voltage chip ceramic capacitors
@@ -27,7 +28,7 @@ boards:
 **Web:** https://nepp.nasa.gov/
 
 ## What it is
-NASA NEPP report: chip [[MLCC|MLCCs]] crack from board flex and from the heat shock of manual soldering; large chips crack more easily. Sec. 8.1 gives hand-soldering and cooling rules.
+NASA NEPP report: chip [[MLCC|MLCCs]] crack from [[Board flex|board flex]] and from the heat shock of manual soldering; large chips crack more easily. Sec. 8.1 gives hand-soldering and cooling rules.
 
 ## How we used it
 No MLCC 1210 or larger on Board 1 (except none); assembly rules FND-022; carrier keeps hand-soldered caps leaded (LR-41); LC1 FND-023 checks edge distances.

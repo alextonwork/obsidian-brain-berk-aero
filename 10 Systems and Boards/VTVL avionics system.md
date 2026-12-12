@@ -29,8 +29,9 @@ flowchart TB
 ```
 
 ## Boards
-- [[Board 1]]: designed, routed, r36 ready for bro's order decision.
-- [[Board 2 perception board]]: designed and cleared for fabrication on 2026-11-12 (gates 1-5 closed by the review thread under bro's delegation); waiting for bro to order.
+- [[Board 1]]: r37 built by JLC; first bench [[Bring-up procedure|bring-up]] passed 2026-12-06 (power-up and sensor ID check). A separate smaller flight computer for a 3 in rocket was started 2026-12-12; r37 stays as is.
+- [[Board 2 perception board]] (rev A, [[Raspberry Pi Zero 2 W|Pi Zero 2 W]]): cleared for fabrication on 2026-11-12 (gates 1-5 closed by the review thread under bro's delegation); kept as the test platform.
+- [[Board 2 rev B perception board]] (Jetson Orin Nano kit beside a supervisor/battery-switch PCB): gates 1-5 closed 2026-11-30 for REL_279b764; not ordered.
 - [[Board 3 rev B servo board]]: servo version, gates 1-5 closed 2026-11-14; order held until the airframe is final. The stepper [[Board 3 gimbal board]] (rev A) is superseded, do not order.
 
 ## Why one flight computer powers and commands the others

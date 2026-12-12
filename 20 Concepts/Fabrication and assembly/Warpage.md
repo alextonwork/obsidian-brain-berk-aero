@@ -38,12 +38,12 @@ boards:
 
 - **Why?** A warped board can lift parts off their paste during reflow, giving open or weak joints.
 
-  - **But why?** Screwing a warped board down flat flexes it the whole time, a steady load on every MLCC ([[MLCC cracking]]).
+  - **But why?** Screwing a warped board down flat flexes it the whole time, a steady load on every [[MLCC]] ([[MLCC cracking]]).
 
     - **But why?** So balanced copper and a symmetric stackup matter mechanically, not just electrically.
 
 ## The math
-Bow and twist is given as a percentage of board length: $$\text{bow} = \frac{h_{max}}{L} \times 100\,\%$$ IPC-6012 allows 0.75 % for boards with surface-mount parts (1.5 % otherwise). For a 140 mm board that is about 1 mm.
+Bow and twist is given as a percentage of board length: $$\text{bow} = \frac{h_{max}}{L} \times 100\,\%$$ [[IPC classes|IPC-6012]] allows 0.75 % for boards with surface-mount parts (1.5 % otherwise). For a 140 mm board that is about 1 mm.
 
 ## How we used it
 [[Board 1]] is 74 × 140 mm, so about 1 mm of bow along its length is the IPC limit.

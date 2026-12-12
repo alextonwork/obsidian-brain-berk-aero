@@ -34,6 +34,8 @@ for title, pdf, *_ in sources.LIB:
         open(dst, 'wb').close()
 
 plugins.write(OUT, core.NOTES)
+import handmade
+handmade.keep(OUT)
 broken, _, inbound, outbound = core.check_links(OUT)
 orph = [t for t in core.NOTES if inbound[t] == 0]
 print('notes', len(core.NOTES), 'broken', len(broken), 'orphans', len(orph))

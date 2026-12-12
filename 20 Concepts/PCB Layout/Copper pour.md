@@ -48,7 +48,7 @@ boards:
 
 - **Why?** More copper = lower impedance ground, better shielding, better heat spreading.
 
-  - **But why?** Balanced copper also helps the fab (less warp).
+  - **But why?** Balanced copper also helps the fab (less [[Warpage|warp]]).
 
     - **But why?** Pours must be refilled after edits, or [[Gerber files|Gerbers]] carry stale copper — [[Release package|release.py]] refills on a temp copy.
 

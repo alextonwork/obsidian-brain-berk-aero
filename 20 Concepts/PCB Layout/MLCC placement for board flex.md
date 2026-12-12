@@ -43,7 +43,7 @@ boards:
     - **But why?** [[Board 1]] goes further: no MLCC 1210 or larger anywhere.
 
 ## How we used it
-[[Board 1]] rule: no MLCC 1210 or larger; the biggest are the 1206 boost caps. [[LC1]] C28 (220 nF C0G capacitor) is a 1210, the most flex-sensitive chip on that board.
+[[Board 1]] rule: no MLCC 1210 or larger; the biggest are the [[Package types|1206]] boost caps. [[LC1]] C28 (220 nF [[C0G dielectric|C0G]] capacitor) is a 1210, the most flex-sensitive chip on that board.
 
 ## How it fails if done wrong
 A 1206 or 1210 placed across the bend line next to a screw hole or snap edge can crack the first time the board is screwed down or depanelled, then short its rail weeks later.

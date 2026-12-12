@@ -27,7 +27,7 @@ cssclasses:
 | [[Instrumentation amplifier]] | A precision differential amplifier with very high input impedance and [[Common-mode voltage\|common-mode rejection]], whose gain is set by one resistor. [[LC1]] uses a TI INA333 at gain 100 |
 | [[Load cell]] | A metal beam with four **strain gauges** bonded to it and wired as a Wheatstone bridge. Force bends the beam, the gauges stretch or compress, their resistan |
 | [[MAX31856]] | Analog Devices thermocouple-to-digital converter with cold-junction compensation, fault detection and SPI. Four Adafruit-style breakouts are on [[Carrier v3\|the carrier]]. |
-| [[MEMS package stress]] | Mechanical stress on a MEMS sensor package (from copper steps, solder, [[Via\|vias]] or traces under it, or board flex) that bends the tiny silicon structure and shifts  |
+| [[MEMS package stress]] | Mechanical stress on a MEMS sensor package (from copper steps, solder, [[Via\|vias]] or traces under it, or [[Board flex\|board flex]]) that bends the tiny silicon structure and shifts  |
 | [[Magnetometer]] | Board 1's MEMSIC MMC5983MA 3-axis magnetometer (±8 G = ±800 µT range), I2C address 0x30, axes rotated 90° on the board (handled in firmware). |
 | [[Pressure transducer]] | A 5 V-powered sensor with a 0.5-4.5 V ratiometric output for 0-80 psi (per the parts sheet; exact model and range not verified). It measures chamber or feed pre |
 | [[Programmable gain amplifier]] | An amplifier inside an ADC whose gain is set by a register (ADS1220: 1 to 128), used to stretch a small signal over the ADC's full range. |

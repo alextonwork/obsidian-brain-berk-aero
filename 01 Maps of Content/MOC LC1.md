@@ -26,12 +26,15 @@ boards:
 | [[Battery charging CC-CV]] | The standard lithium charge profile: constant current (CC) until the cell reaches its termination voltage, then constant voltage (CV) while the current tapers,  |
 | [[Battery protection IC]] | A small IC on a lithium pack that watches each cell and the pack current, and opens two back-to-back MOSFETs on over-charge, over-discharge or over-current. |
 | [[Battery sag]] | The drop in battery terminal voltage under load because of the cell's internal resistance: $V = V_{oc} - I R_{int}$, worse when cold. |
+| [[Board flex]] | Bending of a PCB under a load that springs back when the load is removed. Also called **board flexure**. The capacitor damage it causes is a **Flex crack/flex |
 | [[Board generator pipeline]] | LC1's schematic and PCB are **generated** from Python: `lc1/gen/design.py` is the netlist (netlist as code), generators write the `.kicad_sch` and `.kicad_pcb`, |
 | [[Board outline]] | The Edge.Cuts shape of the PCB: what the fab routes out. |
+| [[Breakaway tabs]] | Small bridges of board that hold a PCB in its panel, usually perforated with a row of small holes (**mouse bites**) so they snap off cleanly. Used when the boar |
 | [[Bring-up procedure]] | The first power-on and test sequence for a new board, step by step, measuring before trusting. |
 | [[Buck converter]] | A switching regulator that makes a **lower** output voltage: a high-side switch chops the input, and an LC filter averages the chopped waveform to $V_{out} = D\ |
 | [[C0G dielectric]] | Class 1 ceramic (also NP0): capacitance changes less than ±30 ppm/°C, has no DC-bias loss and no ageing. Low [[Dielectric constant\|permittivity]], so small values only. |
 | [[CRC32]] | A 32-bit **cyclic redundancy check**: the remainder of dividing the message (as a polynomial over GF(2)) by a fixed generator polynomial. The receiver recompute |
+| [[Ceramic compression vs tension]] | Ceramics like the BaTiO₃ inside an MLCC are brittle: they hold up well when squeezed (compression) but break easily when pulled apart (tension). Rule of thu |
 | [[Charger interlock]] | On LC1 the ARM rail cannot exist while USB charging power (VBUS) is present: a 2N7002 pulls the ARM LDO's EN low when VBUS is detected (D48). |
 | [[Clearance]] | The minimum distance between copper of different nets. |
 | [[Common impedance coupling]] | Interference that happens because two circuits **share a conductor** (a ground wire, a plane neck, a via): one circuit's current through that shared impedance b |
@@ -48,6 +51,7 @@ boards:
 | [[Dead bus fire path]] | The LC1 paper design's thesis: **the fire path is a dead bus except inside one hardware-bounded window that only a continuous human press can open.** "Hardware  |
 | [[Dead-man LAUNCH button]] | LAUNCH must be **held** through the hold, the countdown and the fire pulse; releasing it at any time stops the sequence in hardware. This replaced the baseline' |
 | [[Decoupling capacitor]] | A capacitor placed right at an IC's supply pin that supplies the fast current pulses the IC draws, so they do not have to travel from the regulator through the  |
+| [[Depanelization]] | Separating individual boards from the production panel after assembly: snapping V-score lines, breaking Breakaway tabs/breakaway tabs, or cutting with a |
 | [[Derating]] | Using a part below its maximum rating (voltage, current, power, temperature) by a defined factor, so it lives longer and survives variation. NASA-STD-8739.10 re |
 | [[Differential signal]] | A signal carried as the difference between two wires, so noise that hits both equally (common mode) cancels. |
 | [[Drill file]] | The Excellon file listing every hole: position, diameter and whether it is plated ([[NPTH and PTH\|PTH]]) or not (NPTH). |
@@ -63,6 +67,7 @@ boards:
 | [[Fire current worst case calculation]] | The lowest fire current the launch controller can deliver while still allowed to fire: cold battery, at the abort threshold, highest loop that still reads PRESE |
 | [[Fire window calculation]] | How long the hardware fire window stays open after USED sets, including tolerances and leakage. |
 | [[Fire window one-shot]] | The analog timer that closes the fire window: when USED sets, it charges a capacitor C_W through R_W; a comparator drops NOT_EXPIRED when C_W passes half the AR |
+| [[Flex crack]] | A crack in a MLCC/ceramic chip capacitor caused by the board bending (Board flex), as opposed to a thermal-shock crack from soldering. It starts at the  |
 | [[Floating input]] | A logic or ADC input that is connected to nothing (or to a high-impedance source that is off). Its voltage drifts with leakage and coupled noise, so it reads ga |
 | [[Footprint]] | The PCB land pattern of a part: [[Pad size\|pads]], holes, silk, courtyard and fab outline. |
 | [[Formal model checking]] | Exhaustively exploring every reachable state of a model of a system to prove properties hold in all of them, instead of testing a few cases. The LC paper design |
@@ -99,6 +104,8 @@ boards:
 | [[MLCC]] | **Multilayer ceramic capacitor**: dozens to hundreds of thin ceramic dielectric layers interleaved with metal electrodes, sintered into a block. The default dec |
 | [[MLCC DC bias derating]] | Class 2 MLCCs (X5R/X7R) lose capacitance as DC voltage is applied, often 50-80 % at rated voltage in small packages, because the ferroelectric dielectric's perm |
 | [[MLCC cracking]] | Cracks in a ceramic capacitor body from board flex (flex cracks, at the terminations) or thermal shock (from soldering). A cracked MLCC may work at first, then  |
+| [[MLCC placement for board flex]] | Layout rules that keep MLCC/ceramic capacitors, especially big ones, out of the places where the board bends most, so they don't get Flex crack/flex crack |
+| [[MLCC terminations]] | The metal end caps on each end of a chip capacitor. They connect the internal plates and are the part that gets soldered to the pads. |
 | [[MOSFET]] | A voltage-controlled transistor: gate voltage above threshold forms a channel between drain and source with resistance $R_{DS(on)}$. N-channel low-side switches |
 | [[Memory LCD]] | A Sharp memory-in-pixel LCD: each pixel holds its state in a tiny SRAM cell, so the display is reflective, needs no backlight and draws microwatts while static. |
 | [[Metal whiskers]] | Hair-like metal crystals (tin, zinc, cadmium) that grow spontaneously from plated surfaces under internal stress and can short adjacent conductors. |
@@ -150,8 +157,10 @@ boards:
 | [[Trace current capacity]] | How much current a PCB trace can carry for a given temperature rise, from IPC-2221 (older) or IPC-2152 (newer, more accurate) charts. |
 | [[Track width]] | The width of a copper trace; sets resistance, current capacity and (on RF) impedance. |
 | [[Under-voltage lockout]] | A circuit that keeps a device off until its supply is above a threshold, and turns it off if the supply falls below. |
+| [[V-score]] | A V-shaped groove cut partway through the top and bottom of a PCB panel along a straight line, so the boards can be snapped apart after assembly. Also called a  |
 | [[Via]] | A plated hole that connects copper on different layers. Described by drill (hole) diameter and pad (ring) diameter, e.g. 0.6/0.3 mm. |
 | [[Voltage divider]] | Two resistors in series across a voltage; the midpoint is a fixed fraction of it: $V_{out} = V_{in} R_2/(R_1+R_2)$. |
+| [[Warpage]] | A board that stays bowed or twisted with no load on it. IPC calls it **bow and twist**. Different from Board flex, which springs back when the load goes awa |
 | [[Window comparator]] | A comparator whose output changes when an input crosses a reference. In LC1 one comparator turns the fire-window capacitor's voltage into the NOT_EXPIRED logic  |
 | [[Window watchdog]] | A supervisor that expects a "kick" pulse inside a time **window**: too late *or too early* means the processor is not running correctly, and it asserts reset/fa |
 | [[X7R and X5R dielectrics]] | Class 2 ceramics. X7R: −55 to +125 °C, ±15 %. X5R: −55 to +85 °C, ±15 %. High permittivity, but lose capacitance with DC bias and age logarithmically. |

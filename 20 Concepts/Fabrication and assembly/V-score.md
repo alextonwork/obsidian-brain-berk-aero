@@ -39,7 +39,7 @@ boards:
 
 - **Why?** Snapping bends the board right at the line, the highest strain it will likely ever see ([[Board flex]]).
 
-  - **But why?** Chips near the line, especially big MLCCs lying across it, can get [[Flex crack|flex cracks]] during the snap.
+  - **But why?** Chips near the line, especially big [[MLCC|MLCCs]] lying across it, can get [[Flex crack|flex cracks]] during the snap.
 
     - **But why?** So keep big MLCCs back from V-score lines and turn their long axis parallel to the line ([[MLCC placement for board flex]]).
 

@@ -16,6 +16,7 @@ boards:
   - "[[Board 2 perception board]]"
   - "[[Board 3 gimbal board]]"
   - "[[Board 3 rev B servo board]]"
+  - "[[Board 2 rev B perception board]]"
 ---
 
 # NASA SpaceCube life cycle analysis (physics of failure)
@@ -30,7 +31,7 @@ boards:
 NASA GSFC 2018 study of solder-joint fatigue on a flight board under vibration and thermal cycling.
 
 ## How we used it
-Board flex near heavy parts drives joint fatigue, so stake heavy parts and hold the socketed [[Teensy 4.1|Teensy]] down (B1 FND-015).
+[[Board flex]] near heavy parts drives joint fatigue, so stake heavy parts and hold the socketed [[Teensy 4.1|Teensy]] down (B1 FND-015).
 
 ## Key passages from the PDF
 The parts of this document we actually used, quoted word for word, with the page to jump to. You should not need to open the PDF for these.

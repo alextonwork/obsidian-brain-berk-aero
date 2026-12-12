@@ -78,3 +78,19 @@ cssclasses:
 - [[B3B UNK-B03 Mounting holes]]
 - [[B3B UNK-B04 Remote encoder boards (unchanged from rev A UNK-301)]]
 - [[B3B UNK-B05 XT30 polarity]]
+
+## Board 2 rev B perception board
+12 records.
+
+- [[B2B UNK-251 Computer power with the real model, camera and thermal core]]
+- [[B2B UNK-252 Perception battery choice capacity, mass, plug]]
+- [[B2B UNK-253 XT30 polarity of the real J7J8 parts and of the battery lead]]
+- [[B2B UNK-254 TF02-Pro plug pin order against J5]]
+- [[B2B UNK-255 Voltage at the TF02-Pro (needs 5 V minimum)]]
+- [[B2B UNK-256 Mass of each perception part and its effect on the]]
+- [[B2B UNK-257 Computer input capacitance, inrush and DC jack size]]
+- [[B2B UNK-258 Mounting of the computer, battery, lidar, camera and]]
+- [[B2B UNK-259 Final camera, lens and thermal core; CSI driver for the]]
+- [[B2B UNK-260 CAN message set for hazard estimates and how Board 1 uses]]
+- [[B2B UNK-261 Logic level and drive of the computer's UART and GPIO pins]]
+- [[B2B UNK-262 JLC stock of J2 (SM08B-GHS-TB) and STM32G431CBT6 at order]]

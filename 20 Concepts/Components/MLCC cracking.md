@@ -53,7 +53,7 @@ boards:
     - **But why?** Assembly rules: preheat, cool naturally, iron on the pad, no prying the board.
 
 ## The math
-Bending a board of thickness $t$ to radius $R$ stretches its surface by a strain $\varepsilon \approx \dfrac{t}{2R}$. A chip of length $L$ on that surface has its terminations pulled apart by about $$\Delta L \approx \varepsilon L = \frac{t\,L}{2R}$$ so at the same bend a 1210 ($L \approx 3.2$ mm) gets about twice the stretch of an 0603 ($L \approx 1.6$ mm). Ceramic takes roughly ten times more compression than tension, $\sigma_{comp} \approx 10\,\sigma_{tens}$, so the stretched side is where it breaks.
+Bending a board of thickness $t$ to radius $R$ stretches its surface by a strain $\varepsilon \approx \dfrac{t}{2R}$. A chip of length $L$ on that surface has its terminations pulled apart by about $$\Delta L \approx \varepsilon L = \frac{t\,L}{2R}$$ so at the same bend a 1210 ($L \approx 3.2$ mm) gets about twice the stretch of an [[Package types|0603]] ($L \approx 1.6$ mm). Ceramic takes roughly ten times more compression than tension, $\sigma_{comp} \approx 10\,\sigma_{tens}$, so the stretched side is where it breaks.
 
 ## How we used it
 Board 1 FND-022 rules; [[LC1 DEC-022 Capacitor voltage derating every ceramic runs at 50 % of|LC1 DEC-022]] (SRC-024).

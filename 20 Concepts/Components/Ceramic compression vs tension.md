@@ -41,7 +41,7 @@ boards:
 
   - **But why?** A capacitor on the outside of the curve gets pulled, which is the load ceramic handles worst.
 
-    - **But why?** So flex cracks come from the stretched side, and the layout rules aim to keep MLCCs from ever being pulled hard ([[MLCC placement for board flex]]).
+    - **But why?** So [[Flex crack|flex cracks]] come from the stretched side, and the layout rules aim to keep MLCCs from ever being pulled hard ([[MLCC placement for board flex]]).
 
 ## The math
 $$\sigma_{comp} \approx 10\,\sigma_{tens}$$ Technical ceramics typically have compressive strength in the thousands of MPa and tensile strength in the low hundreds. The exact ratio depends on the material; 10× is the rule of thumb.

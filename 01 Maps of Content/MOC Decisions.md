@@ -225,3 +225,26 @@ cssclasses:
 - [[B3B DEC-321 High-current copper is drawn by hand]]
 - [[B3B DEC-322 Re-spin for review B3B-R1..R10 (commit 86348a3 review)]]
 - [[B3B DEC-323 Freeze the mechanical interface as drawn in 66277e5 M3]]
+
+## Board 2 rev B perception board
+19 records.
+
+- [[B2B DEC-251 The rev B PCB is a supervisor and perception-battery switch]]
+- [[B2B DEC-252 Computer NVIDIA Jetson Orin Nano Super Developer Kit (8]]
+- [[B2B DEC-253 The computer runs from its own 4S LiPo (12.0-16.8 V, 17.4 V]]
+- [[B2B DEC-254 Battery path order J7 XT30PW-M, F1 5 A very fast fuse, Q2]]
+- [[B2B DEC-255 D7 SMAJ18A and the only capacitance ahead of the switch]]
+- [[B2B DEC-256 Q3 gate network 47k gate to source, 22k to Q4 (2N7002), 1]]
+- [[B2B DEC-257 Battery current 10 mOhm 2512 shunt R30 on the high side]]
+- [[B2B DEC-258 The computer rail is OFF with no firmware (470k pull-down]]
+- [[B2B DEC-259 The battery path is laid by hand before autorouting]]
+- [[B2B DEC-260 Lidar Benewake TF02-Pro (40 m) on the supervisor's USART2]]
+- [[B2B DEC-261 Camera one global-shutter MIPI CSI camera with a fixed M12]]
+- [[B2B DEC-262 Thermal IR FLIR Lepton 3.5 on a PureThermal USB board]]
+- [[B2B DEC-263 Bus to the flight computer the same CAN-FD link, connector]]
+- [[B2B DEC-264 Computer link J9 (JST-GH 7-pin) UART both ways, heartbeat]]
+- [[B2B DEC-265 Same outline, holes, stackup and layout rules as rev A 110]]
+- [[B2B DEC-266 Budgets set by the design thread (bro delegated them)]]
+- [[B2B DEC-267 Derating, at 17.4 V worst-case pack voltage ceramics on]]
+- [[B2B DEC-268 Carried over from rev A without change J1 and J2 pinouts]]
+- [[B2B DEC-269 Stock-driven choices (LCSC 2026-11-29, JLC 2026-11-30) 330]]

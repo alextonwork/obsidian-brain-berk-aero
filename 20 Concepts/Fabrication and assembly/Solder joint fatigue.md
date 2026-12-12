@@ -15,7 +15,7 @@ boards:
 # Solder joint fatigue
 
 > [!abstract] Definition
-> Cracking of solder joints from repeated strain: thermal cycling (different expansion of part and board) or vibration (board flex).
+> Cracking of solder joints from repeated strain: thermal cycling (different expansion of part and board) or vibration ([[Board flex|board flex]]).
 
 ## On our boards
 

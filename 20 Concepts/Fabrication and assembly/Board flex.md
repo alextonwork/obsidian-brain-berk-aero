@@ -47,10 +47,10 @@ boards:
 Surface strain for a board of thickness $t$ bent to radius $R$: $$\varepsilon \approx \frac{t}{2R}$$ A 1.6 mm board bent to $R = 500$ mm gives $\varepsilon \approx 0.0016$ (0.16 %). The stretch across a chip of length $L$ is $\Delta L \approx \varepsilon L$, so longer chips get stretched more.
 
 ## How we used it
-[[Board 1]]: no MLCC 1210 or larger, and no prying the board during assembly. Placement rules are in [[MLCC placement for board flex]].
+[[Board 1]]: no [[MLCC]] 1210 or larger, and no prying the board during assembly. [[Placement by noise and function|Placement]] rules are in [[MLCC placement for board flex]].
 
 ## How it fails if done wrong
-Flex cracks in MLCCs, cracked solder joints, lifted pads. The board usually still works on the bench, which is what makes it dangerous.
+Flex cracks in MLCCs, cracked solder joints, lifted [[Pad size|pads]]. The board usually still works on the bench, which is what makes it dangerous.
 
 ## Related
 - [[Warpage]]

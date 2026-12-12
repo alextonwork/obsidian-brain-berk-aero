@@ -16,7 +16,7 @@ boards:
   - "[[Carrier v3]]"
   - "[[LC1]]"
 ---
- 
+
 # Schottky diode
 
 > [!abstract] Definition

@@ -16,7 +16,7 @@ boards:
 # MEMS package stress
 
 > [!abstract] Definition
-> Mechanical stress on a MEMS sensor package (from copper steps, solder, [[Via|vias]] or traces under it, or board flex) that bends the tiny silicon structure and shifts its offset.
+> Mechanical stress on a MEMS sensor package (from copper steps, solder, [[Via|vias]] or traces under it, or [[Board flex|board flex]]) that bends the tiny silicon structure and shifts its offset.
 
 ## On our boards
 

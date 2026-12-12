@@ -29,7 +29,7 @@ boards:
 
 ## How it works (3 layers of "how?")
 
-- **How?** The fab routes around the board outline, leaving a few short tabs joining it to the panel frame.
+- **How?** The fab routes around the [[Board outline|board outline]], leaving a few short tabs joining it to the panel frame.
 
   - **And how does that work?** A row of small drilled holes across each tab weakens it, like perforated paper.
 
@@ -39,7 +39,7 @@ boards:
 
 - **Why?** Snapping a tab bends the board locally around it, so the area next to each tab sees high strain ([[Board flex]]).
 
-  - **But why?** MLCCs near a tab can get [[Flex crack|flex cracks]] during depanelling.
+  - **But why?** [[MLCC|MLCCs]] near a tab can get [[Flex crack|flex cracks]] during [[Depanelization|depanelling]].
 
     - **But why?** So keep big MLCCs away from tab locations, and cut tabs rather than snap them when parts are close.
 

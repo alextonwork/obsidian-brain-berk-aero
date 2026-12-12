@@ -16,6 +16,7 @@ boards:
   - "[[Board 2 perception board]]"
   - "[[Board 3 gimbal board]]"
   - "[[Board 3 rev B servo board]]"
+  - "[[Board 2 rev B perception board]]"
 ---
 
 # TI SLVA773 Five steps to a good boost layout

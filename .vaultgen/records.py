@@ -10,15 +10,17 @@ LC = R + '/berk-launch-controller/lc1/evidence'
 LCS = R + '/berk-launch-controller/spec'
 
 BOARD = {'B1': 'Board 1', 'CV3': 'Carrier v3', 'LC1': 'LC1', 'LCP': 'LC paper design',
-         'B2': 'Board 2 perception board', 'B3': 'Board 3 gimbal board', 'B3B': 'Board 3 rev B servo board'}
-FOLD = {'B2': 'Board 2', 'B3': 'Board 3', 'B3B': 'Board 3 rev B'}   # short folder names
+         'B2': 'Board 2 perception board', 'B3': 'Board 3 gimbal board', 'B3B': 'Board 3 rev B servo board',
+         'B2B': 'Board 2 rev B perception board'}
+FOLD = {'B2': 'Board 2', 'B3': 'Board 3', 'B3B': 'Board 3 rev B', 'B2B': 'Board 2 rev B'}   # short folder names
 GH = {'B1': 'https://github.com/alextonwork/avionics-board/blob/main/board1/evidence/',
       'CV3': 'https://github.com/alextonwork/static-test-rig/blob/main/carrier_v3/evidence/',
       'LC1': 'https://github.com/alextonwork/berk-launch-controller/blob/claude/project-thread-s399a9/lc1/evidence/',
       'LCP': 'https://github.com/alextonwork/berk-launch-controller/blob/main/spec/',
       'B2': 'https://github.com/alextonwork/avionics-board/blob/claude/project-thread-287ypa/board2/evidence/',
       'B3': 'https://github.com/alextonwork/avionics-board/blob/claude/project-thread-ixy8w2/board3/evidence/',
-      'B3B': 'https://github.com/alextonwork/avionics-board/blob/claude/project-thread-ixy8w2/board3b/evidence/'}
+      'B3B': 'https://github.com/alextonwork/avionics-board/blob/claude/project-thread-ixy8w2/board3b/evidence/',
+      'B2B': 'https://github.com/alextonwork/avionics-board/blob/claude/project-thread-287ypa/board2b/evidence/'}
 
 # id -> title maps per board namespace
 IDX = {k: {} for k in BOARD}
@@ -50,7 +52,7 @@ def md_table_rows(path, first_col_re):
     return out
 
 ID_RX = re.compile(r'\b((?:SRC|DS)-\d+[ab]?|FND-B?\d+|DEC-\d+|CHG-\d+|UNK-B?\d+|DEV-\d+|LR-\d+|VER-\d+|'
-                   r'(?:SYS|PWR|PYRO|SENS|GPS|RF|CAN|MECH|ENV|THR|TMP|PRS|SYNC|IF|TEST|FAB)-\d+|LC1-\d+|REQ-B2-\d+|B3B?-\d+|DL\d+|D\d{1,2})\b')
+                   r'(?:SYS|PWR|PYRO|SENS|GPS|RF|CAN|MECH|ENV|THR|TMP|PRS|SYNC|IF|TEST|FAB)-\d+|LC1-\d+|REQ-B2B?-\d+|B3B?-\d+|DL\d+|D\d{1,2})\b')
 
 def idlink(text, ns, own=None):
     """Turn record ids in text into wikilinks within the namespace."""
@@ -212,7 +214,8 @@ def library_rules():
 
 # ---------------------------------------------------------------- Boards 2 and 3 (read straight from git, any checkout state)
 B23_REF = {'B2': ('claude/project-thread-287ypa', 'board2'), 'B3': ('claude/project-thread-ixy8w2', 'board3'),
-           'B3B': ('claude/project-thread-ixy8w2', 'board3b')}   # Board 3 rev A + rev B (servo) until that branch merges
+           'B3B': ('claude/project-thread-ixy8w2', 'board3b'),
+           'B2B': ('claude/project-thread-287ypa', 'board2b')}   # Board 3 rev A + rev B (servo) until that branch merges
 B23_DIR = '/tmp/vaultgen_b23'
 
 def b23_tree():

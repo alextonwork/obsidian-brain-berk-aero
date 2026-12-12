@@ -42,7 +42,7 @@ boards:
 
 - **Why?** ECSS-Q-ST-70-61 calls for staking parts above a mass threshold.
 
-  - **But why?** The NASA SpaceCube analysis shows solder-joint fatigue is driven by board flex near heavy parts.
+  - **But why?** The NASA SpaceCube analysis shows solder-joint fatigue is driven by [[Board flex|board flex]] near heavy parts.
 
     - **But why?** A [[VTVL avionics system|VTVL]] vehicle and a static fire stand both vibrate hard; [[Board 1]]'s [[Teensy 4.1|Teensy]] and radio sit in friction sockets that would walk out (FND-015).
 

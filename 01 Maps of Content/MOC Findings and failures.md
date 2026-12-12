@@ -174,3 +174,19 @@ cssclasses:
 - [[B3B FND-B14 B3B-R10 BOM marked THT parts 'stencil + hot plate'; shunt]]
 - [[B3B FND-B15 Q3 turn-on the 10 nF gate cap sets the gate ramp, not the]]
 - [[B3B FND-B16 No .kicad_dru min-width guard on BAT_RAW..VS_IN, VSA, VSB]]
+
+## Board 2 rev B perception board
+12 records.
+
+- [[B2B FND-251 KiCad 7 local DRC 115 lib_footprint_issues (footprint]]
+- [[B2B FND-252 INA180 common-mode absolute maximum is 26 V; the SMAJ18A]]
+- [[B2B FND-253 F1 interrupts 300 A at 32 VDC. The short-circuit current of]]
+- [[B2B FND-254 Q3 turns off in about 70 ms (1 uF gate capacitor). The]]
+- [[B2B FND-255 No hardware under-voltage cut-off. If firmware leaves the]]
+- [[B2B FND-256 The Jetson developer kit is not built for flight vibration]]
+- [[B2B FND-257 Stock J2 SM08B-GHS-TB 0 at LCSC (2026-11-29) and 1 at JLC]]
+- [[B2B FND-258 trace_check on the first route the 2.0 mm battery trunk]]
+- [[B2B FND-259 Review R1 the SYNC copy to the computer went through 10k]]
+- [[B2B FND-260 Review R2 1k on the lines this board drives into the header]]
+- [[B2B FND-261 Review R5 J8 has no polarity protection toward the]]
+- [[B2B FND-262 Review R6, R7, R9 notes this board costs about 40 mV at 0.3]]

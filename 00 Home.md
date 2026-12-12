@@ -19,6 +19,7 @@ graph LR
   VTVL --> B2[Board 2 perception board]
   VTVL --> B3[Board 3 gimbal board]
   B3 -- superseded by --> B3B[Board 3 rev B servo board]
+  B2 -- rev B --> B2B[Board 2 rev B perception board]
   LCP[LC paper design] --> LC1[LC1]
   B1 -- SYNC opto --> CV3
   LC1 -- UDP over Ethernet --> BOX
@@ -53,7 +54,7 @@ graph LR
 | Verification | [[MOC Verification]] |
 | Unknowns | [[MOC Unknowns]] |
 | Library rules (carrier LR) | [[MOC Extracted library rules]] |
-| Per board | [[MOC Board 1]] · [[MOC Board 2 perception board]] · [[MOC Board 3 gimbal board]] · [[MOC Carrier v3]] · [[MOC LC1]] · [[MOC LC paper design]] |
+| Per board | [[MOC Board 1]] · [[MOC Board 2 perception board]] · [[MOC Board 2 rev B perception board]] · [[MOC Board 3 gimbal board]] · [[MOC Carrier v3]] · [[MOC LC1]] · [[MOC LC paper design]] |
 
 ## How to read a concept note
 1. **Definition** callout.
@@ -90,20 +91,20 @@ Generated 2026-11-12 from the three repos. Records keep their repo status (PROPO
 
 | Kind | Notes |
 |---|---|
-| concept | 223 |
-| decision | 184 |
-| requirement | 158 |
-| finding | 141 |
-| source | 137 |
-| verification | 73 |
-| unknown | 45 |
+| concept | 232 |
+| decision | 203 |
+| requirement | 172 |
+| source | 166 |
+| finding | 153 |
+| verification | 101 |
+| unknown | 57 |
 | rule | 32 |
 | part | 32 |
-| moc | 27 |
+| moc | 28 |
 | alternative | 20 |
 | calculation | 13 |
 | change | 11 |
-| board | 9 |
+| board | 10 |
 | deviation | 4 |
 | system | 3 |
 

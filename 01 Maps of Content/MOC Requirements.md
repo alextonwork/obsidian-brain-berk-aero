@@ -195,3 +195,21 @@ cssclasses:
 - [[B3B B3B-012 Manufacturable at JLCPCB with Board 1's stackup and finish]]
 - [[B3B B3B-013 Every BOM line in stock at an authorized distributor and]]
 - [[B3B B3B-014 Debug and programming through SWD with a UART on the same]]
+
+## Board 2 rev B perception board
+14 records.
+
+- [[B2B REQ-B2B-001 Supervisor, CAN and lidar run from Board 1 J_PWR1 5V_B2]]
+- [[B2B REQ-B2B-002 CAN-FD 1 Mbits node on Board 1 J_SIG1 pinout; Board 2]]
+- [[B2B REQ-B2B-003 Switch a 9-17.4 V perception battery to the computer; carry]]
+- [[B2B REQ-B2B-004 A reversed battery plug does no damage and does not blow]]
+- [[B2B REQ-B2B-005 Computer rail is off with a blank or resetting supervisor]]
+- [[B2B REQ-B2B-006 Supervisor measures battery voltage, computer-rail voltage]]
+- [[B2B REQ-B2B-007 Lidar altitude reaches Board 1 over CAN with the computer]]
+- [[B2B REQ-B2B-008 Lidar 40 m class (TF02-Pro) on USART2; TF-Luna footprint]]
+- [[B2B REQ-B2B-009 Before cutting computer power the supervisor raises the]]
+- [[B2B REQ-B2B-010 The computer sends estimates only (hazard flags]]
+- [[B2B REQ-B2B-011 Camera frames can be time-stamped against SYNC trigger out]]
+- [[B2B REQ-B2B-012 110 x 52 mm, four M3 mounting holes on a 103 x 45 mm]]
+- [[B2B REQ-B2B-013 Manufacturable at JLCPCB 4-layer JLC04161H-7628, KiCad 10]]
+- [[B2B REQ-B2B-014 Budgets computer = 25 W from the perception battery]]

@@ -3,6 +3,7 @@ aliases:
   - "VTVL Board 1"
   - "flight computer"
   - "Board 1 r36"
+  - "Board 1 r37"
 tags:
   - board
 type: board
@@ -13,7 +14,7 @@ cssclasses:
 # Board 1
 
 > [!abstract] What it is
-> The [[VTVL avionics system|VTVL]] flight computer, "Board 1". 74 × 140 mm, 4 layers, about 195 parts, revision **r36** (REV-B). [[Teensy 4.1]] in sockets; [[IMU|BMI088]] IMU, ADXL375 high-g accel, [[Barometer|BMP581]] baro, [[Magnetometer|MMC5983MA]] magnetometer, [[GPS antenna feed|MAX-M10S]] GPS, [[RFM96W]] [[LoRa radio link|433 MHz]] radio, two [[Pyro channel|pyro channels]], [[BQ25622]] charger, [[TPS61088]] 5 V boost, [[TLV62569]] 3.3 V buck, two [[TPS2557]] [[Load switch|load switches]], [[CAN bus|TJA1051T/3]] CAN.
+> The [[VTVL avionics system|VTVL]] flight computer, "Board 1". 74 × 140 mm, 4 layers, about 195 parts, revision **r36** (REV-B). [[Teensy 4.1]] in sockets; [[IMU|BMI088]] IMU, ADXL375 high-g accel, [[Barometer|BMP581]] baro, [[Magnetometer|MMC5983MA]] magnetometer, [[GPS antenna feed|MAX-M10S]] GPS, [[RFM96W]] [[LoRa radio link|433 MHz]] radio, two [[Pyro channel|pyro channels]], [[BQ25622]] charger, TPS61088 5 V boost, [[TLV62569]] 3.3 V buck, two [[TPS2557]] [[Load switch|load switches]], [[CAN bus|TJA1051T/3]] CAN.
 
 ![[board1_r36_top.png]]
 ![[board1_r36_bottom.png]]
@@ -54,8 +55,18 @@ timeline
   - **Why did DRC not catch it?** DRC checks legality ([[Clearance|clearances]], connections), not quality. See [[DRC passes is not the same as good]].
     - **Why does that matter for every board?** Every board since was checked against its datasheet layout section, not just DRC.
 
-## Status (as of 2026-11-10)
-r36 is manufacturable as far as automated checks go ([[KiCad 7 versus KiCad 10|KiCad 10.0.8]] DRC 0/0, parity 0, ERC 0). **r35 must not be ordered** (holes outside the [[Board outline|outline]], [[B1 FND-024 4 NPTH 3.5 mm wire-relief holes of J_PYRO_BATT1J_PYRO_ARM1|FND-024]]). Pyro stays on 1 Ω [[Dummy load|dummy loads]] until an independent reviewer checks the failure behaviour ([[B1 FND-016 Pyrorecovery is a hazardous function; failure behavior has|FND-016]]).
+## Status (as of 2026-12-12)
+**r37** was ordered and built by JLC (assembled). r35 and r36 must not be ordered (r35: holes outside the [[Board outline|outline]], [[B1 FND-024 4 NPTH 3.5 mm wire-relief holes of J_PYRO_BATT1J_PYRO_ARM1|FND-024]]). Pyro stays unpopulated or on 1 Ω [[Dummy load|dummy loads]] until an independent human reviewer checks the failure behaviour ([[B1 FND-016 Pyrorecovery is a hazardous function; failure behavior has|FND-016]]).
+
+### First bench bring-up, 2026-12-06
+Executed by bro on the first JLC-assembled board, bench supply 4.20 V into J_BATT1, no battery (record `05_verification/bench_bringup_2026-12-06.md` on branch claude/board1-bringup-2026-12-06, PR still open).
+- No shorts on J_BATT1 +, 5V_SYS or 3V3.
+- 0.35 A with Teensy and radio removed; 0.45-0.47 A with Teensy 4.1 + RFM96W fitted. 5 V and 3.3 V present (exact values not recorded).
+- Sensor ID check: BMI088 accel and gyro, ADXL375, BMP581, MMC5983MA and the GPS NMEA stream all PASS, 0 failures.
+- **Open, not verified:** the 0.35 A idle current is higher than expected (suspected [[TPS61088]] forced-PWM at no load, not measured); rail voltages and ripple not recorded; radio, SD, buzzer, CAN, charger (4.35 V [[LiHV cell|LiHV]]), GPS fix, SYNC, load switches and pyro not tested yet. J_BATT1 has temporary pins: replace them with a fused pigtail before any cell ([[B1 FND-035 No reverse-polarity protection and no fuse on LIHV_BAT_POS|FND-035]]).
+
+### Next board (started 2026-12-12)
+Bro approved a new, separate flight computer for a 3 in rocket (narrow rectangle on a sled, about 60 mm wide). r37 stays unchanged for the 4 in airframe. Sourcing rule for all new boards (bro, 2026-12-12): JLC assembles as much as possible, only true through-hole parts are hand-soldered, DigiKey/Mouser parts kept to a minimum, and if JLC lacks a part, ask them to substitute an equivalent instead of skipping it (on r37 they skipped about 10 resistors). No design files exist for it yet.
 
 Order spec: 4 layers, 1.6 mm, [[JLC04161H-7628 stackup|JLC04161H-7628]], 1 oz / 1 oz, [[ENIG]], [[Tented via|tented vias]], stencil.
 

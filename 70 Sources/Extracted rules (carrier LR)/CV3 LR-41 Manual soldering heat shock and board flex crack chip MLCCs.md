@@ -20,7 +20,7 @@ boards:
 | Field | Value |
 |---|---|
 | Source / section | Teverovsky ch.8 |
-| Rule (as written) | Manual soldering heat shock and board [[MLCC cracking\|flex crack]] chip [[MLCC\|MLCCs]] |
+| Rule (as written) | Manual soldering heat shock and [[Board flex\|board flex]] crack chip [[MLCC\|MLCCs]] |
 | Applies here | Keep hand-soldered caps leaded (THT disc/radial). Any chip cap goes away from edges, terminals and standoffs |
 | Verification | [[BOM]] review |
 

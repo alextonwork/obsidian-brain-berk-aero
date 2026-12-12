@@ -77,8 +77,9 @@ flowchart TB
 ```
 
 ## Boards
-- [[Board 1]]: designed, routed, r36 ready for bro's order decision.
-- [[Board 2 perception board]]: designed and cleared for fabrication on 2026-11-12 (gates 1-5 closed by the review thread under bro's delegation); waiting for bro to order.
+- [[Board 1]]: r37 built by JLC; first bench bring-up passed 2026-12-06 (power-up and sensor ID check). A separate smaller flight computer for a 3 in rocket was started 2026-12-12; r37 stays as is.
+- [[Board 2 perception board]] (rev A, Pi Zero 2 W): cleared for fabrication on 2026-11-12 (gates 1-5 closed by the review thread under bro's delegation); kept as the test platform.
+- [[Board 2 rev B perception board]] (Jetson Orin Nano kit beside a supervisor/battery-switch PCB): gates 1-5 closed 2026-11-30 for REL_279b764; not ordered.
 - [[Board 3 rev B servo board]]: servo version, gates 1-5 closed 2026-11-14; order held until the airframe is final. The stepper [[Board 3 gimbal board]] (rev A) is superseded, do not order.
 
 ## Why one flight computer powers and commands the others
@@ -191,6 +192,35 @@ Records: [[MOC Board 3 rev B servo board]].
 ''', tags=['system'], aliases=['Board 3 rev B', 'Board 3b', 'Board 3 servo'], kind='board',
   links=['VTVL avionics system', 'Board 3 gimbal board', 'Board 1'])
 
+N('Board 2 rev B perception board', '10 Systems and Boards', r'''
+> [!abstract] What it is
+> VTVL "Board 2" rev B. The AI computer is a bought NVIDIA Jetson Orin Nano Super Developer Kit that sits beside this PCB ([[B2B DEC-251|DEC-251]], [[B2B DEC-252|DEC-252]]). The PCB is a supervisor and perception-battery switch board: an [[STM32G431]] runs the lidar (TF02-Pro, [[B2B DEC-260|DEC-260]]), is the CAN-FD link to [[Board 1]], and switches and measures the computer's own 4S LiPo. The camera and the thermal core plug into the computer, not into this board. 110 x 52 mm, 4 layers, same outline, holes and fab spec as rev A ([[B2B DEC-265|DEC-265]]).
+
+![[board2b_top_copper.png]]
+*Top copper of rev B (render from the repo).*
+
+> [!success] Status (2026-11-30)
+> Gates 1-5 closed by the review thread under bro's delegation, for release REL_279b764 (REL_6a8212e is superseded, do not order). Nothing is ordered; ordering is bro's, with one JLCDFM upload before paying. Gates 6-7 (bring-up, integration) not started. Rev A ([[Board 2 perception board]], release e9a55e2) stays valid as the test platform. Records read from branch claude/project-thread-287ypa until it merges.
+
+## Battery path
+J7 XT30 (battery) -> F1 5 A fuse -> Q2 reverse-polarity P-FET -> R30 10 mOhm shunt -> Q3 high-side switch with soft start -> J8 XT30 (computer) ([[B2B DEC-254|DEC-254]]).
+- **Why its own battery?** The kit can draw 25 W; Board 1's 5 V port gives about 9 W at most. A 3S pack falls to 9 V at empty, right at the kit's minimum, so 4S ([[B2B DEC-253|DEC-253]]).
+  - **Why does only the supervisor run from Board 1?** The MCU, CAN transceiver and lidar need about 0.43 A at 5 V ([[B2B REQ-B2B-001|REQ-B2B-001]]); the two supplies share ground at one place, this board.
+- **Why is the TVS after the reverse FET?** A TVS ahead of Q2 would conduct on a reversed pack and blow the fuse every time ([[B2B DEC-255|DEC-255]]).
+  - **Why no bulk capacitor at the battery plug?** A bulk capacitor at a battery connector rings to about twice the pack voltage on hot-plug ([[B2B DEC-255|DEC-255]]).
+- **Why is the computer rail OFF with no firmware?** Rev A's Pi switch was fail-on; a 25 W load on a LiPo should not start just because the pack is plugged in. JP1 forces it on for bench work only ([[B2B DEC-258|DEC-258]]).
+- **Why measure current on the high side?** It keeps the computer's ground solid; the INA180 gives 0.5 V/A into the STM32 ADC ([[B2B DEC-257|DEC-257]]).
+
+## Where it differs from bro's list
+No mechanical zoom (one fixed M12 lens, [[B2B DEC-261|DEC-261]]); sapphire window for the visible camera only, because sapphire blocks thermal IR ([[B2B DEC-262|DEC-262]]); the computer sends estimates and hazard flags over CAN-FD and Board 1 decides ([[B2B DEC-263|DEC-263]]). Bro can still overrule these.
+
+## Gates
+''' + _gates('B2B') + r'''
+
+Records: [[MOC Board 2 rev B perception board]].
+''', tags=['system'], aliases=['Board 2 rev B', 'Board 2b', 'Board 2 Jetson', 'Jetson perception board'], kind='board',
+  links=['VTVL avionics system', 'Board 2 perception board', 'Board 1'])
+
 N('Board 1', '10 Systems and Boards', r'''
 > [!abstract] What it is
 > The VTVL flight computer, "Board 1". 74 × 140 mm, 4 layers, about 195 parts, revision **r36** (REV-B). Teensy 4.1 in sockets; BMI088 IMU, ADXL375 high-g accel, BMP581 baro, MMC5983MA magnetometer, MAX-M10S GPS, RFM96W 433 MHz radio, two pyro channels, BQ25622 charger, TPS61088 5 V boost, TLV62569 3.3 V buck, two TPS2557 load switches, TJA1051T/3 CAN.
@@ -234,13 +264,23 @@ timeline
   - **Why did DRC not catch it?** DRC checks legality (clearances, connections), not quality. See [[DRC passes is not the same as good]].
     - **Why does that matter for every board?** Every board since was checked against its datasheet layout section, not just DRC.
 
-## Status (as of 2026-11-10)
-r36 is manufacturable as far as automated checks go (KiCad 10.0.8 DRC 0/0, parity 0, ERC 0). **r35 must not be ordered** (holes outside the outline, [[B1 FND-024|FND-024]]). Pyro stays on 1 Ω dummy loads until an independent reviewer checks the failure behaviour ([[B1 FND-016|FND-016]]).
+## Status (as of 2026-12-12)
+**r37** was ordered and built by JLC (assembled). r35 and r36 must not be ordered (r35: holes outside the outline, [[B1 FND-024|FND-024]]). Pyro stays unpopulated or on 1 Ω dummy loads until an independent human reviewer checks the failure behaviour ([[B1 FND-016|FND-016]]).
+
+### First bench bring-up, 2026-12-06
+Executed by bro on the first JLC-assembled board, bench supply 4.20 V into J_BATT1, no battery (record `05_verification/bench_bringup_2026-12-06.md` on branch claude/board1-bringup-2026-12-06, PR still open).
+- No shorts on J_BATT1 +, 5V_SYS or 3V3.
+- 0.35 A with Teensy and radio removed; 0.45-0.47 A with Teensy 4.1 + RFM96W fitted. 5 V and 3.3 V present (exact values not recorded).
+- Sensor ID check: BMI088 accel and gyro, ADXL375, BMP581, MMC5983MA and the GPS NMEA stream all PASS, 0 failures.
+- **Open, not verified:** the 0.35 A idle current is higher than expected (suspected [[TPS61088]] forced-PWM at no load, not measured); rail voltages and ripple not recorded; radio, SD, buzzer, CAN, charger (4.35 V LiHV), GPS fix, SYNC, load switches and pyro not tested yet. J_BATT1 has temporary pins: replace them with a fused pigtail before any cell ([[B1 FND-035|FND-035]]).
+
+### Next board (started 2026-12-12)
+Bro approved a new, separate flight computer for a 3 in rocket (narrow rectangle on a sled, about 60 mm wide). r37 stays unchanged for the 4 in airframe. Sourcing rule for all new boards (bro, 2026-12-12): JLC assembles as much as possible, only true through-hole parts are hand-soldered, DigiKey/Mouser parts kept to a minimum, and if JLC lacks a part, ask them to substitute an equivalent instead of skipping it (on r37 they skipped about 10 resistors). No design files exist for it yet.
 
 Order spec: 4 layers, 1.6 mm, JLC04161H-7628, 1 oz / 1 oz, ENIG, tented vias, stencil.
 
 ## Every record for this board
-''' + recsec('B1'), tags=['board'], aliases=['VTVL Board 1', 'flight computer', 'Board 1 r36'], kind='board',
+''' + recsec('B1'), tags=['board'], aliases=['VTVL Board 1', 'flight computer', 'Board 1 r36', 'Board 1 r37'], kind='board',
   links=['VTVL avionics system', 'Static test measurement box', 'Pelican case integration'])
 
 N('Carrier v1', '10 Systems and Boards', r'''

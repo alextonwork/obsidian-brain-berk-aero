@@ -18,7 +18,7 @@ boards:
 # MLCC terminations
 
 > [!abstract] Definition
-> The metal end caps on each end of a chip capacitor. They connect the internal plates and are the part that gets soldered to the pads.
+> The metal end caps on each end of a chip capacitor. They connect the internal plates and are the part that gets soldered to the [[Pad size|pads]].
 
 ## Visual
 
@@ -39,7 +39,7 @@ boards:
 
   - **But why?** From there the crack runs diagonally (about 45°) into the ceramic and can cut across plates of opposite polarity, shorting the cap.
 
-    - **But why?** Soft terminations absorb some of that strain, which is why they are the fix when a big MLCC has to sit near an edge, hole or connector.
+    - **But why?** Soft terminations absorb some of that strain, which is why they are the fix when a big [[MLCC]] has to sit near an edge, hole or connector.
 
 ## How we used it
 Standard tin-plated terminations on all boards so far. Soft termination is the option to reach for if a big MLCC has to go somewhere the board flexes ([[MLCC placement for board flex]]).

@@ -39,13 +39,13 @@ boards:
 
   - **But why?** The cap may test fine, then short weeks later with heat or vibration, shorting whatever rail it sits on.
 
-    - **But why?** So prevention (chip size, placement, handling) matters more than inspection ([[MLCC placement for board flex]]).
+    - **But why?** So prevention (chip size, [[Placement by noise and function|placement]], handling) matters more than inspection ([[MLCC placement for board flex]]).
 
 ## The math
-The stretch across a chip of length $L$ on a board of thickness $t$ bent to radius $R$: $$\Delta L \approx \frac{t\,L}{2R}$$ Double the length (0603 → 1210) and the stretch doubles.
+The stretch across a chip of length $L$ on a board of thickness $t$ bent to radius $R$: $$\Delta L \approx \frac{t\,L}{2R}$$ Double the length ([[Package types|0603]] → 1210) and the stretch doubles.
 
 ## How we used it
-[[Board 1]] rule: no MLCC 1210 or larger. [[LC1]] C28 (220 nF C0G capacitor) is a 1210, the most flex-sensitive chip on that board.
+[[Board 1]] rule: no MLCC 1210 or larger. [[LC1]] C28 (220 nF [[C0G dielectric|C0G]] capacitor) is a 1210, the most flex-sensitive chip on that board.
 
 ## Related
 - [[MLCC cracking]]

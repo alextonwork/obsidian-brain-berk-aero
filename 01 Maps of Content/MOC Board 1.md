@@ -30,15 +30,18 @@ boards:
 | [[Biot-Savart law]] | The law giving the magnetic field produced by a current-carrying conductor: each small piece of current $I\,d\vec l$ contributes $d\vec B = \frac{\mu_0}{4\pi}\f |
 | [[Black pad]] | An ENIG defect: during immersion gold, the nickel is over-corroded, leaving a dark, phosphorus-rich layer that solder wets poorly. Joints look fine but fracture |
 | [[Board 1 layout walkthrough]] | The guided tour of Board 1: why each block sits where it does (from `board1/LAYOUT_WALKTHROUGH.md`). |
+| [[Board flex]] | Bending of a PCB under a load that springs back when the load is removed. Also called **board flexure**. The capacitor damage it causes is a **Flex crack/flex |
 | [[Board outline]] | The Edge.Cuts shape of the PCB: what the fab routes out. |
 | [[Boost converter]] | A switching regulator that makes an output voltage **higher** than its input by storing energy in an inductor while a low-side switch is on, then releasing it i |
 | [[Boost converter current calculation]] | How much current the TPS61088 draws from the cell, and how high the inductor current peaks, at the worst-case input voltage. |
+| [[Breakaway tabs]] | Small bridges of board that hold a PCB in its panel, usually perforated with a row of small holes (**mouse bites**) so they snap off cleanly. Used when the boar |
 | [[Bring-up procedure]] | The first power-on and test sequence for a new board, step by step, measuring before trusting. |
 | [[Buck converter]] | A switching regulator that makes a **lower** output voltage: a high-side switch chops the input, and an LC filter averages the chopped waveform to $V_{out} = D\ |
 | [[Bulk capacitance]] | Larger capacitors (µF to mF) on a rail that hold up the voltage during slower load steps and supply the low-frequency part of a converter's ripple current. |
 | [[CAN bus]] | **Controller Area Network**: a two-wire differential, multi-drop bus where every node can transmit, and collisions are resolved bit by bit without losing the wi |
 | [[CAN bus termination]] | A 120 Ω resistor across CAN_H and CAN_L at **each of the two physical ends** of the bus, matching the twisted pair's characteristic impedance so edges are absor |
 | [[Capacitive coupling]] | Noise injected from one conductor into a nearby one through their mutual capacitance: $i = C_m\,dV/dt$. |
+| [[Ceramic compression vs tension]] | Ceramics like the BaTiO₃ inside an MLCC are brittle: they hold up well when squeezed (compression) but break easily when pulled apart (tension). Rule of thu |
 | [[Chassis bond]] | A deliberate connection between a circuit's ground and the metal enclosure or frame (chassis). It sets where the enclosure's potential sits and gives fault and  |
 | [[Chip select]] | The active-low line that tells one SPI device "you are being addressed". Every other device on the bus must ignore the clock and release MISO. |
 | [[Clearance]] | The minimum distance between copper of different nets. |
@@ -58,6 +61,7 @@ boards:
 | [[DRC]] | **Design rule check**: KiCad compares the board against its rules (clearance, track width, annular ring, courtyards, unconnected items, zone fills, thermal reli |
 | [[DRC passes is not the same as good]] | The lesson from Board 1: a board with 0 DRC errors can still be electrically bad. |
 | [[Decoupling capacitor]] | A capacitor placed right at an IC's supply pin that supplies the fast current pulses the IC draws, so they do not have to travel from the regulator through the  |
+| [[Depanelization]] | Separating individual boards from the production panel after assembly: snapping V-score lines, breaking Breakaway tabs/breakaway tabs, or cutting with a |
 | [[Derating]] | Using a part below its maximum rating (voltage, current, power, temperature) by a defined factor, so it lives longer and survives variation. NASA-STD-8739.10 re |
 | [[Dielectric constant]] | Relative permittivity $\\varepsilon_r$ of the PCB insulation: how much it slows signals and increases capacitance compared with vacuum. FR-4 is about 4.2-4.6. |
 | [[Differential signal]] | A signal carried as the difference between two wires, so noise that hits both equally (common mode) cancels. |
@@ -76,6 +80,7 @@ boards:
 | [[Feedback divider]] | Two resistors that scale a regulator's output down to its internal reference voltage; their ratio sets the output voltage. |
 | [[Ferrite bead]] | A ferrite sleeve or chip that acts as a frequency-dependent resistor: near zero at DC, hundreds of ohms (mostly resistive) at tens to hundreds of MHz. Used to k |
 | [[Firmware must-dos for Board 1]] | Hardware decisions on Board 1 that only work if firmware does its part. |
+| [[Flex crack]] | A crack in a MLCC/ceramic chip capacitor caused by the board bending (Board flex), as opposed to a thermal-shock crack from soldering. It starts at the  |
 | [[Flyback diode]] | A diode across an inductive load (or from a switch node back to the supply) that gives the inductor's current somewhere to go when the switch opens, clamping th |
 | [[Footprint]] | The PCB land pattern of a part: pads, holes, silk, courtyard and fab outline. |
 | [[Forced PWM mode]] | A converter mode that keeps switching at a fixed frequency even at light load (versus "PFM/auto" modes that skip pulses to save power). |
@@ -121,6 +126,8 @@ boards:
 | [[MLCC]] | **Multilayer ceramic capacitor**: dozens to hundreds of thin ceramic dielectric layers interleaved with metal electrodes, sintered into a block. The default dec |
 | [[MLCC DC bias derating]] | Class 2 MLCCs (X5R/X7R) lose capacitance as DC voltage is applied, often 50-80 % at rated voltage in small packages, because the ferroelectric dielectric's perm |
 | [[MLCC cracking]] | Cracks in a ceramic capacitor body from board flex (flex cracks, at the terminations) or thermal shock (from soldering). A cracked MLCC may work at first, then  |
+| [[MLCC placement for board flex]] | Layout rules that keep MLCC/ceramic capacitors, especially big ones, out of the places where the board bends most, so they don't get Flex crack/flex crack |
+| [[MLCC terminations]] | The metal end caps on each end of a chip capacitor. They connect the internal plates and are the part that gets soldered to the pads. |
 | [[MOSFET]] | A voltage-controlled transistor: gate voltage above threshold forms a channel between drain and source with resistance $R_{DS(on)}$. N-channel low-side switches |
 | [[Magnetometer]] | Board 1's MEMSIC MMC5983MA 3-axis magnetometer (±8 G = ±800 µT range), I2C address 0x30, axes rotated 90° on the board (handled in firmware). |
 | [[Metal whiskers]] | Hair-like metal crystals (tin, zinc, cadmium) that grow spontaneously from plated surfaces under internal stress and can short adjacent conductors. |
@@ -196,12 +203,14 @@ boards:
 | [[Trace resistance calculation]] | The resistance and voltage drop of a copper trace or neck. |
 | [[Track width]] | The width of a copper trace; sets resistance, current capacity and (on RF) impedance. |
 | [[Untented vias per ECSS]] | Leave vias uncovered by solder mask, as ECSS-Q-ST-70-12C prefers for space (no trapped contaminants under mask). |
+| [[V-score]] | A V-shaped groove cut partway through the top and bottom of a PCB panel along a straight line, so the boards can be snapped apart after assembly. Also called a  |
 | [[Via]] | A plated hole that connects copper on different layers. Described by drill (hole) diameter and pad (ring) diameter, e.g. 0.6/0.3 mm. |
 | [[Via fence]] | A row of ground vias along both sides of an RF trace, stitching the side copper to the plane. |
 | [[Via in pad]] | A via placed inside an SMD pad. |
 | [[Via inductance]] | The small series inductance of a via barrel, roughly $L \approx 0.2\,h[\ln(4h/d)+1]$ nH with $h$ and $d$ in mm. |
 | [[Vias per amp]] | A rule of thumb (TI SLVA773): use about one standard via per amp when a high current changes layers. |
 | [[Voltage divider]] | Two resistors in series across a voltage; the midpoint is a fixed fraction of it: $V_{out} = V_{in} R_2/(R_1+R_2)$. |
+| [[Warpage]] | A board that stays bowed or twisted with no load on it. IPC calls it **bow and twist**. Different from Board flex, which springs back when the load goes awa |
 | [[X7R and X5R dielectrics]] | Class 2 ceramics. X7R: −55 to +125 °C, ±15 %. X5R: −55 to +85 °C, ±15 %. High permittivity, but lose capacitance with DC bias and age logarithmically. |
 | [[XAL4020-102]] | Coilcraft 1.0 µH shielded power inductor, Isat 8.7 A (30 % drop). |
 | [[igniter]] | The **initiator** (e-match, igniter) is a small bridgewire coated in pyrogenic compound. Enough current heats the wire past the compound's ignition temperature  |

@@ -32,7 +32,7 @@ boards:
 
 ## How it works (3 layers of "how?")
 
-- **How?** Routing and depanelling tolerances need margin.
+- **How?** Routing and [[Depanelization|depanelling]] tolerances need margin.
 
   - **And how does that work?** ECSS: track to edge ≥ 0.7 mm, conductive pattern ≥ 0.25 mm; JLC: 0.2 mm.
 

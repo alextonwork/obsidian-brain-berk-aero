@@ -39,7 +39,7 @@ boards:
 
 - **Why?** It is often the single biggest flex event in a board's life ([[Board flex]]).
 
-  - **But why?** Hand-snapping near big MLCCs is a classic way to get [[Flex crack|flex cracks]].
+  - **But why?** Hand-snapping near big [[MLCC|MLCCs]] is a classic way to get [[Flex crack|flex cracks]].
 
     - **But why?** So either keep big caps away from separation lines or use a low-stress method.
 
