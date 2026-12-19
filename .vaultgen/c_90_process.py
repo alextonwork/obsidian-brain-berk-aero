@@ -9,7 +9,7 @@ how=[r'''Records per board in `evidence/`: requirements.csv, assumptions_and_unk
 why=[r'''An AI-assisted design can sound confident while being wrong; IDs and evidence make every claim checkable.''',
      r'''Separating proposed from executed checks stops "we planned to test it" being read as "it was tested".''',
      r'''Approval authority stays with the human who will build and fly the hardware. This whole vault is generated from those records: every record note links back to its CSV row.'''],
-used='Board 1 (avionics-board), carrier v3 (static-test-rig), LC1 (berk-launch-controller).',
+used='Board 1, carrier v3 and LC1 (all in berk-aero-hardware).',
 sources=['GSFC-STD-8001 QA requirements for PCBs', 'NASA-STD-8739.10 EEE parts assurance', 'bro research note on AI-assisted carrier workflow'],
 see=['Gate status', 'Continuous integration', 'Release package', 'Library source check', 'Executed vs proposed checks'],
 tags=['process'], aliases=['evidence workflow', 'pcb-evidence-workflow', 'Gates 1-7', 'gated process'], boards=[B1, CV, LC])
@@ -62,7 +62,7 @@ see=['DRC passes is not the same as good', 'JLC DFM', 'Critical analog track'], 
 C('Board generator pipeline', F, r'''LC1's schematic and PCB are **generated** from Python: `lc1/gen/design.py` is the netlist (netlist as code), generators write the `.kicad_sch` and `.kicad_pcb`, `build.sh` runs them, and `check_net.py` compares KiCad's netlist export with design.py ([[LC1 DEC-001|DEC-001]]).''',
 how=['Every part, value, footprint, net and voltage rating is a line in design.py.', 'gen_pcb.py places parts (HOT_NETS bulk caps first, aimed at their IC pins) and sets netclasses; routing uses the grid router / autorouter.', 'Rerun build.sh after any change; hand edits are fine only once bro takes the board over (then stop regenerating).'],
 why=['One reviewed source for every connection: the netlist cannot drift from the review.', 'Changes (part swaps for stock) become one-line diffs.', 'This vault generator borrows the same idea: notes are generated from the evidence records, so they can be rebuilt every night.'],
-used='LC1 (berk-launch-controller lc1/gen).',
+used='LC1 (berk-aero-hardware lc1/gen).',
 see=['Grid router', 'Freerouting', 'Autorouter blind spots', 'LC1'], tags=['tooling'], aliases=['netlist as code', 'design.py', 'build.sh', 'gen_pcb.py', 'check_net.py'], boards=[LC])
 
 C('KiCad 7 versus KiCad 10', F, r'''The cloud container has KiCad 7; bro's PC and CI use KiCad 10.0.8. They differ in DRC checks, zone fill, teardrop tools and file format.''',

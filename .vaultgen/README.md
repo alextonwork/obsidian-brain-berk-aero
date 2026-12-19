@@ -1,7 +1,7 @@
 # Berk Aero vault generator
 
 Builds the Obsidian vault from the evidence records in the three board repos
-(avionics-board, static-test-rig, berk-launch-controller) plus hand-written concept modules.
+(berk-aero-hardware, merged 2026-12-18 from avionics-board, static-test-rig and berk-launch-controller) plus hand-written concept modules.
 
 - `core.py`: note registry, auto-linker, writer, link checker (`N`, `C` concept, `A` alternative helpers)
 - `records.py`: requirement/finding/decision/change/verification/unknown notes from each repo's `evidence/`
@@ -27,4 +27,4 @@ bro uses Excalidraw, Templater, Git, Iconize, Omnisearch and Smart Connections. 
 so bro's own settings and notes are never overwritten. `90 My notes` is never replaced.
 
 ## Boards 2 and 3 (records.boards23)
-Read with `git archive` from avionics-board: Board 3 from main, Board 2 from claude/project-thread-287ypa (falls back to main once merged).
+Read with `git archive` from berk-aero-hardware main (Boards 2, 2b, 3, 3b).

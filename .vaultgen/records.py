@@ -1,26 +1,28 @@
 from core import asciify as core_asciify
-"""Record notes generated from the evidence CSV/MD files of the three repos."""
+"""Record notes generated from the evidence CSV/MD files of berk-aero-hardware."""
 import csv, re, os
 from core import N, NOTES, ALIAS
 
 R = '/home/user'
-B1 = R + '/avionics-board/board1/evidence'
-CV = R + '/static-test-rig/carrier_v3/evidence'
-LC = R + '/berk-launch-controller/lc1/evidence'
-LCS = R + '/berk-launch-controller/spec'
+HW = R + '/berk-aero-hardware'   # one repo since 2026-12-18 (was avionics-board, static-test-rig, berk-launch-controller)
+B1 = HW + '/board1/evidence'
+CV = HW + '/carrier_v3/evidence'
+LC = HW + '/lc1/evidence'
+LCS = HW + '/lc1/paper/spec'
 
 BOARD = {'B1': 'Board 1', 'CV3': 'Carrier v3', 'LC1': 'LC1', 'LCP': 'LC paper design',
          'B2': 'Board 2 perception board', 'B3': 'Board 3 gimbal board', 'B3B': 'Board 3 rev B servo board',
          'B2B': 'Board 2 rev B perception board'}
 FOLD = {'B2': 'Board 2', 'B3': 'Board 3', 'B3B': 'Board 3 rev B', 'B2B': 'Board 2 rev B'}   # short folder names
-GH = {'B1': 'https://github.com/alextonwork/avionics-board/blob/main/board1/evidence/',
-      'CV3': 'https://github.com/alextonwork/static-test-rig/blob/main/carrier_v3/evidence/',
-      'LC1': 'https://github.com/alextonwork/berk-launch-controller/blob/claude/project-thread-s399a9/lc1/evidence/',
-      'LCP': 'https://github.com/alextonwork/berk-launch-controller/blob/main/spec/',
-      'B2': 'https://github.com/alextonwork/avionics-board/blob/claude/project-thread-287ypa/board2/evidence/',
-      'B3': 'https://github.com/alextonwork/avionics-board/blob/claude/project-thread-ixy8w2/board3/evidence/',
-      'B3B': 'https://github.com/alextonwork/avionics-board/blob/claude/project-thread-ixy8w2/board3b/evidence/',
-      'B2B': 'https://github.com/alextonwork/avionics-board/blob/claude/project-thread-287ypa/board2b/evidence/'}
+BASE = 'https://github.com/alextonwork/berk-aero-hardware/blob/main/'
+GH = {'B1': BASE + 'board1/evidence/',
+      'CV3': BASE + 'carrier_v3/evidence/',
+      'LC1': BASE + 'lc1/evidence/',
+      'LCP': BASE + 'lc1/paper/spec/',
+      'B2': BASE + 'board2/evidence/',
+      'B3': BASE + 'board3/evidence/',
+      'B3B': BASE + 'board3b/evidence/',
+      'B2B': BASE + 'board2b/evidence/'}
 
 # id -> title maps per board namespace
 IDX = {k: {} for k in BOARD}
@@ -213,14 +215,13 @@ def library_rules():
              ('Verification', ver)], 'rule', ['rule', 'library-rule'], '01_references/LIBRARY_REVIEW.md')
 
 # ---------------------------------------------------------------- Boards 2 and 3 (read straight from git, any checkout state)
-B23_REF = {'B2': ('claude/project-thread-287ypa', 'board2'), 'B3': ('claude/project-thread-ixy8w2', 'board3'),
-           'B3B': ('claude/project-thread-ixy8w2', 'board3b'),
-           'B2B': ('claude/project-thread-287ypa', 'board2b')}   # Board 3 rev A + rev B (servo) until that branch merges
+B23_REF = {'B2': ('main', 'board2'), 'B3': ('main', 'board3'), 'B3B': ('main', 'board3b'),
+           'B2B': ('main', 'board2b')}   # all on berk-aero-hardware main since the 2026-12-18 merge
 B23_DIR = '/tmp/vaultgen_b23'
 
 def b23_tree():
     import subprocess, shutil
-    repo = R + '/avionics-board'
+    repo = HW
     shutil.rmtree(B23_DIR, ignore_errors=True); os.makedirs(B23_DIR)
     for ns, (ref, sub) in B23_REF.items():
         # Board 2 may have been merged and its branch deleted: fall back to main

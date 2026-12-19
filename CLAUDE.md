@@ -43,8 +43,9 @@ each `VAULT-UPDATE` request:
    `## How it works (3 layers of "how?")`, `## Why it matters (3 layers of "why?")`, `## Sources`. Link related notes
    with `[[...]]`.
 3. **Photos are required.** At least one image under "On our boards", each with a bold caption. In this order:
-   - a real photo or render from the three board repos, cloned in `C:\Users\AlexT\Downloads\repos-photos\`
-     (`avionics-board`, `static-test-rig`, `berk-launch-controller`; run `git -C <repo> pull -q` first).
+   - a real photo or render from the board repo `berk-aero-hardware`, cloned in
+     `C:\Users\AlexT\Downloads\repos-photos\berk-aero-hardware` (run `git -C <repo> pull -q` first; if it is missing,
+     `git clone https://github.com/alextonwork/berk-aero-hardware` there. The old three repos are read-only archives).
      Copy it into `90 My notes/Q&A Concepts/img/` under a topic-prefixed name;
    - else an existing image in `assets/` that shows the topic (embed it by name; do not copy it);
    - else a matplotlib plot or GIF in the style of `.vaultgen/plots.py`, saved to `img/`.
