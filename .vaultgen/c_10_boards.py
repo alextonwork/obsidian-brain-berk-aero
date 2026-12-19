@@ -103,7 +103,7 @@ N('Board 2 perception board', '10 Systems and Boards', r'''
 > VTVL "Board 2", perception. A Raspberry Pi Zero 2 WH (face-down on a 2x20 socket) runs the OV5647 camera and the AMG8833 thermal camera; an STM32G431 supervisor reads the TF-Luna lidar, talks CAN-FD to [[Board 1]], takes SYNC, drives FAULT_N and can power-cycle the Pi. 110 x 52 mm, 4 layers, same fab spec as Board 1 (JLC04161H-7628, ENIG).
 
 > [!success] Status (2026-11-12)
-> Cleared for fabrication: gates 1-5 closed by the review thread under bro's delegation. Order once avionics-board PR #6 is merged, from the Gerbers of CI run 43193280153. Bro places the order. Bench bring-up (gate 6) and integration with Board 1 (gate 7) have not started.
+> Cleared for fabrication: gates 1-5 closed by the review thread under bro's delegation. Its files are on berk-aero-hardware main (board2/); order from the Gerbers of CI run 43193280153 (old avionics-board repo). Bro places the order. Bench bring-up (gate 6) and integration with Board 1 (gate 7) have not started.
 
 ![[board2_top_render.png]]
 

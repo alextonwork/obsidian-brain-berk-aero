@@ -1,3 +1,5 @@
+All hardware work happens in `alextonwork/berk-aero-hardware`. The old repos are archived and read-only. Old paths map through `docs/MIGRATION.md`.
+
 # Berk Aero vault — two-thread workflow
 
 Remote: https://github.com/alextonwork/obsidian-brain-berk-aero (branch `main`).
