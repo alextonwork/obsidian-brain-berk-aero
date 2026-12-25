@@ -29,3 +29,5 @@ Nodes added from question threads. See CLAUDE.md for the workflow.
 - [[Thermal profile]] — The temperature-versus-time curve a board goes through in reflow: preheat, soak, reflow (peak) and cooling
 - [[Thermoplastics]] — Plastics whose molecular chains are not cross-linked, so they soften when heated and harden when cooled, again and again
 - [[Z-axis expansion]] — How much a PCB grows in thickness per degree
+- [[Power bank]] — A portable battery (chemical storage), not a big capacitor
+- [[Capacitor]] — Stores energy in an electric field between two conductors
